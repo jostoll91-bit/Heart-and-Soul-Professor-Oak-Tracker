@@ -208,7 +208,7 @@ bundle = {
     "evoLocations": prog["evoLocations"],
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
-    "built": "Heart & Soul 2.0.6 · encounters from source v1.2.1 (unchanged in 2.0), gifts/trades from pokemonheartsoul.com",
+    "built": "Tracker v0.2.0 · Heart & Soul 2.0.6 · encounters from source v1.2.1 (unchanged in 2.0), gifts/trades from pokemonheartsoul.com",
 }
 
 tpl = open(D("src", "index.template.html"), encoding="utf-8").read()
