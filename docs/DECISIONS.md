@@ -10,14 +10,18 @@
 | D6 | 2026-12-08 | Fishing rods, Surf, Rock Smash and Headbutt become **toggles**. Each shows the gym from which it should be available; dependent encounters are greyed out until ticked. |
 | D7 | 2026-12-08 | Primary data source is the Heart & Soul **source code** (pinned commit); pokemonheartsoul.com is used for cross-checks and gaps. |
 
+| D8 | 2026-12-08 | Levelling is **cumulative**: before each gym, every Pokémon that is not fully evolved must be at that gym's target level … |
+| D9 | 2026-12-08 | … **unless its next evolution is blocked** by something not yet available (item, e.g. Leaf Stone or Metal Coat). Such a Pokémon is *parked*: no level requirement until the blocker becomes available, then it is evolved. Examples: Bellsprout (traded early) is levelled to 21 → Weepinbell, then parked until a Leaf Stone is obtainable. Onix (obtainable before Gym 1) is parked until the Metal Coat is obtainable. |
+| D10 | 2026-12-08 | **Every evolution stage is its own checklist entry** (Pidgey, Pidgeotto and Pidgeot each count). |
+| D11 | 2026-12-08 | **Baby Pokémon are required** as soon as breeding them is possible (Day Care + parent available); the Odd Egg is an additional source. |
+| D12 | 2026-12-08 | Design: **dark "Pokégear" style** – calm dark UI, gold/silver accents, mobile first. |
+
 ## Open questions
 
-- **Q1 – Levelling rule:** must *all* non-final Pokémon caught so far be at the
-  current gym's level (cumulative), or only the ones caught in the current stage?
-- **Q2 – Evolutions as entries:** does each evolution stage count as its own entry
-  (e.g. Pidgey, Pidgeotto and Pidgeot all needed), or is the evolution line one entry?
-- **Q3 – Babies / Odd Egg:** count babies obtainable by breeding as required once
-  both parents are available?
 - **Q4 – Game version:** which Heart & Soul release is being played (website and
   source may differ)?
-- **Q5 – Design:** see proposal in the chat / issue.
+- **Q6 – Entries vs. team:** checklist entries are species (registered = caught or
+  evolved into). Levelling applies to the Pokémon you actually own, i.e. one
+  representative per evolution line. Confirm.
+- **Q7 – Friendship / special evolutions** (Golbat → Crobat, Eevee → Espeon/Umbreon,
+  Pichu, Togepi …): treat like "parked" (no level requirement, evolve when possible)?

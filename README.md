@@ -12,8 +12,8 @@ A mobile-friendly checklist for a **modified Professor Oak Challenge** in
 
 1. Before each gym leader, catch **every Pokémon that is obtainable at that point**
    (wild encounters, gifts, in-game trades, fossils, eggs, Game Corner prizes, statics).
-2. Every Pokémon must be raised to the **level of the next gym leader's strongest Pokémon**.
-3. Pokémon that are already in their **final evolution stage** only have to be caught,
+2. Every Pokémon must be raised to the **level of the next gym leader's strongest Pokémon** (cumulative: also the ones caught earlier).
+3. Pokémon in their **final evolution stage** – or whose next evolution needs an item that is not available yet ("parked") – only have to be caught,
    not levelled.
 4. The run continues through Kanto up to **Red**.
 
