@@ -2,6 +2,13 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.2.1] – 2026-12-08
+
+### Fixed
+- Level targets stop where the level-evolution chain ends: a Caterpie only needs
+  Lv 10 (fully evolved as Butterfree), a Bellsprout stops at Lv 21 (Weepinbell,
+  then parked until a Leaf Stone) even if the gym level is higher.
+
 ## [0.2.0] – 2026-12-08
 
 ### Added
