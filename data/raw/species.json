@@ -2000,7 +2000,9 @@
    "eggGroups": [
     "GRASS",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "FERTILIZER",
+   "itemRare": "FERTILIZER"
   },
   "IVYSAUR": {
    "types": [
@@ -2011,7 +2013,9 @@
    "eggGroups": [
     "GRASS",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CHARMANDER": {
    "types": [
@@ -2021,7 +2025,9 @@
    "eggGroups": [
     "DRAGON",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CHARMELEON": {
    "types": [
@@ -2031,7 +2037,9 @@
    "eggGroups": [
     "DRAGON",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CHARIZARD": {
    "types": [
@@ -2042,7 +2050,9 @@
    "eggGroups": [
     "DRAGON",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SQUIRTLE": {
    "types": [
@@ -2052,7 +2062,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WARTORTLE": {
    "types": [
@@ -2062,7 +2074,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CATERPIE": {
    "types": [
@@ -2071,7 +2085,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "METAPOD": {
    "types": [
@@ -2080,7 +2096,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WEEDLE": {
    "types": [
@@ -2090,7 +2108,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KAKUNA": {
    "types": [
@@ -2100,7 +2120,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PIDGEY": {
    "types": [
@@ -2110,7 +2132,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PIDGEOTTO": {
    "types": [
@@ -2120,7 +2144,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RATTATA": {
    "types": [
@@ -2129,7 +2155,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RATICATE": {
    "types": [
@@ -2138,7 +2166,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SPEAROW": {
    "types": [
@@ -2148,7 +2178,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FEAROW": {
    "types": [
@@ -2158,7 +2190,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SHARP_BEAK"
   },
   "EKANS": {
    "types": [
@@ -2168,7 +2202,9 @@
    "eggGroups": [
     "DRAGON",
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SANDSHREW": {
    "types": [
@@ -2177,7 +2213,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "QUICK_CLAW"
   },
   "SANDSLASH": {
    "types": [
@@ -2186,7 +2224,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "QUICK_CLAW"
   },
   "NIDORAN_F": {
    "types": [
@@ -2196,7 +2236,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NIDORINA": {
    "types": [
@@ -2205,7 +2247,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NIDORAN_M": {
    "types": [
@@ -2215,7 +2259,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NIDORINO": {
    "types": [
@@ -2225,7 +2271,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "VULPIX": {
    "types": [
@@ -2234,7 +2282,9 @@
    "gender": "PERCENT_FEMALE(75)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "NINETALES": {
    "types": [
@@ -2243,7 +2293,9 @@
    "gender": "PERCENT_FEMALE(75)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "ZUBAT": {
    "types": [
@@ -2253,7 +2305,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GOLBAT": {
    "types": [
@@ -2263,7 +2317,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ODDISH": {
    "types": [
@@ -2273,7 +2329,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GLOOM": {
    "types": [
@@ -2283,7 +2341,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "FERTILIZER"
   },
   "VENONAT": {
    "types": [
@@ -2293,7 +2353,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "VENOMOTH": {
    "types": [
@@ -2303,7 +2365,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DIGLETT": {
    "types": [
@@ -2312,7 +2376,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MEOWTH": {
    "types": [
@@ -2321,7 +2387,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PERSIAN": {
    "types": [
@@ -2330,7 +2398,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PSYDUCK": {
    "types": [
@@ -2340,7 +2410,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MANKEY": {
    "types": [
@@ -2349,7 +2421,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PRIMEAPE": {
    "types": [
@@ -2358,7 +2432,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GROWLITHE": {
    "types": [
@@ -2367,7 +2443,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "ARCANINE": {
    "types": [
@@ -2376,7 +2454,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "POLIWAG": {
    "types": [
@@ -2385,7 +2465,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "POLIWHIRL": {
    "types": [
@@ -2394,7 +2476,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "ABRA": {
    "types": [
@@ -2403,7 +2487,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "TWISTED_SPOON"
   },
   "KADABRA": {
    "types": [
@@ -2412,7 +2498,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "TWISTED_SPOON"
   },
   "MACHOP": {
    "types": [
@@ -2421,7 +2509,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MACHOKE": {
    "types": [
@@ -2430,7 +2520,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "BELLSPROUT": {
    "types": [
@@ -2440,7 +2532,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WEEPINBELL": {
    "types": [
@@ -2450,7 +2544,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TENTACOOL": {
    "types": [
@@ -2460,7 +2556,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "BLUE_SHARD"
   },
   "TENTACRUEL": {
    "types": [
@@ -2470,7 +2568,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "BLUE_SHARD"
   },
   "GEODUDE": {
    "types": [
@@ -2480,7 +2580,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "EVERSTONE"
   },
   "GRAVELER": {
    "types": [
@@ -2490,7 +2592,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "EVERSTONE"
   },
   "PONYTA": {
    "types": [
@@ -2499,7 +2603,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RAPIDASH": {
    "types": [
@@ -2508,7 +2614,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SLOWPOKE": {
    "types": [
@@ -2519,7 +2627,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "SLOWBRO": {
    "types": [
@@ -2530,7 +2640,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "MAGNEMITE": {
    "types": [
@@ -2540,7 +2652,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "MAGNETON": {
    "types": [
@@ -2550,7 +2664,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "DODUO": {
    "types": [
@@ -2560,7 +2676,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SHARP_BEAK"
   },
   "SEEL": {
    "types": [
@@ -2570,7 +2688,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DEWGONG": {
    "types": [
@@ -2581,7 +2701,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GRIMER": {
    "types": [
@@ -2590,7 +2712,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NUGGET"
   },
   "MUK": {
    "types": [
@@ -2599,7 +2723,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NUGGET"
   },
   "SHELLDER": {
    "types": [
@@ -2608,7 +2734,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "PEARL",
+   "itemRare": "BIG_PEARL"
   },
   "CLOYSTER": {
    "types": [
@@ -2618,7 +2746,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "PEARL",
+   "itemRare": "BIG_PEARL"
   },
   "GASTLY": {
    "types": [
@@ -2628,7 +2758,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HAUNTER": {
    "types": [
@@ -2638,7 +2770,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GENGAR": {
    "types": [
@@ -2648,7 +2782,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ONIX": {
    "types": [
@@ -2658,7 +2794,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DROWZEE": {
    "types": [
@@ -2667,7 +2805,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HYPNO": {
    "types": [
@@ -2676,7 +2816,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KRABBY": {
    "types": [
@@ -2685,7 +2827,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KINGLER": {
    "types": [
@@ -2695,7 +2839,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "VOLTORB": {
    "types": [
@@ -2704,7 +2850,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "EXEGGCUTE": {
    "types": [
@@ -2714,7 +2862,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CUBONE": {
    "types": [
@@ -2723,7 +2873,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "THICK_CLUB"
   },
   "MAROWAK": {
    "types": [
@@ -2732,7 +2884,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "THICK_CLUB"
   },
   "HITMONLEE": {
    "types": [
@@ -2741,7 +2895,9 @@
    "gender": "MON_MALE",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HITMONCHAN": {
    "types": [
@@ -2750,7 +2906,9 @@
    "gender": "MON_MALE",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LICKITUNG": {
    "types": [
@@ -2759,7 +2917,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KOFFING": {
    "types": [
@@ -2768,7 +2928,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SMOKE_BALL"
   },
   "WEEZING": {
    "types": [
@@ -2777,7 +2939,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SMOKE_BALL"
   },
   "RHYHORN": {
    "types": [
@@ -2788,7 +2952,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RHYDON": {
    "types": [
@@ -2799,7 +2965,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CHANSEY": {
    "types": [
@@ -2808,7 +2976,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "FAIRY"
-   ]
+   ],
+   "itemCommon": "LUCKY_PUNCH",
+   "itemRare": "LUCKY_EGG"
   },
   "TANGELA": {
    "types": [
@@ -2817,7 +2987,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KANGASKHAN": {
    "types": [
@@ -2826,7 +2998,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HORSEA": {
    "types": [
@@ -2836,7 +3010,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "SEADRA": {
    "types": [
@@ -2846,7 +3022,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "GOLDEEN": {
    "types": [
@@ -2855,7 +3033,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "STARYU": {
    "types": [
@@ -2864,7 +3044,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "STARDUST",
+   "itemRare": "STAR_PIECE"
   },
   "STARMIE": {
    "types": [
@@ -2874,7 +3056,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "STARDUST",
+   "itemRare": "STAR_PIECE"
   },
   "SCYTHER": {
    "types": [
@@ -2884,7 +3068,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ELECTABUZZ": {
    "types": [
@@ -2893,7 +3079,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "MAGNET"
   },
   "MAGMAR": {
    "types": [
@@ -2902,7 +3090,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "PINSIR": {
    "types": [
@@ -2911,7 +3101,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MAGIKARP": {
    "types": [
@@ -2921,7 +3113,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "HEART_SCALE"
   },
   "GYARADOS": {
    "types": [
@@ -2932,7 +3126,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LAPRAS": {
    "types": [
@@ -2943,7 +3139,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DITTO": {
    "types": [
@@ -2952,7 +3150,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "DITTO"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_POWDER"
   },
   "EEVEE": {
    "types": [
@@ -2961,7 +3161,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "VAPOREON": {
    "types": [
@@ -2970,7 +3172,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "JOLTEON": {
    "types": [
@@ -2979,7 +3183,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FLAREON": {
    "types": [
@@ -2988,7 +3194,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PORYGON": {
    "types": [
@@ -2997,7 +3205,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "UP_GRADE"
   },
   "OMANYTE": {
    "types": [
@@ -3008,7 +3218,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "OMASTAR": {
    "types": [
@@ -3019,7 +3231,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KABUTO": {
    "types": [
@@ -3030,7 +3244,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KABUTOPS": {
    "types": [
@@ -3041,7 +3257,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "AERODACTYL": {
    "types": [
@@ -3051,7 +3269,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SNORLAX": {
    "types": [
@@ -3060,7 +3280,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "LEFTOVERS",
+   "itemRare": "LEFTOVERS"
   },
   "ARTICUNO": {
    "types": [
@@ -3070,7 +3292,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ZAPDOS": {
    "types": [
@@ -3080,7 +3304,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MOLTRES": {
    "types": [
@@ -3090,7 +3316,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DRATINI": {
    "types": [
@@ -3100,7 +3328,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "DRAGONAIR": {
    "types": [
@@ -3110,7 +3340,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "DRAGONITE": {
    "types": [
@@ -3121,7 +3353,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "MEWTWO": {
    "types": [
@@ -3130,7 +3364,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MEW": {
    "types": [
@@ -3139,7 +3375,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "LUM_BERRY",
+   "itemRare": "LUM_BERRY"
   },
   "CHIKORITA": {
    "types": [
@@ -3149,7 +3387,9 @@
    "eggGroups": [
     "GRASS",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "BAYLEEF": {
    "types": [
@@ -3159,7 +3399,9 @@
    "eggGroups": [
     "GRASS",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CYNDAQUIL": {
    "types": [
@@ -3168,7 +3410,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "QUILAVA": {
    "types": [
@@ -3177,7 +3421,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TOTODILE": {
    "types": [
@@ -3187,7 +3433,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CROCONAW": {
    "types": [
@@ -3197,7 +3445,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SENTRET": {
    "types": [
@@ -3206,7 +3456,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "ORAN_BERRY"
   },
   "FURRET": {
    "types": [
@@ -3215,7 +3467,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "ORAN_BERRY",
+   "itemRare": "SITRUS_BERRY"
   },
   "HOOTHOOT": {
    "types": [
@@ -3225,7 +3479,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LEDYBA": {
    "types": [
@@ -3235,7 +3491,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SPINARAK": {
    "types": [
@@ -3245,7 +3503,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CROBAT": {
    "types": [
@@ -3255,7 +3515,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CHINCHOU": {
    "types": [
@@ -3265,7 +3527,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "DEEP_SEA_SCALE",
+   "itemRare": "YELLOW_SHARD"
   },
   "LANTURN": {
    "types": [
@@ -3275,7 +3539,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "DEEP_SEA_SCALE",
+   "itemRare": "YELLOW_SHARD"
   },
   "PICHU": {
    "types": [
@@ -3284,7 +3550,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "ORAN_BERRY"
   },
   "NATU": {
    "types": [
@@ -3294,7 +3562,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "XATU": {
    "types": [
@@ -3304,7 +3574,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MAREEP": {
    "types": [
@@ -3314,7 +3586,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FLAAFFY": {
    "types": [
@@ -3324,7 +3598,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SUDOWOODO": {
    "types": [
@@ -3333,7 +3609,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "POLITOED": {
    "types": [
@@ -3342,7 +3620,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "HOPPIP": {
    "types": [
@@ -3353,7 +3633,9 @@
    "eggGroups": [
     "FAIRY",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SKIPLOOM": {
    "types": [
@@ -3364,7 +3646,9 @@
    "eggGroups": [
     "FAIRY",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "AIPOM": {
    "types": [
@@ -3373,7 +3657,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SUNKERN": {
    "types": [
@@ -3382,7 +3668,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "YANMA": {
    "types": [
@@ -3392,7 +3680,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WOOPER": {
    "types": [
@@ -3403,7 +3693,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "QUAGSIRE": {
    "types": [
@@ -3414,7 +3706,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ESPEON": {
    "types": [
@@ -3423,7 +3717,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "UMBREON": {
    "types": [
@@ -3432,7 +3728,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MURKROW": {
    "types": [
@@ -3442,7 +3740,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SLOWKING": {
    "types": [
@@ -3453,7 +3753,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "MISDREAVUS": {
    "types": [
@@ -3462,7 +3764,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SPELL_TAG"
   },
   "UNOWN": {
    "types": [
@@ -3471,7 +3775,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WOBBUFFET": {
    "types": [
@@ -3480,7 +3786,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GIRAFARIG": {
    "types": [
@@ -3490,7 +3798,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "PERSIM_BERRY"
   },
   "PINECO": {
    "types": [
@@ -3499,7 +3809,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DUNSPARCE": {
    "types": [
@@ -3508,7 +3820,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GLIGAR": {
    "types": [
@@ -3518,7 +3832,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "STEELIX": {
    "types": [
@@ -3528,7 +3844,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "SCIZOR": {
    "types": [
@@ -3538,7 +3856,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SHUCKLE": {
    "types": [
@@ -3548,7 +3868,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "ORAN_BERRY",
+   "itemRare": "ORAN_BERRY"
   },
   "HERACROSS": {
    "types": [
@@ -3558,7 +3880,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SNEASEL": {
    "types": [
@@ -3568,7 +3892,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "QUICK_CLAW"
   },
   "TEDDIURSA": {
    "types": [
@@ -3577,7 +3903,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "URSARING": {
    "types": [
@@ -3586,7 +3914,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SWINUB": {
    "types": [
@@ -3596,7 +3926,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PILOSWINE": {
    "types": [
@@ -3606,7 +3938,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "REMORAID": {
    "types": [
@@ -3616,7 +3950,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "OCTILLERY": {
    "types": [
@@ -3626,7 +3962,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SKARMORY": {
    "types": [
@@ -3636,7 +3974,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HOUNDOUR": {
    "types": [
@@ -3646,7 +3986,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HOUNDOOM": {
    "types": [
@@ -3656,7 +3998,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KINGDRA": {
    "types": [
@@ -3667,7 +4011,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "PHANPY": {
    "types": [
@@ -3676,7 +4022,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DONPHAN": {
    "types": [
@@ -3685,7 +4033,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PORYGON2": {
    "types": [
@@ -3694,7 +4044,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "UP_GRADE"
   },
   "SMEARGLE": {
    "types": [
@@ -3703,7 +4055,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TYROGUE": {
    "types": [
@@ -3712,7 +4066,9 @@
    "gender": "MON_MALE",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HITMONTOP": {
    "types": [
@@ -3721,7 +4077,9 @@
    "gender": "MON_MALE",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SMOOCHUM": {
    "types": [
@@ -3731,7 +4089,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "ASPEAR_BERRY",
+   "itemRare": "ASPEAR_BERRY"
   },
   "ELEKID": {
    "types": [
@@ -3740,7 +4100,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "MAGNET"
   },
   "MAGBY": {
    "types": [
@@ -3749,7 +4111,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "MILTANK": {
    "types": [
@@ -3758,7 +4122,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "MOOMOO_MILK",
+   "itemRare": "MOOMOO_MILK"
   },
   "BLISSEY": {
    "types": [
@@ -3767,7 +4133,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "FAIRY"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "LUCKY_EGG"
   },
   "RAIKOU": {
    "types": [
@@ -3776,7 +4144,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ENTEI": {
    "types": [
@@ -3785,7 +4155,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SUICUNE": {
    "types": [
@@ -3794,7 +4166,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LARVITAR": {
    "types": [
@@ -3804,7 +4178,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PUPITAR": {
    "types": [
@@ -3814,7 +4190,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TYRANITAR": {
    "types": [
@@ -3824,7 +4202,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LUGIA": {
    "types": [
@@ -3834,7 +4214,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HO_OH": {
    "types": [
@@ -3844,7 +4226,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "SACRED_ASH",
+   "itemRare": "SACRED_ASH"
   },
   "CELEBI": {
    "types": [
@@ -3854,7 +4238,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "LUM_BERRY",
+   "itemRare": "LUM_BERRY"
   },
   "TORCHIC": {
    "types": [
@@ -3863,7 +4249,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "COMBUSKEN": {
    "types": [
@@ -3873,7 +4261,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "BLAZIKEN": {
    "types": [
@@ -3883,7 +4273,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MUDKIP": {
    "types": [
@@ -3893,7 +4285,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MARSHTOMP": {
    "types": [
@@ -3904,7 +4298,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SWAMPERT": {
    "types": [
@@ -3915,7 +4311,9 @@
    "eggGroups": [
     "MONSTER",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "POOCHYENA": {
    "types": [
@@ -3924,7 +4322,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "PECHA_BERRY"
   },
   "MIGHTYENA": {
    "types": [
@@ -3933,7 +4333,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "PECHA_BERRY",
+   "itemRare": "BLACK_GLASSES"
   },
   "ZIGZAGOON": {
    "types": [
@@ -3942,7 +4344,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "ORAN_BERRY"
   },
   "LINOONE": {
    "types": [
@@ -3951,7 +4355,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "ORAN_BERRY",
+   "itemRare": "SITRUS_BERRY"
   },
   "WURMPLE": {
    "types": [
@@ -3960,7 +4366,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SILCOON": {
    "types": [
@@ -3969,7 +4377,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CASCOON": {
    "types": [
@@ -3978,7 +4388,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LOTAD": {
    "types": [
@@ -3989,7 +4401,9 @@
    "eggGroups": [
     "GRASS",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LOMBRE": {
    "types": [
@@ -4000,7 +4414,9 @@
    "eggGroups": [
     "GRASS",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LUDICOLO": {
    "types": [
@@ -4011,7 +4427,9 @@
    "eggGroups": [
     "GRASS",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SEEDOT": {
    "types": [
@@ -4021,7 +4439,9 @@
    "eggGroups": [
     "FIELD",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NUZLEAF": {
    "types": [
@@ -4032,7 +4452,9 @@
    "eggGroups": [
     "FIELD",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SHIFTRY": {
    "types": [
@@ -4043,7 +4465,9 @@
    "eggGroups": [
     "FIELD",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NINCADA": {
    "types": [
@@ -4053,7 +4477,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NINJASK": {
    "types": [
@@ -4063,7 +4489,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SHEDINJA": {
    "types": [
@@ -4073,7 +4501,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TAILLOW": {
    "types": [
@@ -4083,7 +4513,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SHROOMISH": {
    "types": [
@@ -4093,7 +4525,9 @@
    "eggGroups": [
     "FAIRY",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "MIRACLE_SEED"
   },
   "BRELOOM": {
    "types": [
@@ -4104,7 +4538,9 @@
    "eggGroups": [
     "FAIRY",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "MIRACLE_SEED"
   },
   "WINGULL": {
    "types": [
@@ -4115,7 +4551,9 @@
    "eggGroups": [
     "FLYING",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SURSKIT": {
    "types": [
@@ -4126,7 +4564,9 @@
    "eggGroups": [
     "BUG",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WAILMER": {
    "types": [
@@ -4136,7 +4576,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "GREEN_SHARD"
   },
   "WAILORD": {
    "types": [
@@ -4146,7 +4588,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SKITTY": {
    "types": [
@@ -4156,7 +4600,9 @@
    "eggGroups": [
     "FAIRY",
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "LEPPA_BERRY"
   },
   "KECLEON": {
    "types": [
@@ -4165,7 +4611,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "PERSIM_BERRY"
   },
   "BALTOY": {
    "types": [
@@ -4175,7 +4623,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CLAYDOL": {
    "types": [
@@ -4185,7 +4635,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NOSEPASS": {
    "types": [
@@ -4194,7 +4646,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TORKOAL": {
    "types": [
@@ -4203,7 +4657,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "CHARCOAL"
   },
   "BARBOACH": {
    "types": [
@@ -4213,7 +4669,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WHISCASH": {
    "types": [
@@ -4223,7 +4681,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CORPHISH": {
    "types": [
@@ -4233,7 +4693,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CRAWDAUNT": {
    "types": [
@@ -4244,7 +4706,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FEEBAS": {
    "types": [
@@ -4254,7 +4718,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "HEART_SCALE",
+   "itemRare": "HEART_SCALE"
   },
   "MILOTIC": {
    "types": [
@@ -4264,7 +4730,9 @@
    "eggGroups": [
     "DRAGON",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "HEART_SCALE",
+   "itemRare": "HEART_SCALE"
   },
   "CARVANHA": {
    "types": [
@@ -4274,7 +4742,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "RED_SHARD"
   },
   "SHARPEDO": {
    "types": [
@@ -4284,7 +4754,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "RED_SHARD"
   },
   "TRAPINCH": {
    "types": [
@@ -4293,7 +4765,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SOFT_SAND"
   },
   "VIBRAVA": {
    "types": [
@@ -4303,7 +4777,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FLYGON": {
    "types": [
@@ -4313,7 +4789,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "BUG"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MAKUHITA": {
    "types": [
@@ -4322,7 +4800,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "HARIYAMA": {
    "types": [
@@ -4331,7 +4811,9 @@
    "gender": "PERCENT_FEMALE(25)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "KINGS_ROCK"
   },
   "ELECTRIKE": {
    "types": [
@@ -4340,7 +4822,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MANECTRIC": {
    "types": [
@@ -4349,7 +4833,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "NUMEL": {
    "types": [
@@ -4359,7 +4845,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "CAMERUPT": {
    "types": [
@@ -4369,7 +4857,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "RAWST_BERRY",
+   "itemRare": "RAWST_BERRY"
   },
   "SPHEAL": {
    "types": [
@@ -4380,7 +4870,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SEALEO": {
    "types": [
@@ -4391,7 +4883,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WALREIN": {
    "types": [
@@ -4402,7 +4896,9 @@
    "eggGroups": [
     "FIELD",
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CACNEA": {
    "types": [
@@ -4412,7 +4908,9 @@
    "eggGroups": [
     "GRASS",
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "POISON_BARB"
   },
   "CACTURNE": {
    "types": [
@@ -4423,7 +4921,9 @@
    "eggGroups": [
     "GRASS",
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "POISON_BARB"
   },
   "SNORUNT": {
    "types": [
@@ -4433,7 +4933,9 @@
    "eggGroups": [
     "FAIRY",
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NEVER_MELT_ICE"
   },
   "GLALIE": {
    "types": [
@@ -4443,7 +4945,9 @@
    "eggGroups": [
     "FAIRY",
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NEVER_MELT_ICE"
   },
   "AZURILL": {
    "types": [
@@ -4453,7 +4957,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "FAIRY_GEM"
   },
   "SPOINK": {
    "types": [
@@ -4462,7 +4968,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GRUMPIG": {
    "types": [
@@ -4471,7 +4979,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "PLUSLE": {
    "types": [
@@ -4480,7 +4990,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FAIRY"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MINUN": {
    "types": [
@@ -4489,7 +5001,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FAIRY"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MEDITITE": {
    "types": [
@@ -4499,7 +5013,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "MEDICHAM": {
    "types": [
@@ -4509,7 +5025,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "HUMAN_LIKE"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SWABLU": {
    "types": [
@@ -4520,7 +5038,9 @@
    "eggGroups": [
     "DRAGON",
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ALTARIA": {
    "types": [
@@ -4531,7 +5051,9 @@
    "eggGroups": [
     "DRAGON",
     "FLYING"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WYNAUT": {
    "types": [
@@ -4540,7 +5062,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "DUSKULL": {
    "types": [
@@ -4549,7 +5073,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SPELL_TAG"
   },
   "DUSCLOPS": {
    "types": [
@@ -4558,7 +5084,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SPELL_TAG"
   },
   "ROSELIA": {
    "types": [
@@ -4569,7 +5097,9 @@
    "eggGroups": [
     "FAIRY",
     "GRASS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "POISON_BARB"
   },
   "SLAKOTH": {
    "types": [
@@ -4578,7 +5108,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "VIGOROTH": {
    "types": [
@@ -4587,7 +5119,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SLAKING": {
    "types": [
@@ -4596,7 +5130,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "TROPIUS": {
    "types": [
@@ -4607,7 +5143,9 @@
    "eggGroups": [
     "GRASS",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "FERTILIZER"
   },
   "WHISMUR": {
    "types": [
@@ -4617,7 +5155,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "CHESTO_BERRY"
   },
   "LOUDRED": {
    "types": [
@@ -4627,7 +5167,9 @@
    "eggGroups": [
     "FIELD",
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "CHESTO_BERRY"
   },
   "CLAMPERL": {
    "types": [
@@ -4636,7 +5178,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "DEEP_SEA_TOOTH",
+   "itemRare": "DEEP_SEA_SCALE"
   },
   "HUNTAIL": {
    "types": [
@@ -4645,7 +5189,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GOREBYSS": {
    "types": [
@@ -4654,7 +5200,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "WATER_1"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ABSOL": {
    "types": [
@@ -4663,7 +5211,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "SHUPPET": {
    "types": [
@@ -4672,7 +5222,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SPELL_TAG"
   },
   "BANETTE": {
    "types": [
@@ -4681,7 +5233,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "AMORPHOUS"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "SPELL_TAG"
   },
   "SEVIPER": {
    "types": [
@@ -4691,7 +5245,9 @@
    "eggGroups": [
     "DRAGON",
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ZANGOOSE": {
    "types": [
@@ -4700,7 +5256,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RELICANTH": {
    "types": [
@@ -4711,7 +5269,9 @@
    "eggGroups": [
     "WATER_1",
     "WATER_2"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "GREEN_SHARD"
   },
   "ARON": {
    "types": [
@@ -4721,7 +5281,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "HARD_STONE"
   },
   "LAIRON": {
    "types": [
@@ -4731,7 +5293,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "HARD_STONE"
   },
   "AGGRON": {
    "types": [
@@ -4741,7 +5305,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "MONSTER"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CASTFORM": {
    "types": [
@@ -4751,7 +5317,9 @@
    "eggGroups": [
     "AMORPHOUS",
     "FAIRY"
-   ]
+   ],
+   "itemCommon": "MYSTIC_WATER",
+   "itemRare": "MYSTIC_WATER"
   },
   "LILEEP": {
    "types": [
@@ -4761,7 +5329,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "CRADILY": {
    "types": [
@@ -4771,7 +5341,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ANORITH": {
    "types": [
@@ -4781,7 +5353,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ARMALDO": {
    "types": [
@@ -4791,7 +5365,9 @@
    "gender": "PERCENT_FEMALE(12.5)",
    "eggGroups": [
     "WATER_3"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "BAGON": {
    "types": [
@@ -4800,7 +5376,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "DRAGON"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "SHELGON": {
    "types": [
@@ -4809,7 +5387,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "DRAGON"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "SALAMENCE": {
    "types": [
@@ -4819,7 +5399,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "DRAGON"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "DRAGON_SCALE"
   },
   "BELDUM": {
    "types": [
@@ -4829,7 +5411,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "METANG": {
    "types": [
@@ -4839,7 +5423,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "METAGROSS": {
    "types": [
@@ -4849,7 +5435,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "MINERAL"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "METAL_COAT"
   },
   "REGIROCK": {
    "types": [
@@ -4858,7 +5446,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "REGICE": {
    "types": [
@@ -4867,7 +5457,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "REGISTEEL": {
    "types": [
@@ -4876,7 +5468,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "KYOGRE": {
    "types": [
@@ -4885,7 +5479,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "GROUDON": {
    "types": [
@@ -4894,7 +5490,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "RAYQUAZA": {
    "types": [
@@ -4904,7 +5502,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LATIAS": {
    "types": [
@@ -4914,7 +5514,9 @@
    "gender": "MON_FEMALE",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "LATIOS": {
    "types": [
@@ -4924,7 +5526,9 @@
    "gender": "MON_MALE",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "JIRACHI": {
    "types": [
@@ -4934,7 +5538,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "STAR_PIECE",
+   "itemRare": "STAR_PIECE"
   },
   "DEOXYS": {
    "types": [
@@ -4943,7 +5549,9 @@
    "gender": "MON_GENDERLESS",
    "eggGroups": [
     "NO_EGGS_DISCOVERED"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "ANNIHILAPE": {
    "types": [
@@ -4953,7 +5561,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "FARIGIRAF": {
    "types": [
@@ -4963,7 +5573,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "PERSIM_BERRY"
   },
   "DUDUNSPARCE": {
    "types": [
@@ -4972,7 +5584,9 @@
    "gender": "PERCENT_FEMALE(50)",
    "eggGroups": [
     "FIELD"
-   ]
+   ],
+   "itemCommon": "NONE",
+   "itemRare": "NONE"
   },
   "WYRDEER": {
    "types": [
@@ -4980,7 +5594,9 @@
     "PSYCHIC"
    ],
    "gender": "PERCENT_FEMALE(50)",
-   "eggGroups": []
+   "eggGroups": [],
+   "itemCommon": null,
+   "itemRare": null
   },
   "URSALUNA": {
    "types": [
@@ -4988,7 +5604,9 @@
     "NORMAL"
    ],
    "gender": "PERCENT_FEMALE(50)",
-   "eggGroups": []
+   "eggGroups": [],
+   "itemCommon": null,
+   "itemRare": null
   }
  }
 }

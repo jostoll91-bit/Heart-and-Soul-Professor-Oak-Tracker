@@ -151,12 +151,16 @@ for m in re.finditer(r"\[SPECIES_(\w+)\]\s*=\s*\{(.*?)\n    \},", info_src, re.S
     types = re.search(r"\.types = \{ TYPE_(\w+), TYPE_(\w+) \}", body)
     gender = re.search(r"\.genderRatio = ([^,\n]+)", body)
     eggs = re.search(r"\.eggGroups = \{ EGG_GROUP_(\w+), EGG_GROUP_(\w+) \}", body)
+    common = re.search(r"\.itemCommon\s*=\s*ITEM_(\w+)", body)
+    rare = re.search(r"\.itemRare\s*=\s*ITEM_(\w+)", body)
     if not types:
         continue
     info[m.group(1)] = {
         "types": sorted(set(types.groups()), key=types.groups().index),
         "gender": gender.group(1).strip() if gender else None,
         "eggGroups": sorted(set(eggs.groups())) if eggs else [],
+        "itemCommon": common.group(1) if common else None,
+        "itemRare": rare.group(1) if rare else None,
     }
 
 # Level at which a species learns a move (for move-based evolutions).

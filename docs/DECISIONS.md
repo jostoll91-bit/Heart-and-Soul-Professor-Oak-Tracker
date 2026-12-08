@@ -22,6 +22,8 @@
 | D16 | 2026-12-08 | The 2.0 source code is not public. Wild encounters, evolutions and trainer levels come from the public 1.2.1 source; the 2.0 changelog lists no encounter changes and spot checks against pokemonheartsoul.com (2.0) match. Gifts, trades and statics come from the 2.0 website. |
 | D17 | 2026-12-08 | Field moves/rods are toggles. Encounters that need an unticked one are shown greyed in their expected stage and do not count until ticked. |
 | D18 | 2026-12-08 | Anything only reachable after Red or with unclear access (Sinjoh Ruins, Alola islands, Paldean Wooper, Noibat) is listed as optional. Unpicked Hoenn starters are unobtainable. |
+| D19 | 2026-12-08 | Evolution items also count as available from **wild Pokémon that hold them** (≥ 1 %). Engine roll: 45 % nothing, 45 % common item, 10 % rare item (Compound Eyes: 20/60/20); same item in both slots = 100 %. The tracker shows the best holders and fixed sources as a farming hint. |
+| D20 | 2026-12-08 | Ruins of Alph fossils: only the Dome Fossil (Kabuto) is believed to be available at the start; Helix/Old Amber timing to be confirmed by playtest. Not changed yet. |
 
 ## Open questions
 

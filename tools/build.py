@@ -182,7 +182,25 @@ order = {sid: i for i, sid in enumerate(spc["names"].keys())}
 for sid in species:
     species[sid]["o"] = order.get(sid, 9000)
 
+# Wild Pokémon holding evolution items. Engine roll: 45 % nothing, 45 % common,
+# 10 % rare; same item in both slots = 100 %.
+holders = {}
+for sid, info in spc["info"].items():
+    c, r = info.get("itemCommon"), info.get("itemRare")
+    if c and c == r and c != "NONE":
+        rates = {c: 100}
+    else:
+        rates = {}
+        if c and c != "NONE":
+            rates[c] = rates.get(c, 0) + 45
+        if r and r != "NONE":
+            rates[r] = rates.get(r, 0) + 10
+    for item, rate in rates.items():
+        if item in prog["items"] and rate >= 1:
+            holders.setdefault(item, []).append({"sp": sid, "r": rate})
+
 bundle = {
+    "holders": holders,
     "species": species,
     "sources": sources,
     "methods": prog["methods"],

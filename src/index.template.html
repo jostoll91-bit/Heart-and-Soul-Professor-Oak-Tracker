@@ -187,9 +187,20 @@ function srcStage(src,A,mode){
   if(src.k==="trade")st=Math.max(st,A[src.g]??INF);
   return st;
 }
-function condStage(ev){
+const IS={now:{},exp:{}};
+function wildStage(sp,mode){let b=INF;for(const src of BY[sp]||[])if(src.k==="wild")b=Math.min(b,srcStage(src,null,mode));return b;}
+function holdersOf(it,mode){return (D.holders[it]||[]).map(h=>({sp:h.sp,r:h.r,st:wildStage(h.sp,mode)})).filter(h=>h.st<99).sort((a,b)=>(a.st-b.st)||(b.r-a.r));}
+function itemStage(it,mode){let b=ITEMS[it]?ITEMS[it].stage:99;for(const h of holdersOf(it,mode))b=Math.min(b,h.st);return b;}
+function itemHint(it,mode){
+  const fixed=ITEMS[it],hs=holdersOf(it,mode).slice(0,2);
+  const parts=[];
+  if(hs.length)parts.push("wild "+hs.map(h=>`${esc(nm(h.sp))} ${h.r}% (${esc(stageInfo(Math.max(1,h.st)).short)})`).join(", "));
+  if(fixed)parts.push(`${esc(fixed.where)} (${esc(stageInfo(fixed.stage).short)})`);
+  return parts.join("; ");
+}
+function condStage(ev,mode="now"){
   if(ev.ty==="level")return stageForLevel(ev.lv);
-  if(ev.ty==="item")return ITEMS[ev.it]?ITEMS[ev.it].stage:99;
+  if(ev.ty==="item")return IS[mode][ev.it]??99;
   if(ev.ty==="loc")return D.evoLocations[ev.where]?D.evoLocations[ev.where].stage:99;
   return 0;
 }
@@ -207,17 +218,19 @@ function breedStage(id,A){
   }
   if(best>=INF)return INF;
   let st=Math.max(D.dayCare,best);
-  if(D.incense[id])st=Math.max(st,ITEMS[D.incense[id]].stage);
+  if(D.incense[id])st=Math.max(st,IS[MODE][D.incense[id]]??99);
   return st;
 }
+let MODE="now";
 function compute(mode){
+  MODE=mode;
   const A={};for(const id in SP)A[id]=INF;
   for(let pass=0;pass<40;pass++){
     let ch=false;
     for(const id in SP){
       let b=INF;
       for(const src of BY[id]||[])b=Math.min(b,srcStage(src,A,mode));
-      for(const p of SP[id].pre)for(const ev of SP[p].ev)if(ev.to===id)b=Math.min(b,Math.max(A[p],condStage(ev)));
+      for(const p of SP[id].pre)for(const ev of SP[p].ev)if(ev.to===id)b=Math.min(b,Math.max(A[p],condStage(ev,mode)));
       b=Math.min(b,breedStage(id,A));
       if(b!==A[id]){A[id]=b;ch=true;}
     }
@@ -227,7 +240,7 @@ function compute(mode){
 }
 
 /* ---------- how to get a species (display) ---------- */
-function ways(id,A,cur){
+function ways(id,A,cur,mode="now"){
   const out=[];
   for(const src of BY[id]||[]){
     const st=srcStage(src,A,"now"),exp=srcStage(src,A,"exp");
@@ -242,8 +255,8 @@ function ways(id,A,cur){
     }
   }
   for(const p of SP[id].pre)for(const ev of SP[p].ev)if(ev.to===id){
-    const st=Math.max(A[p],condStage(ev));
-    let how=ev.ty==="level"?`Lv ${ev.lv}${ev.c?` (${esc(ev.c)})`:""}`:ev.ty==="item"?`${esc(ev.it.replace(/_/g," ").toLowerCase())} (${esc(ev.c)})`:ev.ty==="friend"?`friendship${ev.c?` (${ev.c})`:""}`:ev.ty==="loc"?`level up at ${esc(D.evoLocations[ev.where]?.label||ev.where)}`:esc(ev.c||"special");
+    const st=Math.max(A[p],condStage(ev,mode));
+    let how=ev.ty==="level"?`Lv ${ev.lv}${ev.c?` (${esc(ev.c)})`:""}`:ev.ty==="item"?`${esc(ev.it.replace(/_/g," ").toLowerCase())} (${esc(ev.c)})<br><span class="tag">Item</span>${itemHint(ev.it,mode)}`:ev.ty==="friend"?`friendship${ev.c?` (${ev.c})`:""}`:ev.ty==="loc"?`level up at ${esc(D.evoLocations[ev.where]?.label||ev.where)}`:esc(ev.c||"special");
     out.push({st,on:st<=cur,rate:300,h:`<span class="tag">Evolve</span><b>${esc(nm(p))}</b> · ${how}`});
   }
   const b=breedStage(id,A);
@@ -254,7 +267,7 @@ function ways(id,A,cur){
 /* ---------- rendering ---------- */
 const $=id=>document.getElementById(id);
 let AN,AE;
-function recalc(){AN=compute("now");AE=compute("exp");window.__oak={AN,AE,S};}
+function recalc(){for(const m of ["now","exp"])for(const it in Object.assign({},ITEMS,D.holders))IS[m][it]=itemStage(it,m);AN=compute("now");AE=compute("exp");window.__oak={AN,AE,S};}
 function required(st){return Object.keys(SP).filter(id=>AN[id]<=st&&AN[id]<99&&!S.skip[id]);}
 function levelTasks(st){
   const res=[];
@@ -279,7 +292,7 @@ function renderTop(){
   const c=$("rail").querySelector(".cur");c&&c.scrollIntoView({block:"nearest",inline:"center"});
 }
 function card(id,cur,grey){
-  const sp=SP[id],w=ways(id,grey?AE:AN,cur),on=w.filter(x=>x.on),off=w.filter(x=>!x.on);
+  const sp=SP[id],w=ways(id,grey?AE:AN,cur,grey?"exp":"now"),on=w.filter(x=>x.on),off=w.filter(x=>!x.on);
   const show=on.length?on:off;const first=show.slice(0,3),rest=w.filter(x=>!first.includes(x));
   const hint=grey?`<li class="off">Needs a field move or rod you have not ticked yet</li>`:"";
   return `<div class="card ${S.caught[id]?"ok":""} ${grey?"grey":""}" data-id="${id}">
@@ -320,8 +333,8 @@ function renderLevel(){
   const row=x=>{const e=x.lvEvo,k=x.id+"@"+cur,evo=e.lv<=L?`evolves into ${esc(nm(e.to))} at Lv ${e.lv}`:`next evolution at Lv ${e.lv}`;
     return `<div class="row"><button class="chk" data-lv="${k}" aria-pressed="${!!S.lv[k]}" aria-label="Levelled ${esc(nm(x.id))}"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></button><div><b>${esc(nm(x.id))}</b><p>${evo}${e.c?` (${esc(e.c)})`:""}</p></div><span class="num">Lv ${L}</span></div>`};
   const prow=x=>{const why=x.pend.map(e=>{const st=condStage(e);const when=st===0?"possible now":st>=99?"no known source":st<=cur?"available now":`from ${stageInfo(st).label}`;
-      const what=e.ty==="item"?e.it.replace(/_/g," ").toLowerCase():e.ty==="friend"?"friendship":e.ty==="loc"?"special location":e.c||"special";
-      return `${esc(nm(e.to))}: ${esc(what)} (${esc(when)})`}).join("; ");
+      const what=e.ty==="item"?e.it.replace(/_/g," ").toLowerCase()+" — "+itemHint(e.it,"now"):e.ty==="friend"?"friendship":e.ty==="loc"?"special location":e.c||"special";
+      return `${esc(nm(e.to))}: ${e.ty==="item"?what:esc(what)} (${esc(when)})`}).join("; ");
     return `<div class="row"><span class="num">—</span><div><b>${esc(nm(x.id))}</b><p>${why}</p></div><span></span></div>`};
   $("level").innerHTML=`<h2>Raise to Lv ${L} before ${esc(stageInfo(cur).label)}</h2>
    <p class="note">Every Pokémon you own that is not fully evolved and can still evolve by levelling. Fully evolved Pokémon are done once caught. Ticks are stored per gym, so they reset when you move on.</p>
