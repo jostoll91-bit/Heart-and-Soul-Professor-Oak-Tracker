@@ -1,0 +1,312 @@
+{
+ "_comment": "Earliest stage in which each location can be visited. Stage n = before boss n. 1-8 Johto gyms (5-7 in any order), 9 Johto League, 10-17 Kanto gyms, 18 Kanto League, 19 Red, 99 postgame/unclear (optional). 'verify' marks judgement calls that should be checked in game.",
+ "stages": {
+  "1": [
+   "NEW_BARK_TOWN",
+   "ROUTE29",
+   "ROUTE46",
+   "CHERRYGROVE_CITY",
+   "ROUTE30",
+   "ROUTE31",
+   "DARK_CAVE_SOUTH_SIDE",
+   "VIOLET_CITY",
+   "SPROUT_TOWER_2F",
+   "SPROUT_TOWER_3F",
+   "ROUTE36",
+   "RUINS_OF_ALPH_OUTSIDE",
+   "RUINS_OF_ALPH_B1F"
+  ],
+  "2": [
+   "ROUTE32",
+   "UNION_CAVE_1F",
+   "UNION_CAVE_B1F",
+   "ROUTE33",
+   "AZALEA_TOWN",
+   "SLOWPOKE_WELL_B1F"
+  ],
+  "3": [
+   "ILEX_FOREST",
+   "ROUTE34",
+   "GOLDENROD_CITY",
+   "ROUTE35",
+   "NATIONAL_PARK_NORMAL",
+   "NATIONAL_PARK_BUG_CONTEST"
+  ],
+  "4": [
+   "ROUTE37",
+   "ECRUTEAK_CITY",
+   "BURNED_TOWER_1F",
+   "BURNED_TOWER_B1F",
+   "ROUTE38",
+   "ROUTE39",
+   "OLIVINE_CITY",
+   "OLIVINE_CITY_PORT_OUTSIDE",
+   "SLOWPOKE_WELL_B2F",
+   "ROUTE42",
+   "MT_MORTAR_1F_SOUTH"
+  ],
+  "5": [
+   "UNION_CAVE_B2F",
+   "ROUTE40",
+   "ROUTE41",
+   "CIANWOOD_CITY",
+   "WHIRL_ISLANDS_1F",
+   "WHIRL_ISLANDS_B1F",
+   "CLIFF_EDGE_GATE",
+   "ROUTE47",
+   "ROUTE48",
+   "CLIFF_EDGE_CAVE",
+   "SAFARI_ZONE_GATE",
+   "SAFARI_ZONE_TOP_MID",
+   "SAFARI_ZONE_LOW_MID",
+   "SAFARI_ZONE_LOW_LEFT",
+   "SAFARI_ZONE_TOP_LEFT",
+   "SAFARI_ZONE_LOW_RIGHT",
+   "SAFARI_ZONE_TOP_RIGHT",
+   "MT_MORTAR_1F_NORTH",
+   "MT_MORTAR_B1F",
+   "MAHOGANYTOWN",
+   "ROUTE43",
+   "LAKE_OF_RAGE",
+   "ROUTE27"
+  ],
+  "8": [
+   "ROUTE44",
+   "ICE_PATH_1F",
+   "ICE_PATH_B1F",
+   "ICE_PATH_B2F",
+   "ICE_PATH_B3F",
+   "ICE_PATH_B4F",
+   "BLACKTHORN_CITY",
+   "ROCKET_HIDEOUT_B1F",
+   "DRAGONS_DEN_CAVERN",
+   "ROUTE45",
+   "DARK_CAVE_NORTH_SIDE",
+   "WHIRL_ISLANDS_B2F",
+   "WHIRL_ISLANDS_B3F",
+   "WHIRL_ISLANDS_B1F_INNER",
+   "WHIRL_ISLANDS_DESCENT",
+   "MT_MORTAR_2F",
+   "TOHJO_FALLS_CAVERN",
+   "ROUTE26"
+  ],
+  "9": [
+   "VICTORY_ROAD_KANTO_1F",
+   "VICTORY_ROAD_KANTO_B1F",
+   "VICTORY_ROAD_KANTO_B2F",
+   "TIN_TOWER_3F",
+   "TIN_TOWER_4F",
+   "TIN_TOWER_5F",
+   "TIN_TOWER_6F",
+   "TIN_TOWER_7F",
+   "TIN_TOWER_8F",
+   "TIN_TOWER_9F"
+  ],
+  "10": [
+   "VERMILION_CITY",
+   "VERMILION_CITY_PORT_OUTSIDE",
+   "ROUTE1",
+   "ROUTE2",
+   "ROUTE3",
+   "ROUTE4",
+   "ROUTE5",
+   "ROUTE6",
+   "ROUTE7",
+   "ROUTE8",
+   "ROUTE9",
+   "ROUTE10",
+   "ROUTE11",
+   "ROUTE12",
+   "ROUTE13",
+   "ROUTE14",
+   "ROUTE15",
+   "ROUTE16",
+   "ROUTE17",
+   "ROUTE18",
+   "ROUTE19",
+   "ROUTE20",
+   "ROUTE21",
+   "ROUTE22",
+   "ROUTE24",
+   "ROUTE25",
+   "CERULEAN_CITY",
+   "CELADON_CITY",
+   "FUCHSIA_CITY",
+   "VIRIDIAN_CITY",
+   "VIRIDIAN_FOREST",
+   "PALLET_TOWN",
+   "PEWTER_CITY",
+   "LAVENDER_TOWN",
+   "SAFFRON_CITY",
+   "ROCK_TUNNEL_1F",
+   "ROCK_TUNNEL_B1F",
+   "DIGLETTS_CAVE_TUNNEL",
+   "MT_MOON_CAVE",
+   "CINNABAR_ISLAND",
+   "SEAFOAM_ISLANDS_1F",
+   "SEAFOAM_ISLANDS_B1F",
+   "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
+   "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
+   "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
+   "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
+   "ARTISAN_CAVE_1F",
+   "ARTISAN_CAVE_B1F"
+  ],
+  "18": [
+   "ROUTE28",
+   "MT_SILVER_OUTSIDE",
+   "MT_SILVER_1F_ITEM_ROOM",
+   "MT_SILVER_1F_MOLTRES_ROOM",
+   "MT_SILVER_1F_WATERFALL_ROOM",
+   "MT_SILVER_MOUNTAIN_SIDE",
+   "MT_SILVER_2F",
+   "MT_SILVER_SNOW",
+   "MT_SILVER_3F",
+   "CERULEAN_CAVE_1F",
+   "CERULEAN_CAVE_B1F",
+   "CERULEAN_CAVE_B2F"
+  ]
+ },
+ "verify": {
+  "ROUTE36": "Grass near the Violet City side is assumed reachable before Sudowoodo is moved.",
+  "RUINS_OF_ALPH_OUTSIDE": "Assumed reachable early through the Route 36 gate.",
+  "RUINS_OF_ALPH_B1F": "Assumed reachable early through the Route 36 gate.",
+  "SLOWPOKE_WELL_B2F": "Needs Strength (Olivine City cafe).",
+  "ROUTE42": "Assumed walkable from Ecruteak before Gym 4.",
+  "MT_MORTAR_1F_SOUTH": "Assumed reachable from Route 42 before Gym 4.",
+  "MT_MORTAR_1F_NORTH": "May need Surf or Strength.",
+  "MT_MORTAR_B1F": "May need Strength.",
+  "MAHOGANYTOWN": "Possibly reachable before Gym 4 via Route 42.",
+  "ROUTE43": "Possibly reachable before Gym 4 via Route 42.",
+  "LAKE_OF_RAGE": "Possibly reachable before Gym 4 via Route 42.",
+  "ROUTE27": "West part reachable by surfing east from New Bark Town.",
+  "WHIRL_ISLANDS_B1F": "Outer part assumed reachable without Whirlpool.",
+  "TOHJO_FALLS_CAVERN": "Needs Waterfall (Ice Path).",
+  "ROUTE26": "Reached through Tohjo Falls (Waterfall).",
+  "MT_MORTAR_2F": "Needs Waterfall.",
+  "TIN_TOWER_3F": "Tin Tower climb assumed after Gym 8 (Ho-Oh/Lugia unlock).",
+  "SAFARI_ZONE_TOP_MID": "Johto Safari Zone areas may unlock gradually (Baoba).",
+  "ROCKET_HIDEOUT_B1F": "In 2.0 the Rocket takeover starts after the 7th badge.",
+  "ARTISAN_CAVE_1F": "Reached via the Battle Frontier boat (assumed after the Johto League).",
+  "ARTISAN_CAVE_B1F": "Reached via the Battle Frontier boat (assumed after the Johto League)."
+ },
+ "methods": {
+  "old_rod": {
+   "label": "Old Rod",
+   "stage": 2,
+   "where": "Route 32 Pokémon Center (Fishing Guru)"
+  },
+  "headbutt": {
+   "label": "Headbutt",
+   "stage": 3,
+   "where": "Unlocked after Gym 2 (Azalea Town)"
+  },
+  "good_rod": {
+   "label": "Good Rod",
+   "stage": 4,
+   "where": "Olivine City house"
+  },
+  "rock_smash": {
+   "label": "Rock Smash",
+   "stage": 4,
+   "where": "Route 36, after Sudowoodo is moved"
+  },
+  "surf": {
+   "label": "Surf",
+   "stage": 5,
+   "where": "Ecruteak Theater, after Gym 4"
+  },
+  "super_rod": {
+   "label": "Super Rod",
+   "stage": 10,
+   "where": "Route 12 house (Kanto)"
+  }
+ },
+ "items": {
+  "MOON_STONE": {
+   "stage": 1,
+   "where": "Ruins of Alph (Aerodactyl chamber reward), Bug Contest 1st, Route 27, Mt. Moon shop",
+   "verify": true
+  },
+  "WATER_STONE": {
+   "stage": 1,
+   "where": "Ruins of Alph (Omanyte chamber reward), Bug Contest 2nd, Goldenrod Dept. Store",
+   "verify": true
+  },
+  "FIRE_STONE": {
+   "stage": 3,
+   "where": "Bug Contest 2nd place, Goldenrod Dept. Store"
+  },
+  "THUNDER_STONE": {
+   "stage": 3,
+   "where": "Bug Contest 2nd place, Goldenrod Dept. Store"
+  },
+  "LEAF_STONE": {
+   "stage": 3,
+   "where": "Bug Contest 1st place (random), Bill's Grandpa"
+  },
+  "SUN_STONE": {
+   "stage": 3,
+   "where": "Bug Contest 1st place (random), Bill's Grandpa"
+  },
+  "KINGS_ROCK": {
+   "stage": 4,
+   "where": "Slowpoke Well B2F (Strength), later Mahogany shop"
+  },
+  "HEART_SCALE": {
+   "stage": 4,
+   "where": "Rock Smash"
+  },
+  "LAX_INCENSE": {
+   "stage": 4,
+   "where": "Route 38"
+  },
+  "SEA_INCENSE": {
+   "stage": 5,
+   "where": "Safari Zone Gate shop"
+  },
+  "METAL_COAT": {
+   "stage": 8,
+   "where": "Mahogany shop after the Rocket Hideout, S.S. Aqua"
+  },
+  "DRAGON_SCALE": {
+   "stage": 8,
+   "where": "Mahogany shop after the Rocket Hideout, Mt. Mortar"
+  },
+  "UP_GRADE": {
+   "stage": 8,
+   "where": "Mahogany shop after the Rocket Hideout, Silph Co."
+  },
+  "NEVER_MELT_ICE": {
+   "stage": 8,
+   "where": "Ice Path, Mahogany shop"
+  },
+  "SPELL_TAG": {
+   "stage": 8,
+   "where": "Blackthorn City, Mahogany shop"
+  },
+  "DEEP_SEA_TOOTH": {
+   "stage": 10,
+   "where": "Bill's Grandpa (Route 25), Pewter Museum shards"
+  },
+  "DEEP_SEA_SCALE": {
+   "stage": 10,
+   "where": "Bill's Grandpa (Route 25), Pewter Museum shards"
+  }
+ },
+ "evoLocations": {
+  "MAPSEC_VICTORY_ROAD": {
+   "stage": 9,
+   "label": "Victory Road"
+  },
+  "MAPSEC_MT_SILVER": {
+   "stage": 18,
+   "label": "Mt. Silver"
+  },
+  "MAPSEC_MT_MOON": {
+   "stage": 10,
+   "label": "Mt. Moon"
+  }
+ },
+ "dayCareStage": 3
+}

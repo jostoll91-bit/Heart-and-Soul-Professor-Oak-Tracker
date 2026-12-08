@@ -1,43 +1,50 @@
 # Heart & Soul – Professor Oak Challenge Tracker
 
 A mobile-friendly checklist for a **modified Professor Oak Challenge** in
-[Pokémon Heart & Soul](https://github.com/PokemonHnS-Development/pokemonHnS)
+[Pokémon Heart & Soul](https://github.com/PokemonHnS-Development/pokemonHnS) 2.0.6
 (a GBA decomp remake of HeartGold/SoulSilver).
 
-> **Status:** Planning / data extraction. No tracker build yet.
-> See [`docs/PLAN.md`](docs/PLAN.md) for the full approach and
-> [`docs/DECISIONS.md`](docs/DECISIONS.md) for what has been decided so far.
+**Use it:** open [`dist/index.html`](dist/index.html) in a browser (single self-contained file,
+works offline). Progress is saved in the browser; use *Setup → Copy progress* to back it up.
 
 ## The challenge
 
-1. Before each gym leader, catch **every Pokémon that is obtainable at that point**
-   (wild encounters, gifts, in-game trades, fossils, eggs, Game Corner prizes, statics).
-2. Every Pokémon must be raised to the **level of the next gym leader's strongest Pokémon** (cumulative: also the ones caught earlier).
-3. Pokémon in their **final evolution stage** – or whose next evolution needs an item that is not available yet ("parked") – only have to be caught,
-   not levelled.
-4. The run continues through Kanto up to **Red**.
+1. Before each boss, catch **every Pokémon obtainable at that point** (wild, gifts,
+   trades, fossils, statics, roamers, eggs incl. Odd Egg, Game Corner, breeding, evolutions).
+2. Every owned Pokémon that can still evolve by levelling is raised to the
+   **level of the next boss's strongest Pokémon** – cumulative, every gym.
+3. Fully evolved Pokémon, and Pokémon whose next evolution needs an item that is not
+   available yet (*parked*), only have to be caught.
+4. The run goes through Kanto up to **Red** (19 stages).
 
-## What the tracker will offer
+## Features
 
-- **Gym levels tab** – target level for every stage (Johto gyms 1–8, Johto League,
-  Kanto gyms, Kanto League, Red). Gyms 5–7 scale with your badge count, so you pick
-  your order and the targets update.
-- **Encounter checklist** – grouped by stage, with location, method
-  (grass / surf / rods / Rock Smash / Headbutt / gift / trade …), time of day
-  (Day / Night) and target level. Two checkmarks per Pokémon: *caught* and
-  *target level reached or fully evolved*.
-- **Field-move toggles** – Old/Good/Super Rod, Surf, Rock Smash, Headbutt etc.
-  Each one shows the gym from which it should be available; encounters that need
-  it stay greyed out until you tick it.
-- Progress saved in the browser, plus **export/import** of progress as a file.
+- **Stage rail** – Gym 1–8, Johto League, Kanto gyms 1–8, Kanto League, Red with target levels.
+- **Checklist** – grouped by the stage a Pokémon becomes obtainable, with location,
+  method, Day/Night, level and rate. Search, open/all and Day/Night filters, skip button.
+- **Field-move toggles** – Old/Good/Super Rod, Headbutt, Rock Smash, Surf. Each shows the
+  stage it is expected from (highlighted when due); dependent encounters stay greyed until ticked.
+- **Levelling** – per gym list of Pokémon to raise, plus parked Pokémon and what they wait for.
+- **Gym levels** – choose your order for Johto gyms 5–7 (their teams scale with badges)
+  and for Kanto; targets update everywhere.
+- **Setup** – starter choices, toggles, progress backup/restore.
 
-## Data sources
+## How the data is built
 
-| Data | Source |
+```
+python3 tools/extract.py /path/to/pokemonHnS   # writes data/raw/*.json
+python3 tools/build.py                         # writes dist/index.html
+```
+
+| File | Content |
 | --- | --- |
-| Wild encounters, trainer parties, evolutions | Heart & Soul source code (pinned commit, see `docs/PLAN.md`) |
-| Cross-check, items, gifts, trades | [pokemonheartsoul.com](https://pokemonheartsoul.com) |
-| Story progression / when areas open up | HGSS walkthroughs, adapted to Heart & Soul |
+| `data/raw/*.json` | Extracted from the Heart & Soul source (encounters, evolutions, learnsets, trainer levels) |
+| `data/progression.json` | Hand-made: earliest stage per location, field-move/item availability, timing estimates |
+| `data/specials.json` | Gifts, trades, statics, roamers, Game Corner, eggs (from pokemonheartsoul.com, 2.0) |
+| `src/index.template.html` | The tracker UI; `build.py` inlines the data |
+
+See [`docs/PLAN.md`](docs/PLAN.md) and [`docs/DECISIONS.md`](docs/DECISIONS.md) for the
+reasoning and the decision log.
 
 ## Disclaimer
 

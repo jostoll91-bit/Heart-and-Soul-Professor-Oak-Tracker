@@ -1,5 +1,14 @@
 # Implementation plan
 
+## 0. Status (2026-12-08)
+
+First working version built: `dist/index.html`. Source pinned to v1.2.1
+(commit `751823a`) because the 2.0 source is not public; see D16 in the decision log.
+Wild data is filtered to maps reachable from New Bark Town (unused Hoenn maps from the
+Emerald base are dropped) and placeholder `SPECIES_NONE` slots are removed. Headbutt and
+Rock Smash share one table in the engine; maps with breakable rocks are labelled Rock Smash,
+all others Headbutt.
+
 ## 1. Goal
 
 One self-contained HTML page (no server, no build step needed to *use* it) that

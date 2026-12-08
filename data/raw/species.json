@@ -1,0 +1,4994 @@
+{
+ "evolutions": {
+  "BULBASAUR": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "IVYSAUR"
+   }
+  ],
+  "IVYSAUR": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "VENUSAUR"
+   }
+  ],
+  "CHARMANDER": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "CHARMELEON"
+   }
+  ],
+  "CHARMELEON": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "CHARIZARD"
+   }
+  ],
+  "SQUIRTLE": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "WARTORTLE"
+   }
+  ],
+  "WARTORTLE": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "BLASTOISE"
+   }
+  ],
+  "CATERPIE": [
+   {
+    "method": "LEVEL",
+    "param": "7",
+    "to": "METAPOD"
+   }
+  ],
+  "METAPOD": [
+   {
+    "method": "LEVEL",
+    "param": "10",
+    "to": "BUTTERFREE"
+   }
+  ],
+  "WEEDLE": [
+   {
+    "method": "LEVEL",
+    "param": "7",
+    "to": "KAKUNA"
+   }
+  ],
+  "KAKUNA": [
+   {
+    "method": "LEVEL",
+    "param": "10",
+    "to": "BEEDRILL"
+   }
+  ],
+  "PIDGEY": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "PIDGEOTTO"
+   }
+  ],
+  "PIDGEOTTO": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "PIDGEOT"
+   }
+  ],
+  "RATTATA": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "RATICATE"
+   }
+  ],
+  "SPEAROW": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "FEAROW"
+   }
+  ],
+  "EKANS": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "ARBOK"
+   }
+  ],
+  "PIKACHU": [
+   {
+    "method": "ITEM",
+    "param": "THUNDER_STONE",
+    "to": "RAICHU"
+   }
+  ],
+  "SANDSHREW": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "SANDSLASH"
+   }
+  ],
+  "NIDORAN_F": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "NIDORINA"
+   }
+  ],
+  "NIDORINA": [
+   {
+    "method": "ITEM",
+    "param": "MOON_STONE",
+    "to": "NIDOQUEEN"
+   }
+  ],
+  "NIDORAN_M": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "NIDORINO"
+   }
+  ],
+  "NIDORINO": [
+   {
+    "method": "ITEM",
+    "param": "MOON_STONE",
+    "to": "NIDOKING"
+   }
+  ],
+  "CLEFAIRY": [
+   {
+    "method": "ITEM",
+    "param": "MOON_STONE",
+    "to": "CLEFABLE"
+   }
+  ],
+  "VULPIX": [
+   {
+    "method": "ITEM",
+    "param": "FIRE_STONE",
+    "to": "NINETALES"
+   }
+  ],
+  "JIGGLYPUFF": [
+   {
+    "method": "ITEM",
+    "param": "MOON_STONE",
+    "to": "WIGGLYTUFF"
+   }
+  ],
+  "ZUBAT": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "GOLBAT"
+   }
+  ],
+  "GOLBAT": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "CROBAT"
+   }
+  ],
+  "ODDISH": [
+   {
+    "method": "LEVEL",
+    "param": "21",
+    "to": "GLOOM"
+   }
+  ],
+  "GLOOM": [
+   {
+    "method": "ITEM",
+    "param": "LEAF_STONE",
+    "to": "VILEPLUME"
+   },
+   {
+    "method": "ITEM",
+    "param": "SUN_STONE",
+    "to": "BELLOSSOM"
+   }
+  ],
+  "PARAS": [
+   {
+    "method": "LEVEL",
+    "param": "24",
+    "to": "PARASECT"
+   }
+  ],
+  "VENONAT": [
+   {
+    "method": "LEVEL",
+    "param": "31",
+    "to": "VENOMOTH"
+   }
+  ],
+  "DIGLETT": [
+   {
+    "method": "LEVEL",
+    "param": "26",
+    "to": "DUGTRIO"
+   }
+  ],
+  "MEOWTH": [
+   {
+    "method": "LEVEL",
+    "param": "28",
+    "to": "PERSIAN"
+   }
+  ],
+  "PSYDUCK": [
+   {
+    "method": "LEVEL",
+    "param": "33",
+    "to": "GOLDUCK"
+   }
+  ],
+  "MANKEY": [
+   {
+    "method": "LEVEL",
+    "param": "28",
+    "to": "PRIMEAPE"
+   }
+  ],
+  "PRIMEAPE": [
+   {
+    "method": "LEVEL_NIGHT",
+    "param": "44",
+    "to": "ANNIHILAPE"
+   }
+  ],
+  "GROWLITHE": [
+   {
+    "method": "ITEM",
+    "param": "FIRE_STONE",
+    "to": "ARCANINE"
+   }
+  ],
+  "POLIWAG": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "POLIWHIRL"
+   }
+  ],
+  "POLIWHIRL": [
+   {
+    "method": "ITEM",
+    "param": "WATER_STONE",
+    "to": "POLIWRATH"
+   },
+   {
+    "method": "ITEM_HOLD",
+    "param": "KINGS_ROCK",
+    "to": "POLITOED"
+   }
+  ],
+  "ABRA": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "KADABRA"
+   }
+  ],
+  "KADABRA": [
+   {
+    "method": "LEVEL",
+    "param": "42",
+    "to": "ALAKAZAM"
+   }
+  ],
+  "MACHOP": [
+   {
+    "method": "LEVEL",
+    "param": "28",
+    "to": "MACHOKE"
+   }
+  ],
+  "MACHOKE": [
+   {
+    "method": "LEVEL",
+    "param": "38",
+    "to": "MACHAMP"
+   }
+  ],
+  "BELLSPROUT": [
+   {
+    "method": "LEVEL",
+    "param": "21",
+    "to": "WEEPINBELL"
+   }
+  ],
+  "WEEPINBELL": [
+   {
+    "method": "ITEM",
+    "param": "LEAF_STONE",
+    "to": "VICTREEBEL"
+   }
+  ],
+  "TENTACOOL": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "TENTACRUEL"
+   }
+  ],
+  "GEODUDE": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "GRAVELER"
+   }
+  ],
+  "GRAVELER": [
+   {
+    "method": "LEVEL",
+    "param": "38",
+    "to": "GOLEM"
+   }
+  ],
+  "PONYTA": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "RAPIDASH"
+   }
+  ],
+  "SLOWPOKE": [
+   {
+    "method": "LEVEL",
+    "param": "37",
+    "to": "SLOWBRO"
+   },
+   {
+    "method": "ITEM_HOLD",
+    "param": "KINGS_ROCK",
+    "to": "SLOWKING"
+   }
+  ],
+  "MAGNEMITE": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "MAGNETON"
+   }
+  ],
+  "MAGNETON": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "METAL_COAT",
+    "to": "MAGNEZONE"
+   }
+  ],
+  "DODUO": [
+   {
+    "method": "LEVEL",
+    "param": "31",
+    "to": "DODRIO"
+   }
+  ],
+  "SEEL": [
+   {
+    "method": "LEVEL",
+    "param": "34",
+    "to": "DEWGONG"
+   }
+  ],
+  "GRIMER": [
+   {
+    "method": "LEVEL",
+    "param": "38",
+    "to": "MUK"
+   }
+  ],
+  "SHELLDER": [
+   {
+    "method": "ITEM",
+    "param": "WATER_STONE",
+    "to": "CLOYSTER"
+   }
+  ],
+  "GASTLY": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "HAUNTER"
+   }
+  ],
+  "HAUNTER": [
+   {
+    "method": "LEVEL",
+    "param": "42",
+    "to": "GENGAR"
+   }
+  ],
+  "ONIX": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "METAL_COAT",
+    "to": "STEELIX"
+   }
+  ],
+  "DROWZEE": [
+   {
+    "method": "LEVEL",
+    "param": "26",
+    "to": "HYPNO"
+   }
+  ],
+  "KRABBY": [
+   {
+    "method": "LEVEL",
+    "param": "28",
+    "to": "KINGLER"
+   }
+  ],
+  "VOLTORB": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "ELECTRODE"
+   }
+  ],
+  "EXEGGCUTE": [
+   {
+    "method": "ITEM",
+    "param": "LEAF_STONE",
+    "to": "EXEGGUTOR"
+   }
+  ],
+  "CUBONE": [
+   {
+    "method": "LEVEL",
+    "param": "28",
+    "to": "MAROWAK"
+   }
+  ],
+  "LICKITUNG": [
+   {
+    "method": "MOVE",
+    "param": "ROLLOUT",
+    "to": "LICKILICKY",
+    "learnLevel": 35
+   }
+  ],
+  "KOFFING": [
+   {
+    "method": "LEVEL",
+    "param": "35",
+    "to": "WEEZING"
+   }
+  ],
+  "RHYHORN": [
+   {
+    "method": "LEVEL",
+    "param": "42",
+    "to": "RHYDON"
+   }
+  ],
+  "RHYDON": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "METAL_COAT",
+    "to": "RHYPERIOR"
+   }
+  ],
+  "CHANSEY": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "BLISSEY"
+   }
+  ],
+  "TANGELA": [
+   {
+    "method": "MOVE",
+    "param": "ANCIENT_POWER",
+    "to": "TANGROWTH",
+    "learnLevel": 26
+   }
+  ],
+  "HORSEA": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "SEADRA"
+   }
+  ],
+  "SEADRA": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "DRAGON_SCALE",
+    "to": "KINGDRA"
+   }
+  ],
+  "GOLDEEN": [
+   {
+    "method": "LEVEL",
+    "param": "33",
+    "to": "SEAKING"
+   }
+  ],
+  "STARYU": [
+   {
+    "method": "ITEM",
+    "param": "WATER_STONE",
+    "to": "STARMIE"
+   }
+  ],
+  "SCYTHER": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "METAL_COAT",
+    "to": "SCIZOR"
+   },
+   {
+    "method": "LEVEL_LOCATION",
+    "param": "MAPSEC_MT_SILVER",
+    "to": "KLEAVOR"
+   },
+   {
+    "method": "LEVEL_LOCATION",
+    "param": "MAPSEC_VICTORY_ROAD",
+    "to": "KLEAVOR"
+   }
+  ],
+  "ELECTABUZZ": [
+   {
+    "method": "ITEM",
+    "param": "THUNDER_STONE",
+    "to": "ELECTIVIRE"
+   }
+  ],
+  "MAGMAR": [
+   {
+    "method": "ITEM",
+    "param": "FIRE_STONE",
+    "to": "MAGMORTAR"
+   }
+  ],
+  "MAGIKARP": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "GYARADOS"
+   }
+  ],
+  "EEVEE": [
+   {
+    "method": "ITEM",
+    "param": "THUNDER_STONE",
+    "to": "JOLTEON"
+   },
+   {
+    "method": "ITEM",
+    "param": "WATER_STONE",
+    "to": "VAPOREON"
+   },
+   {
+    "method": "ITEM",
+    "param": "FIRE_STONE",
+    "to": "FLAREON"
+   },
+   {
+    "method": "FRIENDSHIP_DAY",
+    "param": "0",
+    "to": "ESPEON"
+   },
+   {
+    "method": "FRIENDSHIP_NIGHT",
+    "param": "0",
+    "to": "UMBREON"
+   },
+   {
+    "method": "ITEM",
+    "param": "LEAF_STONE",
+    "to": "LEAFEON"
+   },
+   {
+    "method": "ITEM_HOLD",
+    "param": "NEVER_MELT_ICE",
+    "to": "GLACEON"
+   },
+   {
+    "method": "ITEM_HOLD",
+    "param": "HEART_SCALE",
+    "to": "SYLVEON"
+   }
+  ],
+  "PORYGON": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "UP_GRADE",
+    "to": "PORYGON2"
+   }
+  ],
+  "OMANYTE": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "OMASTAR"
+   }
+  ],
+  "KABUTO": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "KABUTOPS"
+   }
+  ],
+  "DRATINI": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "DRAGONAIR"
+   }
+  ],
+  "DRAGONAIR": [
+   {
+    "method": "LEVEL",
+    "param": "55",
+    "to": "DRAGONITE"
+   }
+  ],
+  "CHIKORITA": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "BAYLEEF"
+   }
+  ],
+  "BAYLEEF": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "MEGANIUM"
+   }
+  ],
+  "CYNDAQUIL": [
+   {
+    "method": "LEVEL",
+    "param": "14",
+    "to": "QUILAVA"
+   }
+  ],
+  "QUILAVA": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "TYPHLOSION"
+   }
+  ],
+  "TOTODILE": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "CROCONAW"
+   }
+  ],
+  "CROCONAW": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "FERALIGATR"
+   }
+  ],
+  "SENTRET": [
+   {
+    "method": "LEVEL",
+    "param": "15",
+    "to": "FURRET"
+   }
+  ],
+  "HOOTHOOT": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "NOCTOWL"
+   }
+  ],
+  "LEDYBA": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "LEDIAN"
+   }
+  ],
+  "SPINARAK": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "ARIADOS"
+   }
+  ],
+  "CHINCHOU": [
+   {
+    "method": "LEVEL",
+    "param": "27",
+    "to": "LANTURN"
+   }
+  ],
+  "PICHU": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "PIKACHU"
+   }
+  ],
+  "CLEFFA": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "CLEFAIRY"
+   }
+  ],
+  "IGGLYBUFF": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "JIGGLYPUFF"
+   }
+  ],
+  "TOGEPI": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "TOGETIC"
+   }
+  ],
+  "TOGETIC": [
+   {
+    "method": "ITEM_HOLD_DAY",
+    "param": "HEART_SCALE",
+    "to": "TOGEKISS"
+   }
+  ],
+  "NATU": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "XATU"
+   }
+  ],
+  "MAREEP": [
+   {
+    "method": "LEVEL",
+    "param": "15",
+    "to": "FLAAFFY"
+   }
+  ],
+  "FLAAFFY": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "AMPHAROS"
+   }
+  ],
+  "MARILL": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "AZUMARILL"
+   }
+  ],
+  "HOPPIP": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "SKIPLOOM"
+   }
+  ],
+  "SKIPLOOM": [
+   {
+    "method": "LEVEL",
+    "param": "27",
+    "to": "JUMPLUFF"
+   }
+  ],
+  "AIPOM": [
+   {
+    "method": "MOVE",
+    "param": "TICKLE",
+    "to": "AMBIPOM",
+    "learnLevel": 25
+   }
+  ],
+  "SUNKERN": [
+   {
+    "method": "ITEM",
+    "param": "SUN_STONE",
+    "to": "SUNFLORA"
+   }
+  ],
+  "YANMA": [
+   {
+    "method": "MOVE",
+    "param": "ANCIENT_POWER",
+    "to": "YANMEGA",
+    "learnLevel": 33
+   }
+  ],
+  "WOOPER": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "QUAGSIRE"
+   }
+  ],
+  "MURKROW": [
+   {
+    "method": "LEVEL_NIGHT",
+    "param": "30",
+    "to": "HONCHKROW"
+   }
+  ],
+  "MISDREAVUS": [
+   {
+    "method": "ITEM_HOLD_NIGHT",
+    "param": "SPELL_TAG",
+    "to": "MISMAGIUS"
+   }
+  ],
+  "PINECO": [
+   {
+    "method": "LEVEL",
+    "param": "31",
+    "to": "FORRETRESS"
+   }
+  ],
+  "GLIGAR": [
+   {
+    "method": "LEVEL_NIGHT",
+    "param": "36",
+    "to": "GLISCOR"
+   }
+  ],
+  "SNUBBULL": [
+   {
+    "method": "LEVEL",
+    "param": "23",
+    "to": "GRANBULL"
+   }
+  ],
+  "SNEASEL": [
+   {
+    "method": "LEVEL_NIGHT",
+    "param": "35",
+    "to": "WEAVILE"
+   }
+  ],
+  "TEDDIURSA": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "URSARING"
+   }
+  ],
+  "SLUGMA": [
+   {
+    "method": "LEVEL",
+    "param": "38",
+    "to": "MAGCARGO"
+   }
+  ],
+  "SWINUB": [
+   {
+    "method": "LEVEL",
+    "param": "33",
+    "to": "PILOSWINE"
+   }
+  ],
+  "PILOSWINE": [
+   {
+    "method": "MOVE",
+    "param": "ANCIENT_POWER",
+    "to": "MAMOSWINE",
+    "learnLevel": 38
+   }
+  ],
+  "REMORAID": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "OCTILLERY"
+   }
+  ],
+  "HOUNDOUR": [
+   {
+    "method": "LEVEL",
+    "param": "24",
+    "to": "HOUNDOOM"
+   }
+  ],
+  "PHANPY": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "DONPHAN"
+   }
+  ],
+  "PORYGON2": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "UP_GRADE",
+    "to": "PORYGON_Z"
+   }
+  ],
+  "TYROGUE": [
+   {
+    "method": "LEVEL_ATK_LT_DEF",
+    "param": "20",
+    "to": "HITMONCHAN"
+   },
+   {
+    "method": "LEVEL_ATK_GT_DEF",
+    "param": "20",
+    "to": "HITMONLEE"
+   },
+   {
+    "method": "LEVEL_ATK_EQ_DEF",
+    "param": "20",
+    "to": "HITMONTOP"
+   }
+  ],
+  "SMOOCHUM": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "JYNX"
+   }
+  ],
+  "ELEKID": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "ELECTABUZZ"
+   }
+  ],
+  "MAGBY": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "MAGMAR"
+   }
+  ],
+  "LARVITAR": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "PUPITAR"
+   }
+  ],
+  "PUPITAR": [
+   {
+    "method": "LEVEL",
+    "param": "55",
+    "to": "TYRANITAR"
+   }
+  ],
+  "TREECKO": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "GROVYLE"
+   }
+  ],
+  "GROVYLE": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "SCEPTILE"
+   }
+  ],
+  "TORCHIC": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "COMBUSKEN"
+   }
+  ],
+  "COMBUSKEN": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "BLAZIKEN"
+   }
+  ],
+  "MUDKIP": [
+   {
+    "method": "LEVEL",
+    "param": "16",
+    "to": "MARSHTOMP"
+   }
+  ],
+  "MARSHTOMP": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "SWAMPERT"
+   }
+  ],
+  "POOCHYENA": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "MIGHTYENA"
+   }
+  ],
+  "ZIGZAGOON": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "LINOONE"
+   }
+  ],
+  "WURMPLE": [
+   {
+    "method": "LEVEL_SILCOON",
+    "param": "7",
+    "to": "SILCOON"
+   },
+   {
+    "method": "LEVEL_CASCOON",
+    "param": "7",
+    "to": "CASCOON"
+   }
+  ],
+  "SILCOON": [
+   {
+    "method": "LEVEL",
+    "param": "10",
+    "to": "BEAUTIFLY"
+   }
+  ],
+  "CASCOON": [
+   {
+    "method": "LEVEL",
+    "param": "10",
+    "to": "DUSTOX"
+   }
+  ],
+  "LOTAD": [
+   {
+    "method": "LEVEL",
+    "param": "14",
+    "to": "LOMBRE"
+   }
+  ],
+  "LOMBRE": [
+   {
+    "method": "ITEM",
+    "param": "WATER_STONE",
+    "to": "LUDICOLO"
+   }
+  ],
+  "SEEDOT": [
+   {
+    "method": "LEVEL",
+    "param": "14",
+    "to": "NUZLEAF"
+   }
+  ],
+  "NUZLEAF": [
+   {
+    "method": "ITEM",
+    "param": "LEAF_STONE",
+    "to": "SHIFTRY"
+   }
+  ],
+  "NINCADA": [
+   {
+    "method": "LEVEL_NINJASK",
+    "param": "20",
+    "to": "NINJASK"
+   },
+   {
+    "method": "LEVEL_SHEDINJA",
+    "param": "20",
+    "to": "SHEDINJA"
+   }
+  ],
+  "TAILLOW": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "SWELLOW"
+   }
+  ],
+  "SHROOMISH": [
+   {
+    "method": "LEVEL",
+    "param": "23",
+    "to": "BRELOOM"
+   }
+  ],
+  "WINGULL": [
+   {
+    "method": "LEVEL",
+    "param": "25",
+    "to": "PELIPPER"
+   }
+  ],
+  "SURSKIT": [
+   {
+    "method": "LEVEL",
+    "param": "22",
+    "to": "MASQUERAIN"
+   }
+  ],
+  "WAILMER": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "WAILORD"
+   }
+  ],
+  "SKITTY": [
+   {
+    "method": "ITEM",
+    "param": "MOON_STONE",
+    "to": "DELCATTY"
+   }
+  ],
+  "BALTOY": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "CLAYDOL"
+   }
+  ],
+  "NOSEPASS": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "THUNDER_STONE",
+    "to": "PROBOPASS"
+   }
+  ],
+  "BARBOACH": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "WHISCASH"
+   }
+  ],
+  "CORPHISH": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "CRAWDAUNT"
+   }
+  ],
+  "FEEBAS": [
+   {
+    "method": "BEAUTY",
+    "param": "170",
+    "to": "MILOTIC"
+   }
+  ],
+  "CARVANHA": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "SHARPEDO"
+   }
+  ],
+  "TRAPINCH": [
+   {
+    "method": "LEVEL",
+    "param": "35",
+    "to": "VIBRAVA"
+   }
+  ],
+  "VIBRAVA": [
+   {
+    "method": "LEVEL",
+    "param": "45",
+    "to": "FLYGON"
+   }
+  ],
+  "MAKUHITA": [
+   {
+    "method": "LEVEL",
+    "param": "24",
+    "to": "HARIYAMA"
+   }
+  ],
+  "ELECTRIKE": [
+   {
+    "method": "LEVEL",
+    "param": "26",
+    "to": "MANECTRIC"
+   }
+  ],
+  "NUMEL": [
+   {
+    "method": "LEVEL",
+    "param": "33",
+    "to": "CAMERUPT"
+   }
+  ],
+  "SPHEAL": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "SEALEO"
+   }
+  ],
+  "SEALEO": [
+   {
+    "method": "LEVEL",
+    "param": "44",
+    "to": "WALREIN"
+   }
+  ],
+  "CACNEA": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "CACTURNE"
+   }
+  ],
+  "SNORUNT": [
+   {
+    "method": "LEVEL",
+    "param": "42",
+    "to": "GLALIE"
+   },
+   {
+    "method": "LEVEL_FEMALE_MORNING",
+    "param": "42",
+    "to": "FROSLASS"
+   }
+  ],
+  "AZURILL": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "MARILL"
+   }
+  ],
+  "SPOINK": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "GRUMPIG"
+   }
+  ],
+  "MEDITITE": [
+   {
+    "method": "LEVEL",
+    "param": "37",
+    "to": "MEDICHAM"
+   }
+  ],
+  "SWABLU": [
+   {
+    "method": "LEVEL",
+    "param": "35",
+    "to": "ALTARIA"
+   }
+  ],
+  "WYNAUT": [
+   {
+    "method": "LEVEL",
+    "param": "15",
+    "to": "WOBBUFFET"
+   }
+  ],
+  "DUSKULL": [
+   {
+    "method": "LEVEL",
+    "param": "37",
+    "to": "DUSCLOPS"
+   }
+  ],
+  "DUSCLOPS": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "SPELL_TAG",
+    "to": "DUSKNOIR"
+   }
+  ],
+  "ROSELIA": [
+   {
+    "method": "BEAUTY",
+    "param": "70",
+    "to": "ROSERADE"
+   }
+  ],
+  "SLAKOTH": [
+   {
+    "method": "LEVEL",
+    "param": "18",
+    "to": "VIGOROTH"
+   }
+  ],
+  "VIGOROTH": [
+   {
+    "method": "LEVEL",
+    "param": "36",
+    "to": "SLAKING"
+   }
+  ],
+  "GULPIN": [
+   {
+    "method": "LEVEL",
+    "param": "26",
+    "to": "SWALOT"
+   }
+  ],
+  "WHISMUR": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "LOUDRED"
+   }
+  ],
+  "LOUDRED": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "EXPLOUD"
+   }
+  ],
+  "CLAMPERL": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "DEEP_SEA_TOOTH",
+    "to": "HUNTAIL"
+   },
+   {
+    "method": "ITEM_HOLD",
+    "param": "DEEP_SEA_SCALE",
+    "to": "GOREBYSS"
+   }
+  ],
+  "SHUPPET": [
+   {
+    "method": "LEVEL",
+    "param": "37",
+    "to": "BANETTE"
+   }
+  ],
+  "ARON": [
+   {
+    "method": "LEVEL",
+    "param": "32",
+    "to": "LAIRON"
+   }
+  ],
+  "LAIRON": [
+   {
+    "method": "LEVEL",
+    "param": "42",
+    "to": "AGGRON"
+   }
+  ],
+  "LILEEP": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "CRADILY"
+   }
+  ],
+  "ANORITH": [
+   {
+    "method": "LEVEL",
+    "param": "40",
+    "to": "ARMALDO"
+   }
+  ],
+  "RALTS": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "KIRLIA"
+   }
+  ],
+  "KIRLIA": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "GARDEVOIR"
+   },
+   {
+    "method": "LEVEL_MALE_MORNING",
+    "param": "30",
+    "to": "GALLADE"
+   }
+  ],
+  "BAGON": [
+   {
+    "method": "LEVEL",
+    "param": "30",
+    "to": "SHELGON"
+   }
+  ],
+  "SHELGON": [
+   {
+    "method": "LEVEL",
+    "param": "50",
+    "to": "SALAMENCE"
+   }
+  ],
+  "BELDUM": [
+   {
+    "method": "LEVEL",
+    "param": "20",
+    "to": "METANG"
+   }
+  ],
+  "METANG": [
+   {
+    "method": "LEVEL",
+    "param": "45",
+    "to": "METAGROSS"
+   }
+  ],
+  "BONSLY": [
+   {
+    "method": "MOVE",
+    "param": "MIMIC",
+    "to": "SUDOWOODO",
+    "learnLevel": 16
+   }
+  ],
+  "BUDEW": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "ROSELIA"
+   }
+  ],
+  "CHINGLING": [
+   {
+    "method": "FRIENDSHIP_NIGHT",
+    "param": "0",
+    "to": "CHIMECHO"
+   }
+  ],
+  "HAPPINY": [
+   {
+    "method": "ITEM_HOLD",
+    "param": "HEART_SCALE",
+    "to": "CHANSEY"
+   }
+  ],
+  "MANTYKE": [
+   {
+    "method": "MOVE",
+    "param": "WATER_PULSE",
+    "to": "MANTINE",
+    "learnLevel": 28
+   }
+  ],
+  "MIME_JR": [
+   {
+    "method": "MOVE",
+    "param": "MIMIC",
+    "to": "MR_MIME",
+    "learnLevel": 18
+   }
+  ],
+  "MUNCHLAX": [
+   {
+    "method": "FRIENDSHIP",
+    "param": "0",
+    "to": "SNORLAX"
+   }
+  ],
+  "GIRAFARIG": [
+   {
+    "method": "MOVE",
+    "param": "SIGNAL_BEAM",
+    "to": "FARIGIRAF",
+    "learnLevel": 35
+   }
+  ],
+  "DUNSPARCE": [
+   {
+    "method": "MOVE",
+    "param": "DRILL_PECK",
+    "to": "DUDUNSPARCE",
+    "learnLevel": 32
+   }
+  ],
+  "STANTLER": [
+   {
+    "method": "MOVE",
+    "param": "PSYCHO_CUT",
+    "to": "WYRDEER",
+    "learnLevel": 42
+   }
+  ],
+  "URSARING": [
+   {
+    "method": "LEVEL_NIGHT",
+    "param": "42",
+    "to": "URSALUNA"
+   },
+   {
+    "method": "LEVEL_LOCATION",
+    "param": "MAPSEC_MT_MOON",
+    "to": "URSALUNA_BLOODMOON"
+   }
+  ]
+ },
+ "names": {
+  "NONE": "??????????",
+  "BULBASAUR": "BULBASAUR",
+  "IVYSAUR": "IVYSAUR",
+  "VENUSAUR": "VENUSAUR",
+  "CHARMANDER": "CHARMANDER",
+  "CHARMELEON": "CHARMELEON",
+  "CHARIZARD": "CHARIZARD",
+  "SQUIRTLE": "SQUIRTLE",
+  "WARTORTLE": "WARTORTLE",
+  "BLASTOISE": "BLASTOISE",
+  "CATERPIE": "CATERPIE",
+  "METAPOD": "METAPOD",
+  "BUTTERFREE": "BUTTERFREE",
+  "WEEDLE": "WEEDLE",
+  "KAKUNA": "KAKUNA",
+  "BEEDRILL": "BEEDRILL",
+  "PIDGEY": "PIDGEY",
+  "PIDGEOTTO": "PIDGEOTTO",
+  "PIDGEOT": "PIDGEOT",
+  "RATTATA": "RATTATA",
+  "RATICATE": "RATICATE",
+  "SPEAROW": "SPEAROW",
+  "FEAROW": "FEAROW",
+  "EKANS": "EKANS",
+  "ARBOK": "ARBOK",
+  "PIKACHU": "PIKACHU",
+  "RAICHU": "RAICHU",
+  "SANDSHREW": "SANDSHREW",
+  "SANDSLASH": "SANDSLASH",
+  "NIDORAN_F": "NIDORAN\u2640",
+  "NIDORINA": "NIDORINA",
+  "NIDOQUEEN": "NIDOQUEEN",
+  "NIDORAN_M": "NIDORAN\u2642",
+  "NIDORINO": "NIDORINO",
+  "NIDOKING": "NIDOKING",
+  "CLEFAIRY": "CLEFAIRY",
+  "CLEFABLE": "CLEFABLE",
+  "VULPIX": "VULPIX",
+  "NINETALES": "NINETALES",
+  "JIGGLYPUFF": "JIGGLYPUFF",
+  "WIGGLYTUFF": "WIGGLYTUFF",
+  "ZUBAT": "ZUBAT",
+  "GOLBAT": "GOLBAT",
+  "ODDISH": "ODDISH",
+  "GLOOM": "GLOOM",
+  "VILEPLUME": "VILEPLUME",
+  "PARAS": "PARAS",
+  "PARASECT": "PARASECT",
+  "VENONAT": "VENONAT",
+  "VENOMOTH": "VENOMOTH",
+  "DIGLETT": "DIGLETT",
+  "DUGTRIO": "DUGTRIO",
+  "MEOWTH": "MEOWTH",
+  "PERSIAN": "PERSIAN",
+  "PSYDUCK": "PSYDUCK",
+  "GOLDUCK": "GOLDUCK",
+  "MANKEY": "MANKEY",
+  "PRIMEAPE": "PRIMEAPE",
+  "GROWLITHE": "GROWLITHE",
+  "ARCANINE": "ARCANINE",
+  "POLIWAG": "POLIWAG",
+  "POLIWHIRL": "POLIWHIRL",
+  "POLIWRATH": "POLIWRATH",
+  "ABRA": "ABRA",
+  "KADABRA": "KADABRA",
+  "ALAKAZAM": "ALAKAZAM",
+  "MACHOP": "MACHOP",
+  "MACHOKE": "MACHOKE",
+  "MACHAMP": "MACHAMP",
+  "BELLSPROUT": "BELLSPROUT",
+  "WEEPINBELL": "WEEPINBELL",
+  "VICTREEBEL": "VICTREEBEL",
+  "TENTACOOL": "TENTACOOL",
+  "TENTACRUEL": "TENTACRUEL",
+  "GEODUDE": "GEODUDE",
+  "GRAVELER": "GRAVELER",
+  "GOLEM": "GOLEM",
+  "PONYTA": "PONYTA",
+  "RAPIDASH": "RAPIDASH",
+  "SLOWPOKE": "SLOWPOKE",
+  "SLOWBRO": "SLOWBRO",
+  "MAGNEMITE": "MAGNEMITE",
+  "MAGNETON": "MAGNETON",
+  "FARFETCHD": "FARFETCH'D",
+  "DODUO": "DODUO",
+  "DODRIO": "DODRIO",
+  "SEEL": "SEEL",
+  "DEWGONG": "DEWGONG",
+  "GRIMER": "GRIMER",
+  "MUK": "MUK",
+  "SHELLDER": "SHELLDER",
+  "CLOYSTER": "CLOYSTER",
+  "GASTLY": "GASTLY",
+  "HAUNTER": "HAUNTER",
+  "GENGAR": "GENGAR",
+  "ONIX": "ONIX",
+  "DROWZEE": "DROWZEE",
+  "HYPNO": "HYPNO",
+  "KRABBY": "KRABBY",
+  "KINGLER": "KINGLER",
+  "VOLTORB": "VOLTORB",
+  "ELECTRODE": "ELECTRODE",
+  "EXEGGCUTE": "EXEGGCUTE",
+  "EXEGGUTOR": "EXEGGUTOR",
+  "CUBONE": "CUBONE",
+  "MAROWAK": "MAROWAK",
+  "HITMONLEE": "HITMONLEE",
+  "HITMONCHAN": "HITMONCHAN",
+  "LICKITUNG": "LICKITUNG",
+  "KOFFING": "KOFFING",
+  "WEEZING": "WEEZING",
+  "RHYHORN": "RHYHORN",
+  "RHYDON": "RHYDON",
+  "CHANSEY": "CHANSEY",
+  "TANGELA": "TANGELA",
+  "KANGASKHAN": "KANGASKHAN",
+  "HORSEA": "HORSEA",
+  "SEADRA": "SEADRA",
+  "GOLDEEN": "GOLDEEN",
+  "SEAKING": "SEAKING",
+  "STARYU": "STARYU",
+  "STARMIE": "STARMIE",
+  "MR_MIME": "MR. MIME",
+  "SCYTHER": "SCYTHER",
+  "JYNX": "JYNX",
+  "ELECTABUZZ": "ELECTABUZZ",
+  "MAGMAR": "MAGMAR",
+  "PINSIR": "PINSIR",
+  "TAUROS": "TAUROS",
+  "MAGIKARP": "MAGIKARP",
+  "GYARADOS": "GYARADOS",
+  "LAPRAS": "LAPRAS",
+  "DITTO": "DITTO",
+  "EEVEE": "EEVEE",
+  "VAPOREON": "VAPOREON",
+  "JOLTEON": "JOLTEON",
+  "FLAREON": "FLAREON",
+  "PORYGON": "PORYGON",
+  "OMANYTE": "OMANYTE",
+  "OMASTAR": "OMASTAR",
+  "KABUTO": "KABUTO",
+  "KABUTOPS": "KABUTOPS",
+  "AERODACTYL": "AERODACTYL",
+  "SNORLAX": "SNORLAX",
+  "ARTICUNO": "ARTICUNO",
+  "ZAPDOS": "ZAPDOS",
+  "MOLTRES": "MOLTRES",
+  "DRATINI": "DRATINI",
+  "DRAGONAIR": "DRAGONAIR",
+  "DRAGONITE": "DRAGONITE",
+  "MEWTWO": "MEWTWO",
+  "MEW": "MEW",
+  "CHIKORITA": "CHIKORITA",
+  "BAYLEEF": "BAYLEEF",
+  "MEGANIUM": "MEGANIUM",
+  "CYNDAQUIL": "CYNDAQUIL",
+  "QUILAVA": "QUILAVA",
+  "TYPHLOSION": "TYPHLOSION",
+  "TOTODILE": "TOTODILE",
+  "CROCONAW": "CROCONAW",
+  "FERALIGATR": "FERALIGATR",
+  "SENTRET": "SENTRET",
+  "FURRET": "FURRET",
+  "HOOTHOOT": "HOOTHOOT",
+  "NOCTOWL": "NOCTOWL",
+  "LEDYBA": "LEDYBA",
+  "LEDIAN": "LEDIAN",
+  "SPINARAK": "SPINARAK",
+  "ARIADOS": "ARIADOS",
+  "CROBAT": "CROBAT",
+  "CHINCHOU": "CHINCHOU",
+  "LANTURN": "LANTURN",
+  "PICHU": "PICHU",
+  "CLEFFA": "CLEFFA",
+  "IGGLYBUFF": "IGGLYBUFF",
+  "TOGEPI": "TOGEPI",
+  "TOGETIC": "TOGETIC",
+  "NATU": "NATU",
+  "XATU": "XATU",
+  "MAREEP": "MAREEP",
+  "FLAAFFY": "FLAAFFY",
+  "AMPHAROS": "AMPHAROS",
+  "BELLOSSOM": "BELLOSSOM",
+  "MARILL": "MARILL",
+  "AZUMARILL": "AZUMARILL",
+  "SUDOWOODO": "SUDOWOODO",
+  "POLITOED": "POLITOED",
+  "HOPPIP": "HOPPIP",
+  "SKIPLOOM": "SKIPLOOM",
+  "JUMPLUFF": "JUMPLUFF",
+  "AIPOM": "AIPOM",
+  "SUNKERN": "SUNKERN",
+  "SUNFLORA": "SUNFLORA",
+  "YANMA": "YANMA",
+  "WOOPER": "WOOPER",
+  "QUAGSIRE": "QUAGSIRE",
+  "ESPEON": "ESPEON",
+  "UMBREON": "UMBREON",
+  "MURKROW": "MURKROW",
+  "SLOWKING": "SLOWKING",
+  "MISDREAVUS": "MISDREAVUS",
+  "UNOWN": "UNOWN",
+  "WOBBUFFET": "WOBBUFFET",
+  "GIRAFARIG": "GIRAFARIG",
+  "PINECO": "PINECO",
+  "FORRETRESS": "FORRETRESS",
+  "DUNSPARCE": "DUNSPARCE",
+  "GLIGAR": "GLIGAR",
+  "STEELIX": "STEELIX",
+  "SNUBBULL": "SNUBBULL",
+  "GRANBULL": "GRANBULL",
+  "QWILFISH": "QWILFISH",
+  "SCIZOR": "SCIZOR",
+  "SHUCKLE": "SHUCKLE",
+  "HERACROSS": "HERACROSS",
+  "SNEASEL": "SNEASEL",
+  "TEDDIURSA": "TEDDIURSA",
+  "URSARING": "URSARING",
+  "SLUGMA": "SLUGMA",
+  "MAGCARGO": "MAGCARGO",
+  "SWINUB": "SWINUB",
+  "PILOSWINE": "PILOSWINE",
+  "CORSOLA": "CORSOLA",
+  "REMORAID": "REMORAID",
+  "OCTILLERY": "OCTILLERY",
+  "DELIBIRD": "DELIBIRD",
+  "MANTINE": "MANTINE",
+  "SKARMORY": "SKARMORY",
+  "HOUNDOUR": "HOUNDOUR",
+  "HOUNDOOM": "HOUNDOOM",
+  "KINGDRA": "KINGDRA",
+  "PHANPY": "PHANPY",
+  "DONPHAN": "DONPHAN",
+  "PORYGON2": "PORYGON2",
+  "STANTLER": "STANTLER",
+  "SMEARGLE": "SMEARGLE",
+  "TYROGUE": "TYROGUE",
+  "HITMONTOP": "HITMONTOP",
+  "SMOOCHUM": "SMOOCHUM",
+  "ELEKID": "ELEKID",
+  "MAGBY": "MAGBY",
+  "MILTANK": "MILTANK",
+  "BLISSEY": "BLISSEY",
+  "RAIKOU": "RAIKOU",
+  "ENTEI": "ENTEI",
+  "SUICUNE": "SUICUNE",
+  "LARVITAR": "LARVITAR",
+  "PUPITAR": "PUPITAR",
+  "TYRANITAR": "TYRANITAR",
+  "LUGIA": "LUGIA",
+  "HO_OH": "HO-OH",
+  "CELEBI": "CELEBI",
+  "OLD_UNOWN_B": "?",
+  "OLD_UNOWN_C": "?",
+  "OLD_UNOWN_D": "?",
+  "OLD_UNOWN_E": "?",
+  "OLD_UNOWN_F": "?",
+  "OLD_UNOWN_G": "?",
+  "OLD_UNOWN_H": "?",
+  "OLD_UNOWN_I": "?",
+  "OLD_UNOWN_J": "?",
+  "OLD_UNOWN_K": "?",
+  "OLD_UNOWN_L": "?",
+  "OLD_UNOWN_M": "?",
+  "OLD_UNOWN_N": "?",
+  "OLD_UNOWN_O": "?",
+  "OLD_UNOWN_P": "?",
+  "OLD_UNOWN_Q": "?",
+  "OLD_UNOWN_R": "?",
+  "OLD_UNOWN_S": "?",
+  "OLD_UNOWN_T": "?",
+  "OLD_UNOWN_U": "?",
+  "OLD_UNOWN_V": "?",
+  "OLD_UNOWN_W": "?",
+  "OLD_UNOWN_X": "?",
+  "OLD_UNOWN_Y": "?",
+  "OLD_UNOWN_Z": "?",
+  "TREECKO": "TREECKO",
+  "GROVYLE": "GROVYLE",
+  "SCEPTILE": "SCEPTILE",
+  "TORCHIC": "TORCHIC",
+  "COMBUSKEN": "COMBUSKEN",
+  "BLAZIKEN": "BLAZIKEN",
+  "MUDKIP": "MUDKIP",
+  "MARSHTOMP": "MARSHTOMP",
+  "SWAMPERT": "SWAMPERT",
+  "POOCHYENA": "POOCHYENA",
+  "MIGHTYENA": "MIGHTYENA",
+  "ZIGZAGOON": "ZIGZAGOON",
+  "LINOONE": "LINOONE",
+  "WURMPLE": "WURMPLE",
+  "SILCOON": "SILCOON",
+  "BEAUTIFLY": "BEAUTIFLY",
+  "CASCOON": "CASCOON",
+  "DUSTOX": "DUSTOX",
+  "LOTAD": "LOTAD",
+  "LOMBRE": "LOMBRE",
+  "LUDICOLO": "LUDICOLO",
+  "SEEDOT": "SEEDOT",
+  "NUZLEAF": "NUZLEAF",
+  "SHIFTRY": "SHIFTRY",
+  "NINCADA": "NINCADA",
+  "NINJASK": "NINJASK",
+  "SHEDINJA": "SHEDINJA",
+  "TAILLOW": "TAILLOW",
+  "SWELLOW": "SWELLOW",
+  "SHROOMISH": "SHROOMISH",
+  "BRELOOM": "BRELOOM",
+  "SPINDA": "SPINDA",
+  "WINGULL": "WINGULL",
+  "PELIPPER": "PELIPPER",
+  "SURSKIT": "SURSKIT",
+  "MASQUERAIN": "MASQUERAIN",
+  "WAILMER": "WAILMER",
+  "WAILORD": "WAILORD",
+  "SKITTY": "SKITTY",
+  "DELCATTY": "DELCATTY",
+  "KECLEON": "KECLEON",
+  "BALTOY": "BALTOY",
+  "CLAYDOL": "CLAYDOL",
+  "NOSEPASS": "NOSEPASS",
+  "TORKOAL": "TORKOAL",
+  "SABLEYE": "SABLEYE",
+  "BARBOACH": "BARBOACH",
+  "WHISCASH": "WHISCASH",
+  "LUVDISC": "LUVDISC",
+  "CORPHISH": "CORPHISH",
+  "CRAWDAUNT": "CRAWDAUNT",
+  "FEEBAS": "FEEBAS",
+  "MILOTIC": "MILOTIC",
+  "CARVANHA": "CARVANHA",
+  "SHARPEDO": "SHARPEDO",
+  "TRAPINCH": "TRAPINCH",
+  "VIBRAVA": "VIBRAVA",
+  "FLYGON": "FLYGON",
+  "MAKUHITA": "MAKUHITA",
+  "HARIYAMA": "HARIYAMA",
+  "ELECTRIKE": "ELECTRIKE",
+  "MANECTRIC": "MANECTRIC",
+  "NUMEL": "NUMEL",
+  "CAMERUPT": "CAMERUPT",
+  "SPHEAL": "SPHEAL",
+  "SEALEO": "SEALEO",
+  "WALREIN": "WALREIN",
+  "CACNEA": "CACNEA",
+  "CACTURNE": "CACTURNE",
+  "SNORUNT": "SNORUNT",
+  "GLALIE": "GLALIE",
+  "LUNATONE": "LUNATONE",
+  "SOLROCK": "SOLROCK",
+  "AZURILL": "AZURILL",
+  "SPOINK": "SPOINK",
+  "GRUMPIG": "GRUMPIG",
+  "PLUSLE": "PLUSLE",
+  "MINUN": "MINUN",
+  "MAWILE": "MAWILE",
+  "MEDITITE": "MEDITITE",
+  "MEDICHAM": "MEDICHAM",
+  "SWABLU": "SWABLU",
+  "ALTARIA": "ALTARIA",
+  "WYNAUT": "WYNAUT",
+  "DUSKULL": "DUSKULL",
+  "DUSCLOPS": "DUSCLOPS",
+  "ROSELIA": "ROSELIA",
+  "SLAKOTH": "SLAKOTH",
+  "VIGOROTH": "VIGOROTH",
+  "SLAKING": "SLAKING",
+  "GULPIN": "GULPIN",
+  "SWALOT": "SWALOT",
+  "TROPIUS": "TROPIUS",
+  "WHISMUR": "WHISMUR",
+  "LOUDRED": "LOUDRED",
+  "EXPLOUD": "EXPLOUD",
+  "CLAMPERL": "CLAMPERL",
+  "HUNTAIL": "HUNTAIL",
+  "GOREBYSS": "GOREBYSS",
+  "ABSOL": "ABSOL",
+  "SHUPPET": "SHUPPET",
+  "BANETTE": "BANETTE",
+  "SEVIPER": "SEVIPER",
+  "ZANGOOSE": "ZANGOOSE",
+  "RELICANTH": "RELICANTH",
+  "ARON": "ARON",
+  "LAIRON": "LAIRON",
+  "AGGRON": "AGGRON",
+  "CASTFORM": "CASTFORM",
+  "VOLBEAT": "VOLBEAT",
+  "ILLUMISE": "ILLUMISE",
+  "LILEEP": "LILEEP",
+  "CRADILY": "CRADILY",
+  "ANORITH": "ANORITH",
+  "ARMALDO": "ARMALDO",
+  "RALTS": "RALTS",
+  "KIRLIA": "KIRLIA",
+  "GARDEVOIR": "GARDEVOIR",
+  "BAGON": "BAGON",
+  "SHELGON": "SHELGON",
+  "SALAMENCE": "SALAMENCE",
+  "BELDUM": "BELDUM",
+  "METANG": "METANG",
+  "METAGROSS": "METAGROSS",
+  "REGIROCK": "REGIROCK",
+  "REGICE": "REGICE",
+  "REGISTEEL": "REGISTEEL",
+  "KYOGRE": "KYOGRE",
+  "GROUDON": "GROUDON",
+  "RAYQUAZA": "RAYQUAZA",
+  "LATIAS": "LATIAS",
+  "LATIOS": "LATIOS",
+  "JIRACHI": "JIRACHI",
+  "DEOXYS": "DEOXYS",
+  "CHIMECHO": "CHIMECHO",
+  "AMBIPOM": "AMBIPOM",
+  "ARCEUS": "ARCEUS",
+  "BONSLY": "BONSLY",
+  "BUDEW": "BUDEW",
+  "CHINGLING": "CHINGLING",
+  "DEOXYS_ATTACK": "DEOXYS",
+  "DEOXYS_DEFENSE": "DEOXYS",
+  "DEOXYS_SPEED": "DEOXYS",
+  "DUSKNOIR": "DUSKNOIR",
+  "ELECTIVIRE": "ELECTIVIRE",
+  "FROSLASS": "FROSLASS",
+  "GALLADE": "GALLADE",
+  "GLACEON": "GLACEON",
+  "GLISCOR": "GLISCOR",
+  "HAPPINY": "HAPPINY",
+  "HONCHKROW": "HONCHKROW",
+  "LEAFEON": "LEAFEON",
+  "LICKILICKY": "LICKILICKY",
+  "MAGMORTAR": "MAGMORTAR",
+  "MAGNEZONE": "MAGNEZONE",
+  "MAMOSWINE": "MAMOSWINE",
+  "MANTYKE": "MANTYKE",
+  "MISMAGIUS": "MISMAGIUS",
+  "MIME_JR": "MIME JR.",
+  "MUNCHLAX": "MUNCHLAX",
+  "PORYGON_Z": "PORYGON Z",
+  "PROBOPASS": "PROBOPASS",
+  "REGIDRAGO": "REGIDRAGO",
+  "REGIELEKI": "REGIELEKI",
+  "REGIGIGAS": "REGIGIGAS",
+  "RHYPERIOR": "RHYPERIOR",
+  "ROSERADE": "ROSERADE",
+  "SYLVEON": "SYLVEON",
+  "TANGROWTH": "TANGROWTH",
+  "TOGEKISS": "TOGEKISS",
+  "WEAVILE": "WEAVILE",
+  "YANMEGA": "YANMEGA",
+  "ANNIHILAPE": "ANNIHILAPE",
+  "FARIGIRAF": "FARIGIRAF",
+  "DUDUNSPARCE": "DUDUNSPARC",
+  "WYRDEER": "WYRDEER",
+  "URSALUNA": "URSALUNA",
+  "URSALUNA_BLOODMOON": "URSALUNA",
+  "KLEAVOR": "KLEAVOR",
+  "UNUSED_SPACE5": "UNUSED",
+  "UNUSED_SPACE6": "UNUSED",
+  "UNUSED_SPACE7": "UNUSED",
+  "UNUSED_SPACE8": "UNUSED",
+  "UNUSED_SPACE9": "UNUSED",
+  "UNUSED_SPACE10": "UNUSED"
+ },
+ "info": {
+  "NONE": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "GRASS",
+    "MONSTER"
+   ]
+  },
+  "IVYSAUR": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "GRASS",
+    "MONSTER"
+   ]
+  },
+  "CHARMANDER": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "DRAGON",
+    "MONSTER"
+   ]
+  },
+  "CHARMELEON": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "DRAGON",
+    "MONSTER"
+   ]
+  },
+  "CHARIZARD": {
+   "types": [
+    "FIRE",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "DRAGON",
+    "MONSTER"
+   ]
+  },
+  "SQUIRTLE": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "WARTORTLE": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "CATERPIE": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "METAPOD": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "WEEDLE": {
+   "types": [
+    "BUG",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "KAKUNA": {
+   "types": [
+    "BUG",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "PIDGEY": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "PIDGEOTTO": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "RATTATA": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "RATICATE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SPEAROW": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "FEAROW": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "EKANS": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "FIELD"
+   ]
+  },
+  "SANDSHREW": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SANDSLASH": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "NIDORAN_F": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "NIDORINA": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "NIDORAN_M": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "NIDORINO": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "VULPIX": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(75)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "NINETALES": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(75)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "ZUBAT": {
+   "types": [
+    "POISON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "GOLBAT": {
+   "types": [
+    "POISON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "ODDISH": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "GLOOM": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "VENONAT": {
+   "types": [
+    "BUG",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "VENOMOTH": {
+   "types": [
+    "BUG",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "DIGLETT": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "MEOWTH": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PERSIAN": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PSYDUCK": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "MANKEY": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PRIMEAPE": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "GROWLITHE": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "ARCANINE": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "POLIWAG": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "POLIWHIRL": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "ABRA": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "KADABRA": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "MACHOP": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "MACHOKE": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "BELLSPROUT": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "WEEPINBELL": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "TENTACOOL": {
+   "types": [
+    "WATER",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "TENTACRUEL": {
+   "types": [
+    "WATER",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "GEODUDE": {
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "GRAVELER": {
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "PONYTA": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "RAPIDASH": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SLOWPOKE": {
+   "types": [
+    "WATER",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "SLOWBRO": {
+   "types": [
+    "WATER",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "MAGNEMITE": {
+   "types": [
+    "ELECTRIC",
+    "STEEL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "MAGNETON": {
+   "types": [
+    "ELECTRIC",
+    "STEEL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "DODUO": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "SEEL": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "DEWGONG": {
+   "types": [
+    "WATER",
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "GRIMER": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "MUK": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "SHELLDER": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "CLOYSTER": {
+   "types": [
+    "WATER",
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "GASTLY": {
+   "types": [
+    "GHOST",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "HAUNTER": {
+   "types": [
+    "GHOST",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "GENGAR": {
+   "types": [
+    "GHOST",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "ONIX": {
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "DROWZEE": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "HYPNO": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "KRABBY": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "KINGLER": {
+   "types": [
+    "WATER",
+    "STEEL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "VOLTORB": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "EXEGGCUTE": {
+   "types": [
+    "GRASS",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "CUBONE": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "MAROWAK": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "HITMONLEE": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "HITMONCHAN": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "LICKITUNG": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "KOFFING": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "WEEZING": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "RHYHORN": {
+   "types": [
+    "GROUND",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "RHYDON": {
+   "types": [
+    "GROUND",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "CHANSEY": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "FAIRY"
+   ]
+  },
+  "TANGELA": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "KANGASKHAN": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "HORSEA": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "SEADRA": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "GOLDEEN": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "STARYU": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "STARMIE": {
+   "types": [
+    "WATER",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "SCYTHER": {
+   "types": [
+    "BUG",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "ELECTABUZZ": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "MAGMAR": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "PINSIR": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "MAGIKARP": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_2"
+   ]
+  },
+  "GYARADOS": {
+   "types": [
+    "WATER",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_2"
+   ]
+  },
+  "LAPRAS": {
+   "types": [
+    "WATER",
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "DITTO": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "DITTO"
+   ]
+  },
+  "EEVEE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "VAPOREON": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "JOLTEON": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "FLAREON": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PORYGON": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "OMANYTE": {
+   "types": [
+    "ROCK",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "OMASTAR": {
+   "types": [
+    "ROCK",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "KABUTO": {
+   "types": [
+    "ROCK",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "KABUTOPS": {
+   "types": [
+    "ROCK",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "AERODACTYL": {
+   "types": [
+    "ROCK",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "SNORLAX": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "ARTICUNO": {
+   "types": [
+    "ICE",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "ZAPDOS": {
+   "types": [
+    "ELECTRIC",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "MOLTRES": {
+   "types": [
+    "FIRE",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "DRATINI": {
+   "types": [
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "DRAGONAIR": {
+   "types": [
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "DRAGONITE": {
+   "types": [
+    "DRAGON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "MEWTWO": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "MEW": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "CHIKORITA": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "GRASS",
+    "MONSTER"
+   ]
+  },
+  "BAYLEEF": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "GRASS",
+    "MONSTER"
+   ]
+  },
+  "CYNDAQUIL": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "QUILAVA": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "TOTODILE": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "CROCONAW": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "SENTRET": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "FURRET": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "HOOTHOOT": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "LEDYBA": {
+   "types": [
+    "BUG",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "SPINARAK": {
+   "types": [
+    "BUG",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "CROBAT": {
+   "types": [
+    "POISON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "CHINCHOU": {
+   "types": [
+    "WATER",
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "LANTURN": {
+   "types": [
+    "WATER",
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "PICHU": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "NATU": {
+   "types": [
+    "PSYCHIC",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "XATU": {
+   "types": [
+    "PSYCHIC",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "MAREEP": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "FLAAFFY": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "SUDOWOODO": {
+   "types": [
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "POLITOED": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "HOPPIP": {
+   "types": [
+    "GRASS",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "GRASS"
+   ]
+  },
+  "SKIPLOOM": {
+   "types": [
+    "GRASS",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "GRASS"
+   ]
+  },
+  "AIPOM": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SUNKERN": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS"
+   ]
+  },
+  "YANMA": {
+   "types": [
+    "BUG",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "WOOPER": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "QUAGSIRE": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "ESPEON": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "UMBREON": {
+   "types": [
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "MURKROW": {
+   "types": [
+    "DARK",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "SLOWKING": {
+   "types": [
+    "WATER",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "MISDREAVUS": {
+   "types": [
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "UNOWN": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "WOBBUFFET": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "GIRAFARIG": {
+   "types": [
+    "NORMAL",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PINECO": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "DUNSPARCE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "GLIGAR": {
+   "types": [
+    "GROUND",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "STEELIX": {
+   "types": [
+    "STEEL",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "SCIZOR": {
+   "types": [
+    "BUG",
+    "STEEL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "SHUCKLE": {
+   "types": [
+    "BUG",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "HERACROSS": {
+   "types": [
+    "BUG",
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "SNEASEL": {
+   "types": [
+    "DARK",
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "TEDDIURSA": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "URSARING": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SWINUB": {
+   "types": [
+    "ICE",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PILOSWINE": {
+   "types": [
+    "ICE",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "REMORAID": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_2"
+   ]
+  },
+  "OCTILLERY": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_2"
+   ]
+  },
+  "SKARMORY": {
+   "types": [
+    "STEEL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "HOUNDOUR": {
+   "types": [
+    "DARK",
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "HOUNDOOM": {
+   "types": [
+    "DARK",
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "KINGDRA": {
+   "types": [
+    "WATER",
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "PHANPY": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "DONPHAN": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PORYGON2": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "SMEARGLE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "TYROGUE": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "HITMONTOP": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "SMOOCHUM": {
+   "types": [
+    "ICE",
+    "PSYCHIC"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "ELEKID": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "MAGBY": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "MILTANK": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "BLISSEY": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "FAIRY"
+   ]
+  },
+  "RAIKOU": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "ENTEI": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "SUICUNE": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "LARVITAR": {
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "PUPITAR": {
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "TYRANITAR": {
+   "types": [
+    "ROCK",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "LUGIA": {
+   "types": [
+    "PSYCHIC",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "HO_OH": {
+   "types": [
+    "FIRE",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "CELEBI": {
+   "types": [
+    "PSYCHIC",
+    "GRASS"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "TORCHIC": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "COMBUSKEN": {
+   "types": [
+    "FIRE",
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "BLAZIKEN": {
+   "types": [
+    "FIRE",
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "MUDKIP": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "MARSHTOMP": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "SWAMPERT": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "MONSTER",
+    "WATER_1"
+   ]
+  },
+  "POOCHYENA": {
+   "types": [
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "MIGHTYENA": {
+   "types": [
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "ZIGZAGOON": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "LINOONE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "WURMPLE": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "SILCOON": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "CASCOON": {
+   "types": [
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "LOTAD": {
+   "types": [
+    "WATER",
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "WATER_1"
+   ]
+  },
+  "LOMBRE": {
+   "types": [
+    "WATER",
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "WATER_1"
+   ]
+  },
+  "LUDICOLO": {
+   "types": [
+    "WATER",
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "WATER_1"
+   ]
+  },
+  "SEEDOT": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "GRASS"
+   ]
+  },
+  "NUZLEAF": {
+   "types": [
+    "GRASS",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "GRASS"
+   ]
+  },
+  "SHIFTRY": {
+   "types": [
+    "GRASS",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "GRASS"
+   ]
+  },
+  "NINCADA": {
+   "types": [
+    "BUG",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "NINJASK": {
+   "types": [
+    "BUG",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "SHEDINJA": {
+   "types": [
+    "BUG",
+    "GHOST"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "TAILLOW": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING"
+   ]
+  },
+  "SHROOMISH": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "GRASS"
+   ]
+  },
+  "BRELOOM": {
+   "types": [
+    "GRASS",
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "GRASS"
+   ]
+  },
+  "WINGULL": {
+   "types": [
+    "WATER",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FLYING",
+    "WATER_1"
+   ]
+  },
+  "SURSKIT": {
+   "types": [
+    "BUG",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG",
+    "WATER_1"
+   ]
+  },
+  "WAILMER": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_2"
+   ]
+  },
+  "WAILORD": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_2"
+   ]
+  },
+  "SKITTY": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(75)",
+   "eggGroups": [
+    "FAIRY",
+    "FIELD"
+   ]
+  },
+  "KECLEON": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "BALTOY": {
+   "types": [
+    "GROUND",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "CLAYDOL": {
+   "types": [
+    "GROUND",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "NOSEPASS": {
+   "types": [
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "TORKOAL": {
+   "types": [
+    "FIRE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "BARBOACH": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "WHISCASH": {
+   "types": [
+    "WATER",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "CORPHISH": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "CRAWDAUNT": {
+   "types": [
+    "WATER",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_3"
+   ]
+  },
+  "FEEBAS": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "MILOTIC": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "WATER_1"
+   ]
+  },
+  "CARVANHA": {
+   "types": [
+    "WATER",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "SHARPEDO": {
+   "types": [
+    "WATER",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_2"
+   ]
+  },
+  "TRAPINCH": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "VIBRAVA": {
+   "types": [
+    "GROUND",
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "FLYGON": {
+   "types": [
+    "GROUND",
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "BUG"
+   ]
+  },
+  "MAKUHITA": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "HARIYAMA": {
+   "types": [
+    "FIGHTING"
+   ],
+   "gender": "PERCENT_FEMALE(25)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "ELECTRIKE": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "MANECTRIC": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "NUMEL": {
+   "types": [
+    "FIRE",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "CAMERUPT": {
+   "types": [
+    "FIRE",
+    "GROUND"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SPHEAL": {
+   "types": [
+    "ICE",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "SEALEO": {
+   "types": [
+    "ICE",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "WALREIN": {
+   "types": [
+    "ICE",
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "WATER_1"
+   ]
+  },
+  "CACNEA": {
+   "types": [
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "HUMAN_LIKE"
+   ]
+  },
+  "CACTURNE": {
+   "types": [
+    "GRASS",
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "HUMAN_LIKE"
+   ]
+  },
+  "SNORUNT": {
+   "types": [
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "MINERAL"
+   ]
+  },
+  "GLALIE": {
+   "types": [
+    "ICE"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "MINERAL"
+   ]
+  },
+  "AZURILL": {
+   "types": [
+    "NORMAL",
+    "FAIRY"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "SPOINK": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "GRUMPIG": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "PLUSLE": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY"
+   ]
+  },
+  "MINUN": {
+   "types": [
+    "ELECTRIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY"
+   ]
+  },
+  "MEDITITE": {
+   "types": [
+    "FIGHTING",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "MEDICHAM": {
+   "types": [
+    "FIGHTING",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "HUMAN_LIKE"
+   ]
+  },
+  "SWABLU": {
+   "types": [
+    "NORMAL",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "FLYING"
+   ]
+  },
+  "ALTARIA": {
+   "types": [
+    "DRAGON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "FLYING"
+   ]
+  },
+  "WYNAUT": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "DUSKULL": {
+   "types": [
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "DUSCLOPS": {
+   "types": [
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "ROSELIA": {
+   "types": [
+    "GRASS",
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FAIRY",
+    "GRASS"
+   ]
+  },
+  "SLAKOTH": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "VIGOROTH": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SLAKING": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "TROPIUS": {
+   "types": [
+    "GRASS",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "GRASS",
+    "MONSTER"
+   ]
+  },
+  "WHISMUR": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "LOUDRED": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD",
+    "MONSTER"
+   ]
+  },
+  "CLAMPERL": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "HUNTAIL": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "GOREBYSS": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "WATER_1"
+   ]
+  },
+  "ABSOL": {
+   "types": [
+    "DARK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "SHUPPET": {
+   "types": [
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "BANETTE": {
+   "types": [
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS"
+   ]
+  },
+  "SEVIPER": {
+   "types": [
+    "POISON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON",
+    "FIELD"
+   ]
+  },
+  "ZANGOOSE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "RELICANTH": {
+   "types": [
+    "WATER",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_1",
+    "WATER_2"
+   ]
+  },
+  "ARON": {
+   "types": [
+    "STEEL",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "LAIRON": {
+   "types": [
+    "STEEL",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "AGGRON": {
+   "types": [
+    "STEEL",
+    "ROCK"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "MONSTER"
+   ]
+  },
+  "CASTFORM": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "AMORPHOUS",
+    "FAIRY"
+   ]
+  },
+  "LILEEP": {
+   "types": [
+    "ROCK",
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "CRADILY": {
+   "types": [
+    "ROCK",
+    "GRASS"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "ANORITH": {
+   "types": [
+    "ROCK",
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "ARMALDO": {
+   "types": [
+    "ROCK",
+    "BUG"
+   ],
+   "gender": "PERCENT_FEMALE(12.5)",
+   "eggGroups": [
+    "WATER_3"
+   ]
+  },
+  "BAGON": {
+   "types": [
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON"
+   ]
+  },
+  "SHELGON": {
+   "types": [
+    "DRAGON"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON"
+   ]
+  },
+  "SALAMENCE": {
+   "types": [
+    "DRAGON",
+    "FLYING"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "DRAGON"
+   ]
+  },
+  "BELDUM": {
+   "types": [
+    "STEEL",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "METANG": {
+   "types": [
+    "STEEL",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "METAGROSS": {
+   "types": [
+    "STEEL",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "MINERAL"
+   ]
+  },
+  "REGIROCK": {
+   "types": [
+    "ROCK"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "REGICE": {
+   "types": [
+    "ICE"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "REGISTEEL": {
+   "types": [
+    "STEEL"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "KYOGRE": {
+   "types": [
+    "WATER"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "GROUDON": {
+   "types": [
+    "GROUND"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "RAYQUAZA": {
+   "types": [
+    "DRAGON",
+    "FLYING"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "LATIAS": {
+   "types": [
+    "DRAGON",
+    "PSYCHIC"
+   ],
+   "gender": "MON_FEMALE",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "LATIOS": {
+   "types": [
+    "DRAGON",
+    "PSYCHIC"
+   ],
+   "gender": "MON_MALE",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "JIRACHI": {
+   "types": [
+    "STEEL",
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "DEOXYS": {
+   "types": [
+    "PSYCHIC"
+   ],
+   "gender": "MON_GENDERLESS",
+   "eggGroups": [
+    "NO_EGGS_DISCOVERED"
+   ]
+  },
+  "ANNIHILAPE": {
+   "types": [
+    "FIGHTING",
+    "GHOST"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "FARIGIRAF": {
+   "types": [
+    "NORMAL",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "DUDUNSPARCE": {
+   "types": [
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": [
+    "FIELD"
+   ]
+  },
+  "WYRDEER": {
+   "types": [
+    "NORMAL",
+    "PSYCHIC"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": []
+  },
+  "URSALUNA": {
+   "types": [
+    "GROUND",
+    "NORMAL"
+   ],
+   "gender": "PERCENT_FEMALE(50)",
+   "eggGroups": []
+  }
+ }
+}

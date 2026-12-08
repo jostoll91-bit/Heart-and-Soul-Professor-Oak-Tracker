@@ -16,12 +16,15 @@
 | D11 | 2026-12-08 | **Baby Pokémon are required** as soon as breeding them is possible (Day Care + parent available); the Odd Egg is an additional source. |
 | D12 | 2026-12-08 | Design: **dark "Pokégear" style** – calm dark UI, gold/silver accents, mobile first. |
 
+| D13 | 2026-12-08 | Game version: **Heart & Soul 2.0.6**. |
+| D14 | 2026-12-08 | Checklist entries are species (registered = caught or evolved into). Levelling applies to the Pokémon you own: a caught species needs levelling while one of its level/move evolutions is not registered yet. |
+| D15 | 2026-12-08 | Friendship and other non-item evolutions count **as soon as possible** (same stage as the pre-evolution, no level requirement). |
+| D16 | 2026-12-08 | The 2.0 source code is not public. Wild encounters, evolutions and trainer levels come from the public 1.2.1 source; the 2.0 changelog lists no encounter changes and spot checks against pokemonheartsoul.com (2.0) match. Gifts, trades and statics come from the 2.0 website. |
+| D17 | 2026-12-08 | Field moves/rods are toggles. Encounters that need an unticked one are shown greyed in their expected stage and do not count until ticked. |
+| D18 | 2026-12-08 | Anything only reachable after Red or with unclear access (Sinjoh Ruins, Alola islands, Paldean Wooper, Noibat) is listed as optional. Unpicked Hoenn starters are unobtainable. |
+
 ## Open questions
 
-- **Q4 – Game version:** which Heart & Soul release is being played (website and
-  source may differ)?
-- **Q6 – Entries vs. team:** checklist entries are species (registered = caught or
-  evolved into). Levelling applies to the Pokémon you actually own, i.e. one
-  representative per evolution line. Confirm.
-- **Q7 – Friendship / special evolutions** (Golbat → Crobat, Eevee → Espeon/Umbreon,
-  Pichu, Togepi …): treat like "parked" (no level requirement, evolve when possible)?
+- Timing estimates marked **check** in the tracker (e.g. Route 36 before Sudowoodo,
+  Route 42 / Mahogany before Gym 4, Ruins of Alph fossils, Tin Tower). Please report
+  what you see in game so `data/progression.json` can be corrected.
