@@ -2,6 +2,30 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.5.0] – 2026-12-09
+
+### Added
+- `tools/reach_world.py`: path search across all 2.0.6 maps (connections, warps, ledges,
+  elevation levels, surf on/off rules, Waterfall tiles, Cut/Rock Smash/Strength/Whirlpool
+  objects, optional story blockers such as Sudowoodo).
+- Setup → Data now lists *confirmed* access rules (with the reason) separately from the
+  remaining *estimates* (#8).
+
+### Changed (checked against the 2.0.6 maps and scripts, #8)
+- Route 42, Mt. Mortar 1F, Mahogany Town, Route 43 and Lake of Rage are reachable on foot
+  once Sudowoodo is gone → before Gym 4 (e.g. Farfetch'd, Girafarig, Skarmory, Venomoth).
+- Route 27 and Route 26 are directly connected in Heart & Soul; with Surf you reach Route 26
+  without Waterfall → Kanto starters before Gym 5. Tohjo Falls (entrance part) also before Gym 5.
+- Whirl Islands 1F, B1F, B2F and B1F (inner) need only Surf → before Gym 5.
+- Mt. Mortar B1F needs Surf; Mt. Mortar 2F needs Waterfall (8th badge).
+- Mew: the Old Sea Map is a hidden item in Vermilion City. Jirachi: white rock outside Mt. Moon
+  at night, no item. Both confirmed for Kanto.
+- Route 36 and Ruins of Alph confirmed (playtest + path search).
+
+### Still estimated
+- Slowpoke Well B2F, Whirl Islands B3F/Descent, Tin Tower floors, Johto Safari Zone areas,
+  Celebi (GS Ball), roaming Lati, Battle Frontier trade, Baoba gifts.
+
 ## [0.4.1] – 2026-12-09
 
 ### Fixed

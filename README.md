@@ -38,7 +38,8 @@ Playtest findings go into [GitHub Issues](../../issues), one per topic.
 
 ```
 python3 tools/extract.py /path/to/pokehns-expansion   # tag Release-v2.0.6, needs gcc; writes data/raw/*.json
-python3 tools/reach.py /path/to/pokehns-expansion MapDir x,y   # path search: which warps are reachable with which field moves
+python3 tools/reach.py /path/to/pokehns-expansion MapDir x,y   # path search on one map
+python3 tools/reach_world.py /path/to/pokehns-expansion --from MAP_X_HNS:x,y --moves surf --show MAP_Y_HNS   # path search across maps
 python3 tools/build.py [/path/to/pokeapi/csv]  # writes dist/index.html (csv folder refreshes German names)
 ```
 

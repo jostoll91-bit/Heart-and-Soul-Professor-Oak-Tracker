@@ -215,6 +215,27 @@
   "trade": "Tausch",
   "with a certain Pokémon in the party": "mit einem bestimmten Pokémon im Team",
   "after using its signature move 20 times": "nachdem es seine Spezialattacke 20-mal eingesetzt hat",
-  "special condition": "besondere Bedingung"
+  "special condition": "besondere Bedingung",
+  "Aerodactyl chamber needs Surf across the pond in the Ruins (path search).": "Die Aerodactyl-Kammer braucht Surfer über den Teich in den Ruinen (Wegsuche).",
+  "Directly connected to Route 27: Surf from New Bark Town, no Waterfall needed (path search on the 2.0.6 maps).": "Direkt mit Route 27 verbunden: ab Neuborkia surfen, keine Kaskade nötig (Wegsuche auf den 2.0.6-Karten).",
+  "Faraway Island (Old Sea Map, hidden item in Vermilion City)": "Ferne Insel (Alte Seekarte, verstecktes Item in Orania City)",
+  "GS Ball chain with Kurt starts after Cut in Ilex Forest; exact timing unclear": "Die GS-Ball-Kette mit Kurt beginnt nach Zerschneider im Steineichenwald; genauer Zeitpunkt unklar",
+  "Grass reachable from Violet City; Sudowoodo only blocks the way to Route 37 (playtest + path search).": "Gras von Viola City aus erreichbar; der Mogelbaum blockiert nur den Weg zu Route 37 (Playtest + Wegsuche).",
+  "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.": "Bereiche der Safari-Zone öffnen sich nach und nach (Baoba); seit 2.0.5 mehr davon früher.",
+  "Kabuto chamber is reachable on foot (path search).": "Die Kabuto-Kammer ist zu Fuß erreichbar (Wegsuche).",
+  "Needs Strength (Olivine City café); the path search could not confirm this floor.": "Braucht Stärke (Café in Oliviana City); die Wegsuche konnte dieses Stockwerk nicht bestätigen.",
+  "Needs Surf (path search on the 2.0.6 maps).": "Braucht Surfer (Wegsuche auf den 2.0.6-Karten).",
+  "North part with the Kabuto chamber on foot; the south chambers need Surf, or Surf + Strength via Union Cave (path search on the 2.0.6 maps).": "Nordteil mit der Kabuto-Kammer zu Fuß; die Südkammern brauchen Surfer bzw. Surfer + Stärke über den Einheitstunnel (Wegsuche auf den 2.0.6-Karten).",
+  "Omanyte chamber needs Surf + Strength via Union Cave B1F (path search).": "Die Amonitas-Kammer braucht Surfer + Stärke über Einheitstunnel B1F (Wegsuche).",
+  "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).": "Öffnet mit dem Ho-Oh-Event (8 Johto-Orden, Kimono-Girls).",
+  "Probably needs Whirlpool (Rocket Hideout) and Pryce's badge.": "Braucht vermutlich Whirlpool (Rocket-Versteck) und Norberts Orden.",
+  "Reachable on foot (path search on the 2.0.6 maps).": "Zu Fuß erreichbar (Wegsuche auf den 2.0.6-Karten).",
+  "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).": "Zu Fuß ab Teak City erreichbar, sobald der Mogelbaum weg ist (Wegsuche auf den 2.0.6-Karten).",
+  "Reachable on foot via Route 42 before Gym 4; the merchant at the town entrance only asks you to buy a RageCandyBar (path search on the 2.0.6 maps).": "Vor Arena 4 zu Fuß über Route 42 erreichbar; der Händler am Ortseingang will nur einen Wutkeks verkaufen (Wegsuche auf den 2.0.6-Karten).",
+  "Reachable with Surf only (path search on the 2.0.6 maps).": "Nur mit Surfer erreichbar (Wegsuche auf den 2.0.6-Karten).",
+  "Side cave of Route 27; the entrance part needs only Surf, the upper part Waterfall (path search on the 2.0.6 maps).": "Seitenhöhle von Route 27; der Eingangsbereich braucht nur Surfer, der obere Teil Kaskade (Wegsuche auf den 2.0.6-Karten).",
+  "Surf east from New Bark Town (path search on the 2.0.6 maps).": "Von Neuborkia nach Osten surfen (Wegsuche auf den 2.0.6-Karten).",
+  "The Old Sea Map is a hidden item in Vermilion City; the boat to Faraway Island leaves from Vermilion Port.": "Die Alte Seekarte ist ein verstecktes Item in Orania City; das Schiff zur Fernen Insel fährt ab dem Hafen von Orania City.",
+  "Touch the white rock outside Mt. Moon at night; no item needed.": "Nachts den weißen Felsen vor dem Mondberg berühren; kein Item nötig."
  }
 }

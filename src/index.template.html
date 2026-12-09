@@ -186,7 +186,7 @@ en:{sub:"Pokémon Heart & Soul 2.0.6 · catch everything, level to the next lead
  backup:"Back up your progress",backupNote:"Progress is saved in this browser only. Copy the code below to keep it safe or move it to another device, then paste it there and press Load.",
  copy:"Copy progress",load:"Load pasted progress",reset:"Reset all",resetSure:"Tap again to erase everything",copied:"Copied.",copyFail:"Select the text and copy it.",badCode:"That does not look like a progress code.",
  data:"Data",dataLine:v=>`Tracker v${v} · All game data (wild encounters, evolutions, held items, levels, gifts, trades) comes from the official Heart & Soul 2.0.6 source (pokehns-expansion, Release-v2.0.6). When an area opens up is worked out from the story and the map data; entries marked “check” are estimates.`,
- estimates:n=>`${n} timing estimates`},
+ estimates:n=>`${n} timing estimates (still to check)`,confirmedN:n=>`${n} confirmed access rules`},
 de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel bringen",tabList:"Checkliste",tabLevel:"Leveln",tabGyms:"Arenalevel",tabSetup:"Einstellungen",
  search:"Pokémon oder Ort suchen",open:"Offen",all:"Alle",anyTime:"Jederzeit",day:"Tag",night:"Nacht",
  gym:"Arena",johtoLeague:"Johto-Liga",kantoLeague:"Kanto-Liga",red:"Rot",redShort:"Rot",
@@ -212,7 +212,7 @@ de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel b
  backup:"Fortschritt sichern",backupNote:"Der Fortschritt wird nur in diesem Browser gespeichert. Kopiere den Code, um ihn zu sichern oder auf ein anderes Gerät zu übertragen, füge ihn dort ein und drücke Laden.",
  copy:"Fortschritt kopieren",load:"Eingefügten Fortschritt laden",reset:"Alles zurücksetzen",resetSure:"Nochmal tippen, um alles zu löschen",copied:"Kopiert.",copyFail:"Text markieren und kopieren.",badCode:"Das sieht nicht nach einem Fortschritts-Code aus.",
  data:"Daten",dataLine:v=>`Tracker v${v} · Alle Spieldaten (Wild-Encounter, Entwicklungen, getragene Items, Level, Geschenke, Tausche) stammen aus dem offiziellen Code von Heart & Soul 2.0.6 (pokehns-expansion, Release-v2.0.6). Ab wann ein Gebiet erreichbar ist, ist aus Story und Kartendaten abgeleitet; Einträge mit „prüfen“ sind Schätzungen.`,
- estimates:n=>`${n} geschätzte Zeitpunkte`}
+ estimates:n=>`${n} geschätzte Zeitpunkte (noch zu prüfen)`,confirmedN:n=>`${n} belegte Zugangsregeln`}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -474,6 +474,7 @@ function renderSetup(){
   const L=t();
   const pick=(grp,list)=>`<div class="radio">${list.map(id=>`<button class="chip" data-ch="${grp}" data-sp="${id}" aria-pressed="${S.choice[grp]===id}">${esc(nm(id))}</button>`).join("")}</div>`;
   const verify=[...new Set(D.sources.filter(s=>s.v).map(s=>`${locOf(s)}: ${tx(s.v)}`))];
+  const confirmed=[...new Set(D.sources.filter(s=>s.ok).map(s=>`${locOf(s)}: ${tx(s.ok)}`))];
   $("setup").innerHTML=`<div class="cols"><div class="pane"><h3>${L.choices}</h3>
    <p class="note">${L.choicesNote}</p>
    <b>${L.johtoStarter}</b>${pick("johto_starter",["CHIKORITA","CYNDAQUIL","TOTODILE"])}
@@ -486,7 +487,8 @@ function renderSetup(){
    <textarea id="io" aria-label="${L.backup}"></textarea>
    <div class="radio"><button class="btn gold" id="bCopy">${L.copy}</button><button class="btn" id="bLoad">${L.load}</button><button class="btn red" id="bReset">${L.reset}</button></div><p class="note" id="ioMsg"></p>
    <h3 style="margin-top:14px">${L.data}</h3><p class="note">${esc(L.dataLine(D.version))}</p>
-   <details><summary class="more">${L.estimates(verify.length)}</summary><ul class="src">${verify.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></details></div></div>`;
+   <details><summary class="more">${L.estimates(verify.length)}</summary><ul class="src">${verify.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></details>
+   <details><summary class="more">${L.confirmedN(confirmed.length)}</summary><ul class="src">${confirmed.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></details></div></div>`;
 }
 function render(){
   recalc();applyStatic();renderTop();

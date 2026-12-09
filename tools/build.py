@@ -136,6 +136,7 @@ for r in enc["encounters"]:
         "t": r["time"], "lv": lv,
         "r": r["rate"], "st": map_stage[r["map"]],
         "v": prog["verify"].get(r["map"]),
+        "ok": prog.get("confirmed", {}).get(r["map"]),
     }
     if r["map"] in prog.get("dynamic", {}):
         src["dj"] = prog["dynamic"][r["map"]]
@@ -147,6 +148,8 @@ for s in special["sources"]:
             src[short] = s[key]
     if s.get("verify"):
         src["v"] = "Access timing is an estimate."
+    if s.get("confirmed"):
+        src["ok"] = s["confirmed"]
     sources.append(src)
 
 # ------------------------------------------------------------ species universe
@@ -277,7 +280,7 @@ bundle = {
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
     "shop": prog["shop"],
-    "version": "0.4.1",
+    "version": "0.5.0",
 }
 
 # ------------------------------------------------------------ German names

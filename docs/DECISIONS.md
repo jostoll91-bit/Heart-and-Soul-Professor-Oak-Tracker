@@ -37,6 +37,8 @@
 | D31 | 2026-12-09 | Mahogany shop items, the Rocket Hideout and Whirlpool areas depend on the position of Mahogany in the chosen gym 5–7 order. |
 | D32 | 2026-12-09 | Map access questions are answered with a path search over the map data (`tools/reach.py`: walk, Cut, Surf, Rock Smash, Strength, ledges). |
 | D33 | 2026-12-09 | Sinjoh bonus content, Alola islands and region-locked evolutions are optional. |
+| D34 | 2026-12-09 | Access timings are split into *confirmed* (map path search or script) and *estimated*; only estimates carry the "check" mark. |
+| D35 | 2026-12-09 | `tools/reach_world.py` follows the engine's elevation rules (IsElevationMismatchAt, surf mount from elevation 3, dismount onto elevation 3). Story NPCs only block when passed explicitly. |
 
 ## Open questions
 

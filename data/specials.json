@@ -28,7 +28,7 @@
    "location": "Ruins of Alph Lab (Dome Fossil, Kabuto puzzle)",
    "level": "5 (20 after Gym 4)",
    "stage": 1,
-   "verify": true
+   "confirmed": "Kabuto chamber is reachable on foot (path search)."
   },
   {
    "species": "OMANYTE",
@@ -36,8 +36,8 @@
    "location": "Ruins of Alph Lab (Helix Fossil, Omanyte puzzle)",
    "level": "20",
    "stage": 5,
-   "verify": true,
-   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)"
+   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)",
+   "confirmed": "Omanyte chamber needs Surf + Strength via Union Cave B1F (path search)."
   },
   {
    "species": "AERODACTYL",
@@ -45,8 +45,8 @@
    "location": "Ruins of Alph Lab (Old Amber, Aerodactyl puzzle)",
    "level": "20",
    "stage": 5,
-   "verify": true,
-   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)"
+   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)",
+   "confirmed": "Aerodactyl chamber needs Surf across the pond in the Ruins (path search)."
   },
   {
    "species": "ONIX",
@@ -424,7 +424,8 @@
    "location": "Ilex Forest shrine (GS Ball via Kurt)",
    "level": "40",
    "stage": 10,
-   "verify": true
+   "verify": true,
+   "note": "GS Ball chain with Kurt starts after Cut in Ilex Forest; exact timing unclear"
   },
   {
    "species": "JIRACHI",
@@ -432,15 +433,15 @@
    "location": "Mt. Moon outside (night)",
    "level": "50",
    "stage": 10,
-   "verify": true
+   "confirmed": "Touch the white rock outside Mt. Moon at night; no item needed."
   },
   {
    "species": "MEW",
    "kind": "static",
-   "location": "Faraway Island (Old Sea Map from the Vermilion port truck)",
+   "location": "Faraway Island (Old Sea Map, hidden item in Vermilion City)",
    "level": "50",
    "stage": 10,
-   "verify": true
+   "confirmed": "The Old Sea Map is a hidden item in Vermilion City; the boat to Faraway Island leaves from Vermilion Port."
   },
   {
    "species": "LATIAS",

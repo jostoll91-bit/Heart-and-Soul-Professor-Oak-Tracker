@@ -43,7 +43,11 @@
    "OLIVINE_CITY_PORT_OUTSIDE",
    "SLOWPOKE_WELL_B2F",
    "ROUTE42",
-   "MT_MORTAR_1F_SOUTH"
+   "MT_MORTAR_1F_SOUTH",
+   "MT_MORTAR_1F_NORTH",
+   "MAHOGANYTOWN",
+   "ROUTE43",
+   "LAKE_OF_RAGE"
   ],
   "5": [
    "UNION_CAVE_B2F",
@@ -63,12 +67,12 @@
    "SAFARI_ZONE_TOP_LEFT",
    "SAFARI_ZONE_LOW_RIGHT",
    "SAFARI_ZONE_TOP_RIGHT",
-   "MT_MORTAR_1F_NORTH",
    "MT_MORTAR_B1F",
-   "MAHOGANYTOWN",
-   "ROUTE43",
-   "LAKE_OF_RAGE",
-   "ROUTE27"
+   "ROUTE27",
+   "ROUTE26",
+   "TOHJO_FALLS_CAVERN",
+   "WHIRL_ISLANDS_B2F",
+   "WHIRL_ISLANDS_B1F_INNER"
   ],
   "8": [
    "ROUTE44",
@@ -82,9 +86,7 @@
    "DRAGONS_DEN_CAVERN",
    "ROUTE45",
    "DARK_CAVE_NORTH_SIDE",
-   "WHIRL_ISLANDS_B2F",
    "WHIRL_ISLANDS_B3F",
-   "WHIRL_ISLANDS_B1F_INNER",
    "WHIRL_ISLANDS_DESCENT"
   ],
   "9": [
@@ -98,8 +100,6 @@
    "TIN_TOWER_7F",
    "TIN_TOWER_8F",
    "TIN_TOWER_9F",
-   "TOHJO_FALLS_CAVERN",
-   "ROUTE26",
    "MT_MORTAR_2F"
   ],
   "10": [
@@ -176,37 +176,22 @@
   ]
  },
  "verify": {
-  "ROUTE36": "Grass near the Violet City side is assumed reachable before Sudowoodo is moved.",
-  "RUINS_OF_ALPH_OUTSIDE": "South part with the Aerodactyl/Omanyte chambers needs Surf (and Strength via Union Cave).",
-  "RUINS_OF_ALPH_B1F": "Assumed reachable early through the Route 36 gate.",
-  "SLOWPOKE_WELL_B2F": "Needs Strength (Olivine City cafe).",
-  "ROUTE42": "Assumed walkable from Ecruteak before Gym 4.",
-  "MT_MORTAR_1F_SOUTH": "Assumed reachable from Route 42 before Gym 4.",
-  "MT_MORTAR_1F_NORTH": "May need Surf or Strength.",
-  "MT_MORTAR_B1F": "May need Strength.",
-  "MAHOGANYTOWN": "Possibly reachable before Gym 4 via Route 42.",
-  "ROUTE43": "Possibly reachable before Gym 4 via Route 42.",
-  "LAKE_OF_RAGE": "Possibly reachable before Gym 4 via Route 42.",
-  "ROUTE27": "West part reachable by surfing east from New Bark Town.",
-  "WHIRL_ISLANDS_B1F": "Outer part assumed reachable without Whirlpool.",
-  "TOHJO_FALLS_CAVERN": "Needs Waterfall, which needs the 8th badge.",
-  "ROUTE26": "Reached through Tohjo Falls (Waterfall, 8th badge).",
-  "MT_MORTAR_2F": "Needs Waterfall, which needs the 8th badge.",
-  "TIN_TOWER_3F": "Tin Tower climb assumed after Gym 8 (Ho-Oh/Lugia unlock).",
-  "SAFARI_ZONE_TOP_MID": "Johto Safari Zone areas may unlock gradually (Baoba).",
-  "ROCKET_HIDEOUT_B1F": "The Rocket Hideout has to be cleared before Pryce (a tree blocks the gym).",
-  "WHIRL_ISLANDS_B2F": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
-  "WHIRL_ISLANDS_B3F": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
-  "WHIRL_ISLANDS_B1F_INNER": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
-  "WHIRL_ISLANDS_DESCENT": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
-  "NEWSINJOH_HOTSPRINGS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "ROUTE49": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "ROUTE50": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "SINJOH_RUINS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "SINJOH_RUINS_REGICE_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "SINJOH_RUINS_REGIROCK_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "SINJOH_RUINS_TEMPLE": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
-  "SNOWSWEPT_CAVERN": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center."
+  "SLOWPOKE_WELL_B2F": "Needs Strength (Olivine City café); the path search could not confirm this floor.",
+  "WHIRL_ISLANDS_B3F": "Probably needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "WHIRL_ISLANDS_DESCENT": "Probably needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "TIN_TOWER_3F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_4F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_5F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_6F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_7F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_8F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "TIN_TOWER_9F": "Opens with the Ho-Oh event (8 Johto badges, Kimono Girls).",
+  "SAFARI_ZONE_TOP_MID": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.",
+  "SAFARI_ZONE_LOW_MID": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.",
+  "SAFARI_ZONE_LOW_LEFT": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.",
+  "SAFARI_ZONE_TOP_LEFT": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.",
+  "SAFARI_ZONE_LOW_RIGHT": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier.",
+  "SAFARI_ZONE_TOP_RIGHT": "Johto Safari Zone areas open step by step (Baoba); 2.0.5 opened more of them earlier."
  },
  "methods": {
   "old_rod": {
@@ -390,15 +375,7 @@
    "johto": "MAHOGANY",
    "offset": 0
   },
-  "WHIRL_ISLANDS_B2F": {
-   "johto": "MAHOGANY",
-   "offset": 1
-  },
   "WHIRL_ISLANDS_B3F": {
-   "johto": "MAHOGANY",
-   "offset": 1
-  },
-  "WHIRL_ISLANDS_B1F_INNER": {
    "johto": "MAHOGANY",
    "offset": 1
   },
@@ -411,5 +388,34 @@
  "shop": {
   "johto": "MAHOGANY",
   "where": "Mahogany shop (after the Rocket Hideout)"
+ },
+ "confirmed": {
+  "ROUTE36": "Grass reachable from Violet City; Sudowoodo only blocks the way to Route 37 (playtest + path search).",
+  "RUINS_OF_ALPH_OUTSIDE": "North part with the Kabuto chamber on foot; the south chambers need Surf, or Surf + Strength via Union Cave (path search on the 2.0.6 maps).",
+  "RUINS_OF_ALPH_B1F": "Reachable on foot (path search on the 2.0.6 maps).",
+  "ROUTE42": "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).",
+  "MT_MORTAR_1F_SOUTH": "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).",
+  "MT_MORTAR_1F_NORTH": "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).",
+  "MT_MORTAR_B1F": "Needs Surf (path search on the 2.0.6 maps).",
+  "MT_MORTAR_2F": "Needs Waterfall, which needs the 8th badge.",
+  "MAHOGANYTOWN": "Reachable on foot via Route 42 before Gym 4; the merchant at the town entrance only asks you to buy a RageCandyBar (path search on the 2.0.6 maps).",
+  "ROUTE43": "Reachable on foot via Route 42 before Gym 4; the merchant at the town entrance only asks you to buy a RageCandyBar (path search on the 2.0.6 maps).",
+  "LAKE_OF_RAGE": "Reachable on foot via Route 42 before Gym 4; the merchant at the town entrance only asks you to buy a RageCandyBar (path search on the 2.0.6 maps).",
+  "ROUTE27": "Surf east from New Bark Town (path search on the 2.0.6 maps).",
+  "ROUTE26": "Directly connected to Route 27: Surf from New Bark Town, no Waterfall needed (path search on the 2.0.6 maps).",
+  "TOHJO_FALLS_CAVERN": "Side cave of Route 27; the entrance part needs only Surf, the upper part Waterfall (path search on the 2.0.6 maps).",
+  "WHIRL_ISLANDS_1F": "Reachable with Surf only (path search on the 2.0.6 maps).",
+  "WHIRL_ISLANDS_B1F": "Reachable with Surf only (path search on the 2.0.6 maps).",
+  "WHIRL_ISLANDS_B2F": "Reachable with Surf only (path search on the 2.0.6 maps).",
+  "WHIRL_ISLANDS_B1F_INNER": "Reachable with Surf only (path search on the 2.0.6 maps).",
+  "ROCKET_HIDEOUT_B1F": "The Rocket Hideout has to be cleared before Pryce (a tree blocks the gym).",
+  "NEWSINJOH_HOTSPRINGS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "ROUTE49": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "ROUTE50": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_REGICE_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_REGIROCK_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_TEMPLE": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SNOWSWEPT_CAVERN": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center."
  }
 }
