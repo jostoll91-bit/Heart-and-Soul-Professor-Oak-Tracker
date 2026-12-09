@@ -1,0 +1,6 @@
+{
+ "_comment": "Corrections for Heart & Soul 2.0 found in playtests, applied on top of the v1.2.1 encounter data by tools/build.py. 'time' sets day or night for the listed species on that map.",
+ "encounters": [
+  {"map": "UNION_CAVE_1F", "species": ["SANDSHREW", "CUBONE"], "time": "day", "source": "In-game Pokédex, issue #6"}
+ ]
+}

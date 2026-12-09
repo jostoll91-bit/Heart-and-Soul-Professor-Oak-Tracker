@@ -46,6 +46,7 @@ python3 tools/build.py [/path/to/pokeapi/csv]  # writes dist/index.html (csv fol
 | `data/raw/*.json` | Extracted from the Heart & Soul source (encounters, evolutions, learnsets, trainer levels) |
 | `data/progression.json` | Hand-made: earliest stage per location, field-move/item availability, timing estimates |
 | `data/specials.json` | Gifts, trades, statics, roamers, Game Corner, eggs (from pokemonheartsoul.com, 2.0) |
+| `data/overrides_2_0.json` | Playtest corrections for 2.0 (e.g. day-only encounters) |
 | `data/i18n_de.json` | German texts for locations and free-text data |
 | `data/raw/names_de.json` | German Pokémon/item/type/location names from PokeAPI |
 | `src/index.template.html` | The tracker UI; `build.py` inlines the data |

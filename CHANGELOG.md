@@ -2,6 +2,23 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.3.1] – 2026-12-09
+
+### Added
+- `data/overrides_2_0.json`: playtest corrections for Heart & Soul 2.0, applied on top
+  of the extracted v1.2.1 data.
+
+### Changed
+- Ilex Forest is reachable before Gym 2 (grass, Surf, rods). Headbutt there still
+  needs Cut first and stays expected from Gym 3 (#5). New before Gym 2: e.g. Paras,
+  Venonat (night), Psyduck (night grass).
+- Union Cave 1F: Sandshrew and Cubone only appear by day, as shown in the in-game
+  Pokédex (#6).
+
+### Confirmed
+- Wild held item chances (10 % rare, 45 % common) match both the source code and
+  pokemonheartsoul.com; Slowking via King's Rock from Slowpoke stays required before Gym 2.
+
 ## [0.3.0] – 2026-12-09
 
 ### Added

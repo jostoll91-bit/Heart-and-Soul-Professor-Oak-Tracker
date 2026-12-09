@@ -81,6 +81,13 @@ def nice_loc(mid):
 map_stage = {m: int(s) for s, ms in prog["stages"].items() for m in ms}
 
 # ------------------------------------------------------------ sources
+# Playtest corrections for 2.0 (e.g. species that only appear by day).
+overrides = json.load(open(D("data", "overrides_2_0.json"), encoding="utf-8"))
+for o in overrides["encounters"]:
+    for r in enc["encounters"]:
+        if r["map"] == o["map"] and r["species"] in o["species"]:
+            r["time"] = o["time"]
+
 sources = []
 for r in enc["encounters"]:
     lv = f"{r['min']}" if r["min"] == r["max"] else f"{r['min']}-{r['max']}"
@@ -217,7 +224,7 @@ bundle = {
     "evoLocations": prog["evoLocations"],
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
-    "version": "0.3.0",
+    "version": "0.3.1",
 }
 
 # ------------------------------------------------------------ German names

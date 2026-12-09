@@ -29,6 +29,8 @@
 | D23 | 2026-12-09 | Ho-Oh/Lugia: the bird chosen in Setup counts before the Johto League (wing + 8 badges + Master Ball + Kimono Girls), the other in Kanto. |
 | D24 | 2026-12-09 | Kingler block south of Fuchsia: no stage change. Routes 19–21, Cinnabar and Seafoam stay reachable from Pallet Town by surfing Route 21. |
 | D25 | 2026-12-09 | Kanto wild levels: 1.2.1 values under 38 are shown as "~40" until 2.0 data is available. |
+| D26 | 2026-12-09 | Playtest findings that differ from the v1.2.1 data go into `data/overrides_2_0.json` instead of editing extracted files. |
+| D27 | 2026-12-09 | Held-item threshold stays at ≥ 1 % (rates confirmed: rare 10 %, common 45 %). |
 
 ## Open questions
 
