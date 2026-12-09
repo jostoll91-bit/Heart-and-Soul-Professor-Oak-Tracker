@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HnS Oak Tracker</title>
-<meta name="claude:search" content="A checklist for a modified Professor Oak Challenge in the Pokémon Heart &amp; Soul ROM hack. Pick the gym you are heading to, tick off every Pokémon obtainable by then and track which ones still need levelling to the gym leader's level. Dark handheld-gear look with a route of gym stops across the top; also called a living dex tracker or encounter checklist.">
+<meta name="claude:search" content="A checklist for a modified Professor Oak Challenge in the Pokémon Heart &amp; Soul ROM hack. Pick the gym you are heading to, tick off every Pokémon obtainable by then and track which ones still need levelling to the gym leader's level. Dark handheld-gear look with a route of gym stops across the top; switchable between English and German; also called a living dex tracker or encounter checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
@@ -32,7 +32,7 @@ button{cursor:pointer}
 .ttl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
 .ttl h1{font-size:clamp(26px,5vw,36px);margin:0;line-height:1.05}
 .ttl span{color:var(--mute);font-size:14px}
-.rail{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x proximity;padding:16px 2px 6px;margin-top:6px}
+.rail{position:relative;display:flex;gap:0;overflow-x:auto;scroll-snap-type:x proximity;padding:16px 2px 6px;margin-top:6px}
 .stop{flex:none;scroll-snap-align:center;display:grid;justify-items:center;gap:4px;width:58px;background:none;border:0;padding:0;position:relative}
 .stop::before{content:"";position:absolute;top:17px;left:0;right:0;height:3px;background:var(--line)}
 .stop.done::before{background:var(--gold2)}
@@ -53,18 +53,25 @@ button{cursor:pointer}
 .tab{background:none;border:0;border-bottom:3px solid transparent;padding:12px 14px;min-height:44px;color:var(--mute);font-weight:600;white-space:nowrap}
 .tab[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
 </style>
+<style>
+.ttl{justify-content:space-between}
+.lang{display:inline-flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;border-radius:999px;padding:6px 12px;min-height:36px;color:var(--mute);font-weight:600}
+.lang button[aria-pressed=true]{background:var(--panel2);color:var(--gold)}
+</style>
 <header class="top">
  <div class="wrap">
-  <div class="ttl"><h1>Professor Oak Tracker</h1><span>Pokémon Heart &amp; Soul 2.0.6 · catch everything, level to the next leader</span></div>
+  <div class="ttl"><div><h1>Professor Oak Tracker</h1><span data-t="sub"></span></div>
+   <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="de">DE</button></div></div>
   <nav class="rail" id="rail" aria-label="Stage"></nav>
   <div class="sum" id="sum"></div>
  </div>
 </header>
 <div class="tabs"><div class="wrap" role="tablist">
- <button class="tab" role="tab" data-v="list" aria-selected="true">Checklist</button>
- <button class="tab" role="tab" data-v="level">Levelling</button>
- <button class="tab" role="tab" data-v="gyms">Gym levels</button>
- <button class="tab" role="tab" data-v="setup">Setup</button>
+ <button class="tab" role="tab" data-v="list" data-t="tabList" aria-selected="true"></button>
+ <button class="tab" role="tab" data-v="level" data-t="tabLevel"></button>
+ <button class="tab" role="tab" data-v="gyms" data-t="tabGyms"></button>
+ <button class="tab" role="tab" data-v="setup" data-t="tabSetup"></button>
 </div></div>
 
 <style>
@@ -104,9 +111,9 @@ details.sec>summary{cursor:pointer;font:600 17px "Chakra Petch",sans-serif;margi
 <main class="wrap">
  <section id="v-list">
   <div class="tools">
-   <input type="search" id="q" placeholder="Search Pokémon or location" aria-label="Search">
-   <div class="seg" id="fShow"><button data-x="open" aria-pressed="true">Open</button><button data-x="all">All</button></div>
-   <div class="seg" id="fTime"><button data-x="any" aria-pressed="true">Any time</button><button data-x="day">Day</button><button data-x="night">Night</button></div>
+   <input type="search" id="q" data-tp="search" aria-label="Search">
+   <div class="seg" id="fShow"><button data-x="open" data-t="open" aria-pressed="true"></button><button data-x="all" data-t="all"></button></div>
+   <div class="seg" id="fTime"><button data-x="any" data-t="anyTime" aria-pressed="true"></button><button data-x="day" data-t="day"></button><button data-x="night" data-t="night"></button></div>
   </div>
   <div class="chips" id="mchips" aria-label="Field moves and rods"></div>
   <div id="list"></div>
@@ -148,28 +155,95 @@ textarea{width:100%;min-height:120px;background:var(--panel2);border:1px solid v
 const D=/*__DATA__*/null;
 const SP=D.species, METH=D.methods, ITEMS=D.items;
 const KEY="hns-oak-v1";
-const JOHTO_MID={CIANWOOD:{n:"Cianwood",lv:[31,36,38]},OLIVINE:{n:"Olivine",lv:[36,36,38]},MAHOGANY:{n:"Mahogany",lv:[33,35,38]}};
-const KANTO={VERMILION:["Vermilion",60],SAFFRON:["Saffron",66],CERULEAN:["Cerulean",63],CELADON:["Celadon",62],FUCHSIA:["Fuchsia",64],PEWTER:["Pewter",66],SEAFOAM:["Seafoam (Blaine)",67],VIRIDIAN:["Viridian",69]};
+const JOHTO_MID={CIANWOOD:{n:["Cianwood","Anemonia"],lv:[31,36,38]},OLIVINE:{n:["Olivine","Oliviana"],lv:[36,36,38]},MAHOGANY:{n:["Mahogany","Mahagonia"],lv:[33,35,38]}};
+const KANTO={VERMILION:[["Vermilion","Orania"],60],SAFFRON:[["Saffron","Saffronia"],66],CERULEAN:[["Cerulean","Azuria"],63],CELADON:[["Celadon","Prismania"],62],FUCHSIA:[["Fuchsia","Fuchsania"],64],PEWTER:[["Pewter","Marmoria"],66],SEAFOAM:[["Seafoam (Blaine)","Seeschauminseln (Pyro)"],67],VIRIDIAN:[["Viridian","Vertania"],69]};
 const FIX={1:11,2:16,3:21,4:25,8:45,9:56,18:70,19:93};
-const METHOD_LABEL={grass:"Grass",surf:"Surf",old_rod:"Old Rod",good_rod:"Good Rod",super_rod:"Super Rod",headbutt:"Headbutt",rock_smash:"Rock Smash"};
-const KIND_LABEL={gift:"Gift",trade:"Trade",static:"Static",roaming:"Roaming",egg:"Egg",fossil:"Fossil",game_corner:"Game Corner"};
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const nm=id=>SP[id]?SP[id].n:id.replace(/_/g," ");
 
-let S={stage:1,johto:["CIANWOOD","OLIVINE","MAHOGANY"],kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},view:"list",show:"open",time:"any",q:""};
+/* ---------- texts ---------- */
+const T={
+en:{sub:"Pokémon Heart & Soul 2.0.6 · catch everything, level to the next leader",tabList:"Checklist",tabLevel:"Leveling",tabGyms:"Gym levels",tabSetup:"Setup",
+ search:"Search Pokémon or location",open:"Open",all:"All",anyTime:"Any time",day:"Day",night:"Night",
+ gym:"Gym",johtoLeague:"Johto League",kantoLeague:"Kanto League",red:"Red",redShort:"Red",
+ nextBoss:"Next boss",targetLv:"Target level",caughtNow:"Caught by now",toLevel:"Still to level",toLv:"to Lv",registered:"Total registered",ofBeforeRed:n=>`of ${n} before Red`,
+ before:"Before",railLabel:(l,lv)=>`Before ${l}, level ${lv}`,
+ m:{grass:"Grass",surf:"Surf",old_rod:"Old Rod",good_rod:"Good Rod",super_rod:"Super Rod",headbutt:"Headbutt",rock_smash:"Rock Smash"},
+ from:"from",gotAt:"since",
+ k:{gift:"Gift",trade:"Trade",static:"Static",roaming:"Roaming",egg:"Egg",fossil:"Fossil",game_corner:"Game Corner",safari:"Safari"},
+ forX:x=>` for ${x}`,check:"check",evolve:"Evolve",item:"Item",breed:"Breed",dayCare:"Day Care",fromFamily:"from its evolved form",holding:x=>` holding ${x}`,
+ friendship:"friendship",levelAt:x=>`level up at ${x}`,special:"special",wild:"wild",
+ greyHint:"Needs a field move or rod you have not ticked yet",moreWays:n=>`${n} more way${n>1?"s":""}`,skip:"Skip",unskip:"Unskip",caughtLabel:x=>`Caught ${x}`,
+ newBefore:"New before",beforeSec:"Before",nCaught:(a,b)=>`${a} / ${b} caught`,
+ allDone:x=>`Everything obtainable before ${x} is caught. Move the rail to the next stop.`,
+ later:"Coming later",optional:"Postgame, unchosen or unclear",optNote:"Not required: postgame islands and ruins, the starters you did not pick, and Pokémon with no known way in before Red.",skipped:"Skipped",
+ raise:(L,x)=>`Raise to Lv ${L} before ${x}`,raiseNote:"Every Pokémon you own that is not fully evolved and can still evolve by leveling. Fully evolved Pokémon are done once caught. Ticks are stored per gym, so they reset when you move on.",
+ nothingLevel:"Nothing to level. Tick Pokémon as caught in the checklist first.",parked:"Parked or waiting to evolve",parkedNote:'Their next evolution needs an item, friendship or a place, so they do not have to be leveled. Evolve them as soon as it says "available now".',noParked:"No parked Pokémon.",
+ evolvesInto:(x,l)=>`evolves into ${x} at Lv ${l}`,nextEvo:l=>`next evolution at Lv ${l}`,becomesParked:(x,l)=>`becomes ${x} at Lv ${l}, then parked (no further level evolution)`,fullyAt:(x,l,L)=>`fully evolved as ${x} at Lv ${l}, no need to go to Lv ${L}`,leveled:x=>`Leveled ${x}`,
+ possibleNow:"possible now",noSource:"no known source",availNow:"available now",fromStage:x=>`from ${x}`,specialLoc:"special location",
+ perStage:"Target level per stage",stage:"Stage",level:"Level",johtoOrder:"Johto gyms 5–7: your order",johtoNote:"Cianwood, Olivine and Mahogany can be done in any order. Their teams grow with the number of these three you have already beaten.",
+ first:"1st",second:"2nd",third:"3rd",kantoOrder:"Kanto gyms: your order",kantoNote:"Kanto leaders do not scale. Pick the order you will play so each stage shows the right target.",
+ choices:"Your choices",choicesNote:"Only one starter per region and one legendary bird before the Johto League can be taken first; the others move to later or leave the list.",johtoStarter:"Johto starter",hoennStarter:"Hoenn starter (Silph Co.)",firstBird:"First legendary bird (before the Johto League)",
+ language:"Language",fieldMoves:"Field moves and rods",fieldNote:"Tick one when you get it. It counts from the stop you are at when you tick it; encounters that need it stay greyed out until then.",
+ backup:"Back up your progress",backupNote:"Progress is saved in this browser only. Copy the code below to keep it safe or move it to another device, then paste it there and press Load.",
+ copy:"Copy progress",load:"Load pasted progress",reset:"Reset all",resetSure:"Tap again to erase everything",copied:"Copied.",copyFail:"Select the text and copy it.",badCode:"That does not look like a progress code.",
+ data:"Data",dataLine:v=>`Tracker v${v} · Heart & Soul 2.0.6 · wild encounters, evolutions and levels from the v1.2.1 source (Kanto wild levels ~40 in 2.0), gifts and trades from pokemonheartsoul.com. Entries marked “check” are estimates.`,
+ estimates:n=>`${n} timing estimates`},
+de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel bringen",tabList:"Checkliste",tabLevel:"Leveln",tabGyms:"Arenalevel",tabSetup:"Einstellungen",
+ search:"Pokémon oder Ort suchen",open:"Offen",all:"Alle",anyTime:"Jederzeit",day:"Tag",night:"Nacht",
+ gym:"Arena",johtoLeague:"Johto-Liga",kantoLeague:"Kanto-Liga",red:"Rot",redShort:"Rot",
+ nextBoss:"Nächster Boss",targetLv:"Ziel-Level",caughtNow:"Bisher gefangen",toLevel:"Noch zu leveln",toLv:"auf Lv",registered:"Insgesamt registriert",ofBeforeRed:n=>`von ${n} bis Rot`,
+ before:"Vor",railLabel:(l,lv)=>`Vor ${l}, Level ${lv}`,
+ m:{grass:"Gras",surf:"Surfer",old_rod:"Angel",good_rod:"Profiangel",super_rod:"Superangel",headbutt:"Kopfnuss",rock_smash:"Zertrümmerer"},
+ from:"ab",gotAt:"seit",
+ k:{gift:"Geschenk",trade:"Tausch",static:"Statisch",roaming:"Umherstreifend",egg:"Ei",fossil:"Fossil",game_corner:"Spielhalle",safari:"Safari"},
+ forX:x=>` gegen ${x}`,check:"prüfen",evolve:"Entwicklung",item:"Item",breed:"Zucht",dayCare:"Pension",fromFamily:"aus der Entwicklungsreihe",holding:x=>` mit ${x}`,
+ friendship:"Freundschaft",levelAt:x=>`Level-Up in ${x}`,special:"speziell",wild:"wild",
+ greyHint:"Braucht eine VM oder Angel, die du noch nicht abgehakt hast",moreWays:n=>`${n} weitere${n>1?"":"r"} Weg${n>1?"e":""}`,skip:"Überspringen",unskip:"Zurückholen",caughtLabel:x=>`${x} gefangen`,
+ newBefore:"Neu vor",beforeSec:"Vor",nCaught:(a,b)=>`${a} / ${b} gefangen`,
+ allDone:x=>`Alles, was vor ${x} erhältlich ist, ist gefangen. Geh in der Leiste zum nächsten Halt.`,
+ later:"Kommt später",optional:"Postgame, nicht gewählt oder unklar",optNote:"Keine Pflicht: Postgame-Inseln und -Ruinen, nicht gewählte Starter und Pokémon ohne bekannten Weg vor Rot.",skipped:"Übersprungen",
+ raise:(L,x)=>`Auf Lv ${L} bringen vor ${x}`,raiseNote:"Alle deine Pokémon, die nicht voll entwickelt sind und sich noch per Level entwickeln können. Voll entwickelte Pokémon sind mit dem Fangen erledigt. Die Haken gelten pro Arena und sind bei der nächsten wieder leer.",
+ nothingLevel:"Nichts zu leveln. Hake zuerst Pokémon in der Checkliste als gefangen ab.",parked:"Geparkt oder bereit zur Entwicklung",parkedNote:"Ihre nächste Entwicklung braucht ein Item, Freundschaft oder einen Ort, deshalb müssen sie nicht gelevelt werden. Entwickle sie, sobald „jetzt verfügbar“ dasteht.",noParked:"Keine geparkten Pokémon.",
+ evolvesInto:(x,l)=>`entwickelt sich zu ${x} auf Lv ${l}`,nextEvo:l=>`nächste Entwicklung auf Lv ${l}`,becomesParked:(x,l)=>`wird zu ${x} auf Lv ${l}, danach geparkt (keine weitere Level-Entwicklung)`,fullyAt:(x,l,L)=>`voll entwickelt als ${x} auf Lv ${l}, Lv ${L} nicht nötig`,leveled:x=>`${x} gelevelt`,
+ possibleNow:"jetzt möglich",noSource:"keine bekannte Quelle",availNow:"jetzt verfügbar",fromStage:x=>`ab ${x}`,specialLoc:"besonderer Ort",
+ perStage:"Ziel-Level pro Abschnitt",stage:"Abschnitt",level:"Level",johtoOrder:"Johto-Arenen 5–7: deine Reihenfolge",johtoNote:"Anemonia, Oliviana und Mahagonia gehen in beliebiger Reihenfolge. Ihre Teams werden stärker, je mehr dieser drei du schon besiegt hast.",
+ first:"1.",second:"2.",third:"3.",kantoOrder:"Kanto-Arenen: deine Reihenfolge",kantoNote:"Kanto-Arenaleiter skalieren nicht. Wähle die Reihenfolge, die du spielst, damit jeder Abschnitt das richtige Ziel zeigt.",
+ choices:"Deine Auswahl",choicesNote:"Pro Region gibt es nur einen Starter, und vor der Johto-Liga nur einen legendären Vogel; die anderen rutschen nach hinten oder fallen weg.",johtoStarter:"Johto-Starter",hoennStarter:"Hoenn-Starter (Silph Co.)",firstBird:"Erster legendärer Vogel (vor der Johto-Liga)",
+ language:"Sprache",fieldMoves:"VMs und Angeln",fieldNote:"Hake sie ab, sobald du sie hast. Sie zählen ab dem Halt, an dem du beim Abhaken stehst; Encounter, die sie brauchen, bleiben bis dahin ausgegraut.",
+ backup:"Fortschritt sichern",backupNote:"Der Fortschritt wird nur in diesem Browser gespeichert. Kopiere den Code, um ihn zu sichern oder auf ein anderes Gerät zu übertragen, füge ihn dort ein und drücke Laden.",
+ copy:"Fortschritt kopieren",load:"Eingefügten Fortschritt laden",reset:"Alles zurücksetzen",resetSure:"Nochmal tippen, um alles zu löschen",copied:"Kopiert.",copyFail:"Text markieren und kopieren.",badCode:"Das sieht nicht nach einem Fortschritts-Code aus.",
+ data:"Daten",dataLine:v=>`Tracker v${v} · Heart & Soul 2.0.6 · Wild-Encounter, Entwicklungen und Level aus dem Code v1.2.1 (Kanto-Wildlevel in 2.0 ca. 40), Geschenke und Tausche von pokemonheartsoul.com. Einträge mit „prüfen“ sind Schätzungen.`,
+ estimates:n=>`${n} geschätzte Zeitpunkte`}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let S={stage:1,johto:["CIANWOOD","OLIVINE","MAHOGANY"],kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},view:"list",show:"open",time:"any",q:"",lang:null};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
 if(window.claude?.hot?.data&&window.claude.hot.data.caught)S=Object.assign(S,window.claude.hot.data);
+if(!S.lang)S.lang=(navigator.language||"en").toLowerCase().startsWith("de")?"de":"en";
 const save=()=>{try{const {q,...keep}=S;localStorage.setItem(KEY,JSON.stringify(keep));}catch(e){}};
 window.claude?.hot?.snapshot?.(()=>S);
+for(const k in S.meth)if(S.meth[k]===true)S.meth[k]=(D.methods[k]||{}).stage||1;
+let railShown=0;
+
+const t=()=>T[S.lang]||T.en;
+const DE=()=>S.lang==="de";
+const nm=id=>DE()?(D.de.species[id]||id):(SP[id]?SP[id].n:id.replace(/_/g," "));
+const tx=s=>DE()&&s!=null?(D.de.text[s]??s):s;
+const tyName=x=>DE()?(D.de.types[x]||x):x;
+const ITEM_EN={KINGS_ROCK:"King's Rock",UP_GRADE:"Up-Grade",NEVER_MELT_ICE:"Never-Melt Ice",DEEP_SEA_TOOTH:"Deep Sea Tooth",DEEP_SEA_SCALE:"Deep Sea Scale"};
+const iname=it=>DE()?(D.de.items[it]||it):(ITEM_EN[it]||it.toLowerCase().replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase()));
+const locOf=src=>DE()&&src.ld?src.ld:tx(src.loc);
+const city=x=>x[DE()?1:0];
 
 /* ---------- stages and target levels ---------- */
 function stageInfo(s){
+  const L=t();
   if(FIX[s]&&!(s>=5&&s<=7)){
-    const lab={1:"Gym 1",2:"Gym 2",3:"Gym 3",4:"Gym 4",8:"Gym 8",9:"Johto League",18:"Kanto League",19:"Red"}[s];
-    return {s,label:lab,short:{9:"E4",18:"E4",19:"Red"}[s]||String(s),lv:FIX[s]};
+    const lab=s<=8?`${L.gym} ${s}`:{9:L.johtoLeague,18:L.kantoLeague,19:L.red}[s];
+    return {s,label:lab,short:{9:"E4",18:"E4",19:L.redShort}[s]||String(s),lv:FIX[s]};
   }
-  if(s>=5&&s<=7){const g=S.johto[s-5];return {s,label:`Gym ${s} · ${JOHTO_MID[g].n}`,short:String(s),lv:JOHTO_MID[g].lv[s-5]};}
-  const k=S.kanto[s-10];return {s,label:`Kanto ${s-9} · ${KANTO[k][0]}`,short:"K"+(s-9),lv:KANTO[k][1]};
+  if(s>=5&&s<=7){const g=S.johto[s-5];return {s,label:`${L.gym} ${s} · ${city(JOHTO_MID[g].n)}`,short:String(s),lv:JOHTO_MID[g].lv[s-5]};}
+  const k=S.kanto[s-10];return {s,label:`Kanto ${s-9} · ${city(KANTO[k][0])}`,short:"K"+(s-9),lv:KANTO[k][1]};
 }
 const STAGES=[...Array(19)].map((_,i)=>i+1);
 const target=s=>stageInfo(Math.min(s,19)).lv;
@@ -179,7 +253,8 @@ function stageForLevel(L){for(const s of STAGES)if(target(s)>=L)return s;return 
 const BY={};for(const src of D.sources)(BY[src.sp]=BY[src.sp]||[]).push(src);
 const FAM={};for(const id in SP)(FAM[SP[id].fam]=FAM[SP[id].fam]||[]).push(id);
 const INF=999;
-function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH[m].stage;return S.meth[m]?0:INF;}
+/* S.meth[m] = stage at which the method was obtained (set when ticked). */
+function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH[m].stage;return S.meth[m]?S.meth[m]:INF;}
 function srcStage(src,A,mode){
   if(src.c&&S.choice[src.c]!==src.sp)return INF;
   let st=src.st;
@@ -194,8 +269,8 @@ function itemStage(it,mode){let b=ITEMS[it]?ITEMS[it].stage:99;for(const h of ho
 function itemHint(it,mode){
   const fixed=ITEMS[it],hs=holdersOf(it,mode).slice(0,2);
   const parts=[];
-  if(hs.length)parts.push("wild "+hs.map(h=>`${esc(nm(h.sp))} ${h.r}% (${esc(stageInfo(Math.max(1,h.st)).short)})`).join(", "));
-  if(fixed)parts.push(`${esc(fixed.where)} (${esc(stageInfo(fixed.stage).short)})`);
+  if(hs.length)parts.push(t().wild+" "+hs.map(h=>`${esc(nm(h.sp))} ${h.r}% (${esc(stageInfo(Math.max(1,h.st)).short)})`).join(", "));
+  if(fixed)parts.push(`${esc(tx(fixed.where))} (${esc(stageInfo(fixed.stage).short)})`);
   return parts.join("; ");
 }
 function condStage(ev,mode="now"){
@@ -241,26 +316,28 @@ function compute(mode){
 
 /* ---------- how to get a species (display) ---------- */
 function ways(id,A,cur,mode="now"){
-  const out=[];
+  const L=t(),out=[];
+  const chk=src=>src.v?` <span class="tag v" title="${esc(tx(src.v))}">${L.check}</span>`:"";
   for(const src of BY[id]||[]){
     const st=srcStage(src,A,"now"),exp=srcStage(src,A,"exp");
     if(src.c&&S.choice[src.c]!==src.sp&&S.choice[src.c])continue;
     if(src.k==="wild"){
       if(S.time!=="any"&&src.t!=="any"&&src.t!==S.time)continue;
-      const t=src.t==="any"?"":`<span class="tag ${src.t}">${src.t==="day"?"Day":"Night"}</span>`;
-      out.push({st:exp,on:st<=cur,rate:src.r,h:`<span class="tag">${METHOD_LABEL[src.m]}</span>${t}<b>${esc(src.loc)}</b> · Lv ${esc(src.lv)} · ${src.r}%${src.v?` <span class="tag v" title="${esc(src.v)}">check</span>`:""}`});
+      const tm=src.t==="any"?"":`<span class="tag ${src.t}">${src.t==="day"?L.day:L.night}</span>`;
+      out.push({st:exp,on:st<=cur,rate:src.r,h:`<span class="tag">${L.m[src.m]}</span>${tm}<b>${esc(locOf(src))}</b> · Lv ${esc(src.lv)} · ${src.r}%${chk(src)}`});
     }else{
-      const extra=src.g?` for ${esc(nm(src.g))}`:"";
-      out.push({st:exp,on:st<=cur,rate:200,h:`<span class="tag">${KIND_LABEL[src.k]||src.k}</span><b>${esc(src.loc)}</b>${extra}${src.lv?` · Lv ${esc(src.lv)}`:""}${src.n?` · ${esc(src.n)}`:""}${src.v?` <span class="tag v" title="${esc(src.v)}">check</span>`:""}`});
+      const extra=src.g?esc(L.forX(nm(src.g))):"";
+      out.push({st:exp,on:st<=cur,rate:200,h:`<span class="tag">${L.k[src.k]||src.k}</span><b>${esc(tx(src.loc))}</b>${extra}${src.lv?` · Lv ${esc(tx(src.lv))}`:""}${src.n?` · ${esc(tx(src.n))}`:""}${chk(src)}`});
     }
   }
   for(const p of SP[id].pre)for(const ev of SP[p].ev)if(ev.to===id){
     const st=Math.max(A[p],condStage(ev,mode));
-    let how=ev.ty==="level"?`Lv ${ev.lv}${ev.c?` (${esc(ev.c)})`:""}`:ev.ty==="item"?`${esc(ev.it.replace(/_/g," ").toLowerCase())} (${esc(ev.c)})<br><span class="tag">Item</span>${itemHint(ev.it,mode)}`:ev.ty==="friend"?`friendship${ev.c?` (${ev.c})`:""}`:ev.ty==="loc"?`level up at ${esc(D.evoLocations[ev.where]?.label||ev.where)}`:esc(ev.c||"special");
-    out.push({st,on:st<=cur,rate:300,h:`<span class="tag">Evolve</span><b>${esc(nm(p))}</b> · ${how}`});
+    const c=ev.c?` (${esc(tx(ev.c))})`:"";
+    let how=ev.ty==="level"?`Lv ${ev.lv}${c}`:ev.ty==="item"?`${esc(iname(ev.it))}${c}<br><span class="tag">${L.item}</span>${itemHint(ev.it,mode)}`:ev.ty==="friend"?`${L.friendship}${c}`:ev.ty==="loc"?esc(L.levelAt(tx(D.evoLocations[ev.where]?.label||ev.where))):esc(tx(ev.c)||L.special);
+    out.push({st,on:st<=cur,rate:300,h:`<span class="tag">${L.evolve}</span><b>${esc(nm(p))}</b> · ${how}`});
   }
   const b=breedStage(id,A);
-  if(b<INF){const inc=D.incense[id]?` holding ${D.incense[id].replace(/_/g," ").toLowerCase()}`:"";out.push({st:b,on:b<=cur,rate:250,h:`<span class="tag">Breed</span><b>Day Care</b> from its evolved form${inc}`});}
+  if(b<INF){const inc=D.incense[id]?esc(L.holding(iname(D.incense[id]))):"";out.push({st:b,on:b<=cur,rate:250,h:`<span class="tag">${L.breed}</span><b>${L.dayCare}</b> ${L.fromFamily}${inc}`});}
   return out.sort((a,b)=>(b.on-a.on)||(a.st-b.st)||(b.rate-a.rate));
 }
 
@@ -270,7 +347,7 @@ let AN,AE;
 function recalc(){for(const m of ["now","exp"])for(const it in Object.assign({},ITEMS,D.holders))IS[m][it]=itemStage(it,m);AN=compute("now");AE=compute("exp");window.__oak={AN,AE,S};}
 function required(st){return Object.keys(SP).filter(id=>AN[id]<=st&&AN[id]<99&&!S.skip[id]);}
 /* Highest level at which the level-evolution chain from this species ends.
-   Above it, levelling brings no further evolution (fully evolved or parked). */
+   Above it, leveling brings no further evolution (fully evolved or parked). */
 const END={};
 function levelEnd(id){
   if(END[id])return END[id];
@@ -290,34 +367,53 @@ function levelTasks(st){
     res.push({id,lvEvo,pend});}
   return res;
 }
+function applyStatic(){
+  const L=t();
+  document.documentElement.lang=S.lang;
+  document.querySelectorAll("[data-t]").forEach(el=>el.textContent=L[el.dataset.t]);
+  document.querySelectorAll("[data-tp]").forEach(el=>el.placeholder=L[el.dataset.tp]);
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===S.lang));
+  document.querySelectorAll("#fShow button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.x===S.show));
+  document.querySelectorAll("#fTime button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.x===S.time));
+}
 function renderTop(){
-  const cur=S.stage;
-  $("rail").innerHTML=STAGES.map(s=>{const i=stageInfo(s);return `<button class="stop ${s<cur?"done":""} ${s===cur?"cur":""}" data-s="${s}" aria-label="Before ${esc(i.label)}, level ${i.lv}" aria-current="${s===cur}"><span class="dot">${i.short}</span><small>Lv ${i.lv}</small></button>`}).join("");
+  const L=t(),cur=S.stage;
+  $("rail").innerHTML=STAGES.map(s=>{const i=stageInfo(s);return `<button class="stop ${s<cur?"done":""} ${s===cur?"cur":""}" data-s="${s}" aria-label="${esc(L.railLabel(i.label,i.lv))}" aria-current="${s===cur}"><span class="dot">${esc(i.short)}</span><small>Lv ${i.lv}</small></button>`}).join("");
   const req=required(cur),got=req.filter(id=>S.caught[id]).length;
-  const tasks=levelTasks(cur).filter(t=>t.lvEvo&&!S.lv[t.id+"@"+cur]).length;
+  const tasks=levelTasks(cur).filter(x=>x.lvEvo&&!S.lv[x.id+"@"+cur]).length;
   const i=stageInfo(cur);
   const pct=req.length?Math.round(100*got/req.length):0;
-  $("sum").innerHTML=`<div class="kpi"><span>Next boss</span><b>${esc(i.label)}</b><span>Target level ${i.lv}</span></div>
-   <div class="kpi"><span>Caught by now</span><b class="num">${got} / ${req.length}</b><div class="bar"><i style="width:${pct}%"></i></div></div>
-   <div class="kpi"><span>Still to level</span><b class="num">${tasks}</b><span>to Lv ${i.lv}</span></div>
-   <div class="kpi"><span>Total registered</span><b class="num">${Object.keys(S.caught).filter(k=>S.caught[k]).length}</b><span>of ${Object.keys(SP).filter(id=>AE[id]<99&&!S.skip[id]).length} before Red</span></div>`;
-  const c=$("rail").querySelector(".cur");c&&c.scrollIntoView({block:"nearest",inline:"center"});
+  $("sum").innerHTML=`<div class="kpi"><span>${L.nextBoss}</span><b>${esc(i.label)}</b><span>${L.targetLv} ${i.lv}</span></div>
+   <div class="kpi"><span>${L.caughtNow}</span><b class="num">${got} / ${req.length}</b><div class="bar"><i style="width:${pct}%"></i></div></div>
+   <div class="kpi"><span>${L.toLevel}</span><b class="num">${tasks}</b><span>${L.toLv} ${i.lv}</span></div>
+   <div class="kpi"><span>${L.registered}</span><b class="num">${Object.keys(S.caught).filter(k=>S.caught[k]).length}</b><span>${L.ofBeforeRed(Object.keys(SP).filter(id=>AE[id]<99&&!S.skip[id]).length)}</span></div>`;
+  if(railShown!==cur){railShown=cur;const r=$("rail"),c=r.querySelector(".cur");if(c)r.scrollLeft=c.offsetLeft-(r.clientWidth-c.offsetWidth)/2;}
 }
 function card(id,cur,grey){
-  const sp=SP[id],w=ways(id,grey?AE:AN,cur,grey?"exp":"now"),on=w.filter(x=>x.on),off=w.filter(x=>!x.on);
+  const L=t(),sp=SP[id],w=ways(id,grey?AE:AN,cur,grey?"exp":"now"),on=w.filter(x=>x.on),off=w.filter(x=>!x.on);
   const show=on.length?on:off;const first=show.slice(0,3),rest=w.filter(x=>!first.includes(x));
-  const hint=grey?`<li class="off">Needs a field move or rod you have not ticked yet</li>`:"";
+  const hint=grey?`<li class="off">${L.greyHint}</li>`:"";
   return `<div class="card ${S.caught[id]?"ok":""} ${grey?"grey":""}" data-id="${id}">
-   <button class="chk" data-a="c" aria-pressed="${!!S.caught[id]}" aria-label="Caught ${esc(sp.n)}"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></button>
-   <div><div class="nm">${esc(sp.n)} ${sp.ty.map(t=>`<span class="ty">${t}</span>`).join("")}</div>
+   <button class="chk" data-a="c" aria-pressed="${!!S.caught[id]}" aria-label="${esc(L.caughtLabel(nm(id)))}"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></button>
+   <div><div class="nm">${esc(nm(id))} ${sp.ty.map(x=>`<span class="ty">${esc(tyName(x))}</span>`).join("")}</div>
    <ul class="src">${hint}${first.map(x=>`<li class="${x.on?"":"off"}">${x.h}</li>`).join("")}</ul>
-   ${rest.length?`<details><summary class="more">${rest.length} more way${rest.length>1?"s":""}</summary><ul class="src">${rest.map(x=>`<li class="${x.on?"":"off"}">${x.h}</li>`).join("")}</ul></details>`:""}</div>
-   <button class="skip" data-a="s">${S.skip[id]?"Unskip":"Skip"}</button></div>`;
+   ${rest.length?`<details><summary class="more">${L.moreWays(rest.length)}</summary><ul class="src">${rest.map(x=>`<li class="${x.on?"":"off"}">${x.h}</li>`).join("")}</ul></details>`:""}</div>
+   <button class="skip" data-a="s">${S.skip[id]?L.unskip:L.skip}</button></div>`;
 }
-function match(id){if(!S.q)return true;const q=S.q.toLowerCase();if(SP[id].n.toLowerCase().includes(q))return true;return (BY[id]||[]).some(s=>s.loc.toLowerCase().includes(q));}
+/* search finds English and German names and places */
+function match(id){
+  if(!S.q)return true;const q=S.q.toLowerCase();
+  if(SP[id].n.toLowerCase().includes(q)||(D.de.species[id]||"").toLowerCase().includes(q))return true;
+  return (BY[id]||[]).some(s=>s.loc.toLowerCase().includes(q)||(s.ld||"").toLowerCase().includes(q)||(D.de.text[s.loc]||"").toLowerCase().includes(q));
+}
+function methodChip(k,m,cur){
+  const L=t(),got=S.meth[k];
+  const sub=got?`✓ ${L.gotAt} ${stageInfo(got).short}`:`${L.from} ${stageInfo(m.stage).short}`;
+  return `<button class="chip ${!got&&m.stage<=cur?"due":""}" data-m="${k}" aria-pressed="${!!got}" title="${esc(tx(m.where))}">${L.m[k]} · ${esc(sub)}</button>`;
+}
 function renderList(){
-  const cur=S.stage;
-  $("mchips").innerHTML=Object.entries(METH).map(([k,m])=>`<button class="chip ${!S.meth[k]&&m.stage<=cur?"due":""}" data-m="${k}" aria-pressed="${!!S.meth[k]}" title="${esc(m.where)}">${m.label} · from ${esc(stageInfo(m.stage).short)}</button>`).join("");
+  const L=t(),cur=S.stage;
+  $("mchips").innerHTML=Object.entries(METH).map(([k,m])=>methodChip(k,m,cur)).join("");
   const ids=Object.keys(SP).filter(match).sort((a,b)=>SP[a].o-SP[b].o);
   let h="";
   for(let s=cur;s>=1;s--){
@@ -328,66 +424,68 @@ function renderList(){
     if(!here.length&&!greys.length)continue;
     if(!vis.length&&!greys.length&&S.show==="open")continue;
     const i=stageInfo(s);
-    h+=`<div class="sec"><h2>${s===cur?"New before ":"Before "}${esc(i.label)}<small>${done} / ${here.length} caught</small></h2><div class="grid">${vis.map(id=>card(id,cur,false)).join("")}${greys.map(id=>card(id,cur,true)).join("")}</div></div>`;
+    h+=`<div class="sec"><h2>${s===cur?L.newBefore:L.beforeSec} ${esc(i.label)}<small>${L.nCaught(done,here.length)}</small></h2><div class="grid">${vis.map(id=>card(id,cur,false)).join("")}${greys.map(id=>card(id,cur,true)).join("")}</div></div>`;
   }
-  if(!h)h=`<p class="empty">Everything obtainable before ${esc(stageInfo(cur).label)} is caught. Move the rail to the next stop.</p>`;
+  if(!h)h=`<p class="empty">${esc(L.allDone(stageInfo(cur).label))}</p>`;
   const skipped=ids.filter(id=>S.skip[id]);
   const later=ids.filter(id=>AE[id]>cur&&AE[id]<99&&AN[id]>cur&&!S.skip[id]);
   const opt=ids.filter(id=>AE[id]>=99&&!S.skip[id]);
-  if(later.length)h+=`<details class="sec"><summary>Coming later (${later.length})</summary><div class="grid">${later.map(id=>card(id,cur,false)).join("")}</div></details>`;
-  if(opt.length)h+=`<details class="sec"><summary>Postgame, unchosen or unclear (${opt.length})</summary><p class="note">Not required: postgame islands and ruins, the starters you did not pick, and Pokémon with no known way in before Red.</p><div class="grid">${opt.map(id=>card(id,99,false)).join("")}</div></details>`;
-  if(skipped.length)h+=`<details class="sec"><summary>Skipped (${skipped.length})</summary><div class="grid">${skipped.map(id=>card(id,cur,false)).join("")}</div></details>`;
+  if(later.length)h+=`<details class="sec"><summary>${L.later} (${later.length})</summary><div class="grid">${later.map(id=>card(id,cur,false)).join("")}</div></details>`;
+  if(opt.length)h+=`<details class="sec"><summary>${L.optional} (${opt.length})</summary><p class="note">${L.optNote}</p><div class="grid">${opt.map(id=>card(id,99,false)).join("")}</div></details>`;
+  if(skipped.length)h+=`<details class="sec"><summary>${L.skipped} (${skipped.length})</summary><div class="grid">${skipped.map(id=>card(id,cur,false)).join("")}</div></details>`;
   $("list").innerHTML=h;
 }
 function renderLevel(){
-  const cur=S.stage,L=target(cur),t=levelTasks(cur);
-  const lv=t.filter(x=>x.lvEvo),park=t.filter(x=>!x.lvEvo);
+  const T_=t(),cur=S.stage,L=target(cur),tk=levelTasks(cur);
+  const lv=tk.filter(x=>x.lvEvo),park=tk.filter(x=>!x.lvEvo);
   const row=x=>{const e=x.lvEvo,k=x.id+"@"+cur,end=levelEnd(x.id),need=Math.min(L,end.lv);
-    let evo=e.lv<=L?`evolves into ${esc(nm(e.to))} at Lv ${e.lv}`:`next evolution at Lv ${e.lv}`;
-    if(end.lv<L)evo=SP[end.sp].ev.length?`becomes ${esc(nm(end.sp))} at Lv ${end.lv}, then parked (no further level evolution)`:`fully evolved as ${esc(nm(end.sp))} at Lv ${end.lv}, no need to go to Lv ${L}`;
-    return `<div class="row"><button class="chk" data-lv="${k}" aria-pressed="${!!S.lv[k]}" aria-label="Levelled ${esc(nm(x.id))}"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></button><div><b>${esc(nm(x.id))}</b><p>${evo}${e.c?` (${esc(e.c)})`:""}</p></div><span class="num">Lv ${need}</span></div>`};
-  const prow=x=>{const why=x.pend.map(e=>{const st=condStage(e);const when=st===0?"possible now":st>=99?"no known source":st<=cur?"available now":`from ${stageInfo(st).label}`;
-      const what=e.ty==="item"?e.it.replace(/_/g," ").toLowerCase()+" — "+itemHint(e.it,"now"):e.ty==="friend"?"friendship":e.ty==="loc"?"special location":e.c||"special";
-      return `${esc(nm(e.to))}: ${e.ty==="item"?what:esc(what)} (${esc(when)})`}).join("; ");
+    let evo=e.lv<=L?T_.evolvesInto(nm(e.to),e.lv):T_.nextEvo(e.lv);
+    if(end.lv<L)evo=SP[end.sp].ev.length?T_.becomesParked(nm(end.sp),end.lv):T_.fullyAt(nm(end.sp),end.lv,L);
+    return `<div class="row"><button class="chk" data-lv="${k}" aria-pressed="${!!S.lv[k]}" aria-label="${esc(T_.leveled(nm(x.id)))}"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></button><div><b>${esc(nm(x.id))}</b><p>${esc(evo)}${e.c?` (${esc(tx(e.c))})`:""}</p></div><span class="num">Lv ${need}</span></div>`};
+  const prow=x=>{const why=x.pend.map(e=>{const st=condStage(e);const when=st===0?T_.possibleNow:st>=99?T_.noSource:st<=cur?T_.availNow:T_.fromStage(stageInfo(st).label);
+      const what=e.ty==="item"?esc(iname(e.it))+" — "+itemHint(e.it,"now"):esc(e.ty==="friend"?T_.friendship:e.ty==="loc"?T_.specialLoc:tx(e.c)||T_.special);
+      return `${esc(nm(e.to))}: ${what} (${esc(when)})`}).join("; ");
     return `<div class="row"><span class="num">—</span><div><b>${esc(nm(x.id))}</b><p>${why}</p></div><span></span></div>`};
-  $("level").innerHTML=`<h2>Raise to Lv ${L} before ${esc(stageInfo(cur).label)}</h2>
-   <p class="note">Every Pokémon you own that is not fully evolved and can still evolve by levelling. Fully evolved Pokémon are done once caught. Ticks are stored per gym, so they reset when you move on.</p>
-   <div class="lv">${lv.length?lv.map(row).join(""):`<p class="empty">Nothing to level. Tick Pokémon as caught in the checklist first.</p>`}</div>
-   <h2>Parked or waiting to evolve</h2>
-   <p class="note">Their next evolution needs an item, friendship or a place, so they do not have to be levelled. Evolve them as soon as it says "available now".</p>
-   <div class="lv">${park.length?park.map(prow).join(""):`<p class="empty">No parked Pokémon.</p>`}</div>`;
+  $("level").innerHTML=`<h2>${esc(T_.raise(L,stageInfo(cur).label))}</h2>
+   <p class="note">${T_.raiseNote}</p>
+   <div class="lv">${lv.length?lv.map(row).join(""):`<p class="empty">${T_.nothingLevel}</p>`}</div>
+   <h2>${T_.parked}</h2>
+   <p class="note">${esc(T_.parkedNote)}</p>
+   <div class="lv">${park.length?park.map(prow).join(""):`<p class="empty">${T_.noParked}</p>`}</div>`;
 }
 function renderGyms(){
-  const cur=S.stage;
+  const L=t(),cur=S.stage;
   const opts=(list,sel,lab)=>list.map(k=>`<option value="${k}" ${k===sel?"selected":""}>${esc(lab(k))}</option>`).join("");
-  $("gyms").innerHTML=`<div class="cols"><div class="pane"><h3>Target level per stage</h3><div class="scroll"><table class="tbl"><thead><tr><th>Stage</th><th>Before</th><th style="text-align:right">Level</th></tr></thead><tbody>
+  $("gyms").innerHTML=`<div class="cols"><div class="pane"><h3>${L.perStage}</h3><div class="scroll"><table class="tbl"><thead><tr><th>${L.stage}</th><th>${L.before}</th><th style="text-align:right">${L.level}</th></tr></thead><tbody>
    ${STAGES.map(s=>{const i=stageInfo(s);return `<tr class="${s===cur?"cur":""}"><td>${s}</td><td>${esc(i.label)}</td><td class="n">${i.lv}</td></tr>`}).join("")}</tbody></table></div></div>
-   <div><div class="pane"><h3>Johto gyms 5–7: your order</h3><p class="note">Cianwood, Olivine and Mahogany can be done in any order. Their teams grow with the number of these three you have already beaten.</p>
-   <div class="ord">${[0,1,2].map(i=>`<label for="jo${i}">Gym ${i+5}</label><select id="jo${i}" data-jo="${i}">${opts(Object.keys(JOHTO_MID),S.johto[i],k=>JOHTO_MID[k].n)}</select>`).join("")}</div>
-   <div class="scroll" style="margin-top:12px"><table class="tbl"><thead><tr><th>Gym</th><th style="text-align:right">1st</th><th style="text-align:right">2nd</th><th style="text-align:right">3rd</th></tr></thead><tbody>${Object.values(JOHTO_MID).map(g=>`<tr><td>${g.n}</td>${g.lv.map(l=>`<td class="n">${l}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>
-   <div class="pane" style="margin-top:18px"><h3>Kanto gyms: your order</h3><p class="note">Kanto leaders do not scale. Pick the order you will play so each stage shows the right target.</p>
-   <div class="ord">${S.kanto.map((k,i)=>`<label for="ko${i}">Kanto ${i+1}</label><select id="ko${i}" data-ko="${i}">${opts(Object.keys(KANTO),k,x=>`${KANTO[x][0]} (Lv ${KANTO[x][1]})`)}</select>`).join("")}</div></div></div></div>`;
+   <div><div class="pane"><h3>${L.johtoOrder}</h3><p class="note">${L.johtoNote}</p>
+   <div class="ord">${[0,1,2].map(i=>`<label for="jo${i}">${L.gym} ${i+5}</label><select id="jo${i}" data-jo="${i}">${opts(Object.keys(JOHTO_MID),S.johto[i],k=>city(JOHTO_MID[k].n))}</select>`).join("")}</div>
+   <div class="scroll" style="margin-top:12px"><table class="tbl"><thead><tr><th>${L.gym}</th><th style="text-align:right">${L.first}</th><th style="text-align:right">${L.second}</th><th style="text-align:right">${L.third}</th></tr></thead><tbody>${Object.values(JOHTO_MID).map(g=>`<tr><td>${esc(city(g.n))}</td>${g.lv.map(l=>`<td class="n">${l}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>
+   <div class="pane" style="margin-top:18px"><h3>${L.kantoOrder}</h3><p class="note">${L.kantoNote}</p>
+   <div class="ord">${S.kanto.map((k,i)=>`<label for="ko${i}">Kanto ${i+1}</label><select id="ko${i}" data-ko="${i}">${opts(Object.keys(KANTO),k,x=>`${city(KANTO[x][0])} (Lv ${KANTO[x][1]})`)}</select>`).join("")}</div></div></div></div>`;
 }
 function renderSetup(){
-  const starters=(grp,list)=>`<div class="radio">${list.map(id=>`<button class="chip" data-ch="${grp}" data-sp="${id}" aria-pressed="${S.choice[grp]===id}">${esc(nm(id))}</button>`).join("")}</div>`;
-  const verify=[...new Set(D.sources.filter(s=>s.v).map(s=>`${s.loc}: ${s.v}`))];
-  $("setup").innerHTML=`<div class="cols"><div class="pane"><h3>Your choices</h3>
-   <p class="note">Only one starter per region can be taken; the other two leave the list.</p>
-   <b>Johto starter</b>${starters("johto_starter",["CHIKORITA","CYNDAQUIL","TOTODILE"])}
-   <b>Hoenn starter (Silph Co.)</b>${starters("hoenn_starter",["TREECKO","TORCHIC","MUDKIP"])}
-   <h3 style="margin-top:14px">Field moves and rods</h3><p class="note">Tick one once you have it. Encounters that need it stay greyed out until then.</p>
-   <div class="radio">${Object.entries(METH).map(([k,m])=>`<button class="chip" data-m="${k}" aria-pressed="${!!S.meth[k]}">${m.label}</button>`).join("")}</div>
-   <table class="tbl">${Object.values(METH).map(m=>`<tr><td>${m.label}</td><td>${esc(m.where)}</td><td>${esc(stageInfo(m.stage).label)}</td></tr>`).join("")}</table></div>
-   <div class="pane"><h3>Back up your progress</h3><p class="note">Progress is saved in this browser only. Copy the code below to keep it safe or move it to another device, then paste it there and press Load.</p>
-   <textarea id="io" aria-label="Progress code"></textarea>
-   <div class="radio"><button class="btn gold" id="bCopy">Copy progress</button><button class="btn" id="bLoad">Load pasted progress</button><button class="btn red" id="bReset">Reset all</button></div><p class="note" id="ioMsg"></p>
-   <h3 style="margin-top:14px">Data</h3><p class="note">${esc(D.built)}. Entries marked “check” are estimates of when a place opens up.</p>
-   <details><summary class="more">${verify.length} timing estimates</summary><ul class="src">${verify.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></details></div></div>`;
+  const L=t();
+  const pick=(grp,list)=>`<div class="radio">${list.map(id=>`<button class="chip" data-ch="${grp}" data-sp="${id}" aria-pressed="${S.choice[grp]===id}">${esc(nm(id))}</button>`).join("")}</div>`;
+  const verify=[...new Set(D.sources.filter(s=>s.v).map(s=>`${locOf(s)}: ${tx(s.v)}`))];
+  $("setup").innerHTML=`<div class="cols"><div class="pane"><h3>${L.choices}</h3>
+   <p class="note">${L.choicesNote}</p>
+   <b>${L.johtoStarter}</b>${pick("johto_starter",["CHIKORITA","CYNDAQUIL","TOTODILE"])}
+   <b>${L.hoennStarter}</b>${pick("hoenn_starter",["TREECKO","TORCHIC","MUDKIP"])}
+   <b>${L.firstBird}</b>${pick("first_bird",["HO_OH","LUGIA"])}
+   <h3 style="margin-top:14px">${L.fieldMoves}</h3><p class="note">${L.fieldNote}</p>
+   <div class="radio">${Object.entries(METH).map(([k,m])=>methodChip(k,m,S.stage)).join("")}</div>
+   <table class="tbl">${Object.entries(METH).map(([k,m])=>`<tr><td>${L.m[k]}</td><td>${esc(tx(m.where))}</td><td>${esc(stageInfo(m.stage).label)}</td></tr>`).join("")}</table></div>
+   <div class="pane"><h3>${L.backup}</h3><p class="note">${L.backupNote}</p>
+   <textarea id="io" aria-label="${L.backup}"></textarea>
+   <div class="radio"><button class="btn gold" id="bCopy">${L.copy}</button><button class="btn" id="bLoad">${L.load}</button><button class="btn red" id="bReset">${L.reset}</button></div><p class="note" id="ioMsg"></p>
+   <h3 style="margin-top:14px">${L.data}</h3><p class="note">${esc(L.dataLine(D.version))}</p>
+   <details><summary class="more">${L.estimates(verify.length)}</summary><ul class="src">${verify.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></details></div></div>`;
 }
 function render(){
-  recalc();renderTop();
+  recalc();applyStatic();renderTop();
   for(const v of ["list","level","gyms","setup"])$("v-"+v).hidden=S.view!==v;
-  document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===S.view));
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x.dataset.v===S.view));
   ({list:renderList,level:renderLevel,gyms:renderGyms,setup:renderSetup})[S.view]();
   save();
 }
@@ -395,28 +493,28 @@ function render(){
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
+  const L=t();
+  if(b.dataset.lang){S.lang=b.dataset.lang;railShown=0;render();return;}
   if(b.dataset.s){S.stage=+b.dataset.s;render();return;}
   if(b.dataset.v){S.view=b.dataset.v;render();return;}
-  if(b.dataset.m){S.meth[b.dataset.m]=!S.meth[b.dataset.m];render();return;}
+  if(b.dataset.m){S.meth[b.dataset.m]=S.meth[b.dataset.m]?0:S.stage;render();return;}
   if(b.dataset.ch){S.choice[b.dataset.ch]=S.choice[b.dataset.ch]===b.dataset.sp?null:b.dataset.sp;render();return;}
   if(b.dataset.lv){S.lv[b.dataset.lv]=!S.lv[b.dataset.lv];render();return;}
-  if(b.dataset.x){const seg=b.parentElement.id;if(seg==="fShow")S.show=b.dataset.x;else S.time=b.dataset.x;b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));render();return;}
+  if(b.dataset.x){const seg=b.parentElement.id;if(seg==="fShow")S.show=b.dataset.x;else S.time=b.dataset.x;render();return;}
   const c=b.closest(".card");
   if(c&&b.dataset.a==="c"){const id=c.dataset.id;S.caught[id]=!S.caught[id];
     for(const src of BY[id]||[])if(src.c&&!S.choice[src.c]&&S.caught[id])S.choice[src.c]=id;render();return;}
   if(c&&b.dataset.a==="s"){const id=c.dataset.id;S.skip[id]=!S.skip[id];render();return;}
-  if(b.id==="bCopy"){const {q,...keep}=S;const txt=JSON.stringify(keep);$("io").value=txt;navigator.clipboard?.writeText(txt).then(()=>$("ioMsg").textContent="Copied.",()=>$("ioMsg").textContent="Select the text and copy it.");return;}
-  if(b.id==="bLoad"){try{const o=JSON.parse($("io").value);if(!o.caught)throw 0;S=Object.assign(S,o);render();}catch(err){$("ioMsg").textContent="That does not look like a progress code.";}return;}
-  if(b.id==="bReset"){if(b.dataset.sure){S.caught={};S.skip={};S.lv={};S.meth={};S.choice={};S.stage=1;render();}else{b.dataset.sure=1;b.textContent="Tap again to erase everything";}return;}
+  if(b.id==="bCopy"){const {q,...keep}=S;const txt=JSON.stringify(keep);$("io").value=txt;navigator.clipboard?.writeText(txt).then(()=>$("ioMsg").textContent=L.copied,()=>$("ioMsg").textContent=L.copyFail);return;}
+  if(b.id==="bLoad"){try{const o=JSON.parse($("io").value);if(!o.caught)throw 0;S=Object.assign(S,o);for(const k in S.meth)if(S.meth[k]===true)S.meth[k]=(D.methods[k]||{}).stage||1;render();}catch(err){$("ioMsg").textContent=L.badCode;}return;}
+  if(b.id==="bReset"){if(b.dataset.sure){S.caught={};S.skip={};S.lv={};S.meth={};S.choice={};S.stage=1;render();}else{b.dataset.sure=1;b.textContent=L.resetSure;}return;}
 });
 document.addEventListener("change",e=>{
-  const t=e.target;
-  if(t.dataset.jo){const i=+t.dataset.jo,j=S.johto.indexOf(t.value);[S.johto[i],S.johto[j]]=[S.johto[j],S.johto[i]];render();}
-  if(t.dataset.ko){const i=+t.dataset.ko,j=S.kanto.indexOf(t.value);[S.kanto[i],S.kanto[j]]=[S.kanto[j],S.kanto[i]];render();}
+  const x=e.target;
+  if(x.dataset.jo){const i=+x.dataset.jo,j=S.johto.indexOf(x.value);[S.johto[i],S.johto[j]]=[S.johto[j],S.johto[i]];render();}
+  if(x.dataset.ko){const i=+x.dataset.ko,j=S.kanto.indexOf(x.value);[S.kanto[i],S.kanto[j]]=[S.kanto[j],S.kanto[i]];render();}
 });
-$("q").addEventListener("input",e=>{S.q=e.target.value;recalc();renderList();});
-document.querySelectorAll("#fShow button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.x===S.show));
-document.querySelectorAll("#fTime button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.x===S.time));
+$("q").addEventListener("input",e=>{S.q=e.target.value;renderList();});
 render();
 }
 </script>

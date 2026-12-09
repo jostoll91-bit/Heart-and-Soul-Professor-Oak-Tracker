@@ -23,7 +23,12 @@
 | D17 | 2026-12-08 | Field moves/rods are toggles. Encounters that need an unticked one are shown greyed in their expected stage and do not count until ticked. |
 | D18 | 2026-12-08 | Anything only reachable after Red or with unclear access (Sinjoh Ruins, Alola islands, Paldean Wooper, Noibat) is listed as optional. Unpicked Hoenn starters are unobtainable. |
 | D19 | 2026-12-08 | Evolution items also count as available from **wild Pokémon that hold them** (≥ 1 %). Engine roll: 45 % nothing, 45 % common item, 10 % rare item (Compound Eyes: 20/60/20); same item in both slots = 100 %. The tracker shows the best holders and fixed sources as a farming hint. |
-| D20 | 2026-12-08 | Ruins of Alph fossils: only the Dome Fossil (Kabuto) is believed to be available at the start; Helix/Old Amber timing to be confirmed by playtest. Not changed yet. |
+| D20 | 2026-12-08 | Ruins of Alph fossils: only the Dome Fossil (Kabuto) is available at the start; Helix/Old Amber moved to "before Gym 5" (Cut or Surf gate) until the playtest confirms (issue #1). |
+| D21 | 2026-12-09 | A ticked field move/rod stores the stop where it was ticked; its encounters count from there (issue #3). |
+| D22 | 2026-12-09 | German translation: interface plus Pokémon, item, type and location names (PokeAPI); free texts in `data/i18n_de.json`. |
+| D23 | 2026-12-09 | Ho-Oh/Lugia: the bird chosen in Setup counts before the Johto League (wing + 8 badges + Master Ball + Kimono Girls), the other in Kanto. |
+| D24 | 2026-12-09 | Kingler block south of Fuchsia: no stage change. Routes 19–21, Cinnabar and Seafoam stay reachable from Pallet Town by surfing Route 21. |
+| D25 | 2026-12-09 | Kanto wild levels: 1.2.1 values under 38 are shown as "~40" until 2.0 data is available. |
 
 ## Open questions
 

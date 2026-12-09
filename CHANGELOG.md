@@ -2,6 +2,28 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.3.0] – 2026-12-09
+
+### Added
+- English/German switch (EN/DE) in the header (#4). German covers the interface and
+  Pokémon, item, type and location names (official names from PokeAPI); search finds
+  both languages. Texts live in `data/i18n_de.json`.
+- Setup choice "first legendary bird": the chosen one of Ho-Oh/Lugia is required before
+  the Johto League, the other in Kanto (wing from Pewter City).
+- Ditto and Eevee in the Johto Safari Zone (added in Heart & Soul 2.0.5).
+
+### Changed
+- Field moves and rods count from the stop where you tick them, not from the start (#3).
+  Fishing encounters on Route 29/30 no longer jump into "before Gym 1". Old ticks are
+  converted to the expected stage.
+- Omanyte and Aerodactyl fossils moved to "before Gym 5" with a check mark; only Kabuto
+  stays before Gym 1 (#1, waiting for playtest results).
+- Kanto wild levels below 38 from the 1.2.1 data are shown as "~40" (2.0 change).
+- "Levelling" renamed to "Leveling" (US spelling).
+
+### Fixed
+- The page no longer jumps to the top when you tick something lower down (#2).
+
 ## [0.2.1] – 2026-12-08
 
 ### Fixed

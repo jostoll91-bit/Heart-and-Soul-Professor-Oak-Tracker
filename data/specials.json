@@ -1,96 +1,660 @@
 {
-  "_comment": "Non-wild sources for Heart & Soul 2.0 (pokemonheartsoul.com static/gift/trade page, cross-checked with the 1.2.1 scripts). stage = earliest stage, 99 = postgame / access unclear (optional). choice = only one of the group can be taken.",
-  "sources": [
-    {"species": "CHIKORITA", "kind": "gift", "location": "New Bark Town, Elm's Lab", "stage": 1, "choice": "johto_starter"},
-    {"species": "CYNDAQUIL", "kind": "gift", "location": "New Bark Town, Elm's Lab", "stage": 1, "choice": "johto_starter"},
-    {"species": "TOTODILE", "kind": "gift", "location": "New Bark Town, Elm's Lab", "stage": 1, "choice": "johto_starter"},
-    {"species": "KABUTO", "kind": "fossil", "location": "Ruins of Alph Lab (Dome Fossil, Kabuto puzzle)", "level": "5 (20 after Gym 4)", "stage": 1, "verify": true},
-    {"species": "OMANYTE", "kind": "fossil", "location": "Ruins of Alph Lab (Helix Fossil, Omanyte puzzle)", "level": "20", "stage": 1, "verify": true},
-    {"species": "AERODACTYL", "kind": "fossil", "location": "Ruins of Alph Lab (Old Amber, Aerodactyl puzzle)", "level": "20", "stage": 1, "verify": true},
-    {"species": "ONIX", "kind": "trade", "location": "Violet City house", "gives": "BELLSPROUT", "stage": 1},
-    {"species": "TOGEPI", "kind": "egg", "location": "Violet City Pokémon Center (Mystery Egg)", "stage": 2},
-    {"species": "SPEAROW", "kind": "gift", "location": "Route 35 gate (Kenya)", "level": "20", "stage": 3},
-    {"species": "MACHOP", "kind": "trade", "location": "Goldenrod Dept. Store 6F", "gives": "DROWZEE", "stage": 3},
-    {"species": "ABRA", "kind": "game_corner", "location": "Goldenrod Game Corner", "note": "120 coins", "stage": 3},
-    {"species": "CLEFAIRY", "kind": "game_corner", "location": "Goldenrod Game Corner", "note": "500 coins", "stage": 3},
-    {"species": "MUNCHLAX", "kind": "game_corner", "location": "Goldenrod Game Corner", "note": "2800 coins", "stage": 3},
-    {"species": "DRATINI", "kind": "game_corner", "location": "Goldenrod Game Corner", "note": "5500 coins", "stage": 3},
-    {"species": "PORYGON", "kind": "game_corner", "location": "Goldenrod Game Corner", "note": "6500 coins", "stage": 3},
-    {"species": "CLEFFA", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "ELEKID", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "IGGLYBUFF", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "MAGBY", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "PICHU", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "SMOOCHUM", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "TYROGUE", "kind": "egg", "location": "Route 34 Day Care (Odd Egg, random)", "stage": 3},
-    {"species": "EEVEE", "kind": "gift", "location": "Goldenrod City, Bill's house (after meeting Bill in Ecruteak)", "level": "20", "stage": 4},
-    {"species": "SUDOWOODO", "kind": "static", "location": "Route 36 (Squirt Bottle)", "level": "20", "stage": 4},
-    {"species": "VOLTORB", "kind": "trade", "location": "Olivine City house", "gives": "KRABBY", "stage": 4},
-    {"species": "ENTEI", "kind": "roaming", "location": "Roaming Johto (after Burned Tower)", "level": "40", "stage": 4},
-    {"species": "RAIKOU", "kind": "roaming", "location": "Roaming Johto (after Entei is caught/defeated)", "level": "40", "stage": 4},
-    {"species": "SHUCKLE", "kind": "gift", "location": "Cianwood City house (Shuckie)", "level": "20", "stage": 5},
-    {"species": "TENTACOOL", "kind": "gift", "location": "Cianwood Pokémon Center (no Surf user in party)", "level": "25", "stage": 5},
-    {"species": "TYROGUE", "kind": "gift", "location": "Mt. Mortar B1F (Karate King)", "level": "25", "stage": 5},
-    {"species": "LAPRAS", "kind": "static", "location": "Union Cave B2F (night)", "level": "20", "stage": 5},
-    {"species": "GYARADOS", "kind": "static", "location": "Lake of Rage (Red Gyarados)", "level": "30", "stage": 5},
-    {"species": "ELECTRODE", "kind": "static", "location": "Rocket Hideout B2F", "level": "30", "stage": 8},
-    {"species": "MR_MIME", "kind": "trade", "location": "Blackthorn City house", "gives": "DODRIO", "stage": 8},
-    {"species": "DRATINI", "kind": "gift", "location": "Dragon's Den shrine (after the elder's quiz)", "level": "15", "stage": 9},
-    {"species": "HO_OH", "kind": "static", "location": "Tin Tower roof", "level": "50", "note": "One of Ho-Oh/Lugia after Dragon's Den, the other after Pewter City", "stage": 10, "verify": true},
-    {"species": "LUGIA", "kind": "static", "location": "Whirl Islands, Lugia chamber", "level": "50", "note": "One of Ho-Oh/Lugia after Dragon's Den, the other after Pewter City", "stage": 10, "verify": true},
-    {"species": "LILEEP", "kind": "fossil", "location": "Ruins of Alph Lab (Root Fossil from Pewter Museum)", "level": "20", "stage": 10},
-    {"species": "ANORITH", "kind": "fossil", "location": "Ruins of Alph Lab (Claw Fossil from Pewter Museum)", "level": "20", "stage": 10},
-    {"species": "TREECKO", "kind": "gift", "location": "Saffron City, Silph Co. (Steven)", "level": "5", "stage": 10, "choice": "hoenn_starter"},
-    {"species": "TORCHIC", "kind": "gift", "location": "Saffron City, Silph Co. (Steven)", "level": "5", "stage": 10, "choice": "hoenn_starter"},
-    {"species": "MUDKIP", "kind": "gift", "location": "Saffron City, Silph Co. (Steven)", "level": "5", "stage": 10, "choice": "hoenn_starter"},
-    {"species": "BELDUM", "kind": "trade", "location": "Fuchsia Safari Zone entrance", "gives": "FORRETRESS", "stage": 10},
-    {"species": "BONSLY", "kind": "trade", "location": "Pewter City Gym", "gives": "RHYHORN", "stage": 10},
-    {"species": "HAUNTER", "kind": "trade", "location": "Pewter City Pokémon Center", "gives": "XATU", "stage": 10},
-    {"species": "MAGNETON", "kind": "trade", "location": "Route 10 Power Plant entrance", "gives": "DUGTRIO", "stage": 10},
-    {"species": "MEOWTH", "kind": "trade", "location": "Battle Frontier Lounge 6", "gives": "SKITTY", "stage": 10, "verify": true},
-    {"species": "SNORLAX", "kind": "static", "location": "Vermilion City (Poké Flute radio)", "level": "50", "stage": 10},
-    {"species": "ARTICUNO", "kind": "static", "location": "Seafoam Islands B1F", "level": "50", "stage": 10},
-    {"species": "ZAPDOS", "kind": "static", "location": "Route 10 (after the Power Plant is repaired)", "level": "50", "stage": 10},
-    {"species": "SUICUNE", "kind": "static", "location": "Route 25 (after Misty and all sightings)", "level": "50", "stage": 10},
-    {"species": "PICHU", "kind": "static", "location": "Viridian Forest (Spiky-eared Pichu event)", "level": "35", "stage": 10},
-    {"species": "CELEBI", "kind": "static", "location": "Ilex Forest shrine (GS Ball via Kurt)", "level": "40", "stage": 10, "verify": true},
-    {"species": "JIRACHI", "kind": "static", "location": "Mt. Moon outside (night)", "level": "50", "stage": 10, "verify": true},
-    {"species": "MEW", "kind": "static", "location": "Faraway Island (Old Sea Map from the Vermilion port truck)", "level": "50", "stage": 10, "verify": true},
-    {"species": "LATIAS", "kind": "roaming", "location": "Roaming Kanto (pick one Lati to roam)", "level": "60", "stage": 10, "verify": true},
-    {"species": "LATIOS", "kind": "roaming", "location": "Roaming Kanto (pick one Lati to roam)", "level": "60", "stage": 10, "verify": true},
-    {"species": "MOLTRES", "kind": "static", "location": "Mt. Silver 1F, Moltres room", "level": "50", "stage": 18},
-    {"species": "MEWTWO", "kind": "static", "location": "Cerulean Cave B2F (after 16 badges)", "level": "80", "stage": 18},
-    {"species": "GROUDON", "kind": "static", "location": "Seafoam Islands secret cave (after 16 badges)", "level": "70", "stage": 18},
-    {"species": "KYOGRE", "kind": "static", "location": "Route 19 cave (after 16 badges)", "level": "70", "stage": 18},
-    {"species": "RAYQUAZA", "kind": "static", "location": "Embedded Tower (after 16 badges)", "level": "70", "stage": 18},
-    {"species": "LATIAS", "kind": "static", "location": "Southern Island (Eon Ticket, after Kanto League)", "level": "50", "stage": 19},
-    {"species": "LATIOS", "kind": "static", "location": "Southern Island (Eon Ticket, after Kanto League)", "level": "50", "stage": 19},
-    {"species": "DEOXYS", "kind": "static", "location": "Birth Island (Aurora Ticket, after Kanto League)", "level": "70", "stage": 19},
-    {"species": "WOOPER_PALDEAN", "kind": "gift", "location": "New Sinjoh house", "level": "5", "stage": 99},
-    {"species": "NOIBAT", "kind": "egg", "location": "Ula Ula house", "stage": 99},
-    {"species": "ARCEUS", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGIROCK", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGICE", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGISTEEL", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGIGIGAS", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGIELEKI", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "REGIDRAGO", "kind": "static", "location": "Sinjoh Ruins", "level": "80", "stage": 99},
-    {"species": "TAPU_KOKO", "kind": "static", "location": "Melemele Isle", "level": "60", "stage": 99},
-    {"species": "TAPU_LELE", "kind": "static", "location": "Akala Isle", "level": "60", "stage": 99},
-    {"species": "TAPU_BULU", "kind": "static", "location": "Ula Ula Forest", "level": "60", "stage": 99},
-    {"species": "TAPU_FINI", "kind": "static", "location": "Poni Isle", "level": "60", "stage": 99},
-    {"species": "RAICHU_ALOLAN", "kind": "static", "location": "Akala Forest", "level": "60", "stage": 99},
-    {"species": "SANDSLASH_ALOLAN", "kind": "static", "location": "Ula Ula Cave", "level": "60", "stage": 99},
-    {"species": "NINETALES_ALOLAN", "kind": "static", "location": "Ula Ula Cave", "level": "60", "stage": 99},
-    {"species": "DUGTRIO_ALOLAN", "kind": "static", "location": "Akala Cave", "level": "60", "stage": 99},
-    {"species": "GOLEM_ALOLAN", "kind": "static", "location": "Poni Cave", "level": "60", "stage": 99},
-    {"species": "MUK_ALOLAN", "kind": "static", "location": "Ula Ula Cave 2", "level": "60", "stage": 99},
-    {"species": "EXEGGUTOR_ALOLAN", "kind": "static", "location": "Poni Isle", "level": "60", "stage": 99},
-    {"species": "MAROWAK_ALOLAN", "kind": "static", "location": "Akala Cave", "level": "60", "stage": 99}
-  ],
-  "breeding": {
-    "_comment": "Baby Pokémon that need an incense on a parent.",
-    "incense": {"AZURILL": "SEA_INCENSE", "BUDEW": "SEA_INCENSE", "CHINGLING": "SEA_INCENSE", "MANTYKE": "SEA_INCENSE",
-                "WYNAUT": "LAX_INCENSE", "BONSLY": "LAX_INCENSE", "MIME_JR": "LAX_INCENSE", "HAPPINY": "LAX_INCENSE", "MUNCHLAX": "LAX_INCENSE"}
+ "_comment": "Non-wild sources for Heart & Soul 2.0 (pokemonheartsoul.com static/gift/trade page, cross-checked with the 1.2.1 scripts). stage = earliest stage, 99 = postgame / access unclear (optional). choice = only one of the group can be taken.",
+ "sources": [
+  {
+   "species": "CHIKORITA",
+   "kind": "gift",
+   "location": "New Bark Town, Elm's Lab",
+   "stage": 1,
+   "choice": "johto_starter"
+  },
+  {
+   "species": "CYNDAQUIL",
+   "kind": "gift",
+   "location": "New Bark Town, Elm's Lab",
+   "stage": 1,
+   "choice": "johto_starter"
+  },
+  {
+   "species": "TOTODILE",
+   "kind": "gift",
+   "location": "New Bark Town, Elm's Lab",
+   "stage": 1,
+   "choice": "johto_starter"
+  },
+  {
+   "species": "KABUTO",
+   "kind": "fossil",
+   "location": "Ruins of Alph Lab (Dome Fossil, Kabuto puzzle)",
+   "level": "5 (20 after Gym 4)",
+   "stage": 1,
+   "verify": true
+  },
+  {
+   "species": "OMANYTE",
+   "kind": "fossil",
+   "location": "Ruins of Alph Lab (Helix Fossil, Omanyte puzzle)",
+   "level": "20",
+   "stage": 5,
+   "verify": true,
+   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)"
+  },
+  {
+   "species": "AERODACTYL",
+   "kind": "fossil",
+   "location": "Ruins of Alph Lab (Old Amber, Aerodactyl puzzle)",
+   "level": "20",
+   "stage": 5,
+   "verify": true,
+   "note": "Puzzle room on the west side; Cut or Surf seems to block it (issue #1)"
+  },
+  {
+   "species": "ONIX",
+   "kind": "trade",
+   "location": "Violet City house",
+   "gives": "BELLSPROUT",
+   "stage": 1
+  },
+  {
+   "species": "TOGEPI",
+   "kind": "egg",
+   "location": "Violet City Pokémon Center (Mystery Egg)",
+   "stage": 2
+  },
+  {
+   "species": "SPEAROW",
+   "kind": "gift",
+   "location": "Route 35 gate (Kenya)",
+   "level": "20",
+   "stage": 3
+  },
+  {
+   "species": "MACHOP",
+   "kind": "trade",
+   "location": "Goldenrod Dept. Store 6F",
+   "gives": "DROWZEE",
+   "stage": 3
+  },
+  {
+   "species": "ABRA",
+   "kind": "game_corner",
+   "location": "Goldenrod Game Corner",
+   "note": "120 coins",
+   "stage": 3
+  },
+  {
+   "species": "CLEFAIRY",
+   "kind": "game_corner",
+   "location": "Goldenrod Game Corner",
+   "note": "500 coins",
+   "stage": 3
+  },
+  {
+   "species": "MUNCHLAX",
+   "kind": "game_corner",
+   "location": "Goldenrod Game Corner",
+   "note": "2800 coins",
+   "stage": 3
+  },
+  {
+   "species": "DRATINI",
+   "kind": "game_corner",
+   "location": "Goldenrod Game Corner",
+   "note": "5500 coins",
+   "stage": 3
+  },
+  {
+   "species": "PORYGON",
+   "kind": "game_corner",
+   "location": "Goldenrod Game Corner",
+   "note": "6500 coins",
+   "stage": 3
+  },
+  {
+   "species": "CLEFFA",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "ELEKID",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "IGGLYBUFF",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "MAGBY",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "PICHU",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "SMOOCHUM",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "TYROGUE",
+   "kind": "egg",
+   "location": "Route 34 Day Care (Odd Egg, random)",
+   "stage": 3
+  },
+  {
+   "species": "EEVEE",
+   "kind": "gift",
+   "location": "Goldenrod City, Bill's house (after meeting Bill in Ecruteak)",
+   "level": "20",
+   "stage": 4
+  },
+  {
+   "species": "SUDOWOODO",
+   "kind": "static",
+   "location": "Route 36 (Squirt Bottle)",
+   "level": "20",
+   "stage": 4
+  },
+  {
+   "species": "VOLTORB",
+   "kind": "trade",
+   "location": "Olivine City house",
+   "gives": "KRABBY",
+   "stage": 4
+  },
+  {
+   "species": "ENTEI",
+   "kind": "roaming",
+   "location": "Roaming Johto (after Burned Tower)",
+   "level": "40",
+   "stage": 4
+  },
+  {
+   "species": "RAIKOU",
+   "kind": "roaming",
+   "location": "Roaming Johto (after Entei is caught/defeated)",
+   "level": "40",
+   "stage": 4
+  },
+  {
+   "species": "SHUCKLE",
+   "kind": "gift",
+   "location": "Cianwood City house (Shuckie)",
+   "level": "20",
+   "stage": 5
+  },
+  {
+   "species": "TENTACOOL",
+   "kind": "gift",
+   "location": "Cianwood Pokémon Center (no Surf user in party)",
+   "level": "25",
+   "stage": 5
+  },
+  {
+   "species": "TYROGUE",
+   "kind": "gift",
+   "location": "Mt. Mortar B1F (Karate King)",
+   "level": "25",
+   "stage": 5
+  },
+  {
+   "species": "LAPRAS",
+   "kind": "static",
+   "location": "Union Cave B2F (night)",
+   "level": "20",
+   "stage": 5
+  },
+  {
+   "species": "GYARADOS",
+   "kind": "static",
+   "location": "Lake of Rage (Red Gyarados)",
+   "level": "30",
+   "stage": 5
+  },
+  {
+   "species": "ELECTRODE",
+   "kind": "static",
+   "location": "Rocket Hideout B2F",
+   "level": "30",
+   "stage": 8
+  },
+  {
+   "species": "MR_MIME",
+   "kind": "trade",
+   "location": "Blackthorn City house",
+   "gives": "DODRIO",
+   "stage": 8
+  },
+  {
+   "species": "DRATINI",
+   "kind": "gift",
+   "location": "Dragon's Den shrine (after the elder's quiz)",
+   "level": "15",
+   "stage": 9
+  },
+  {
+   "species": "HO_OH",
+   "kind": "static",
+   "location": "Tin Tower roof (Rainbow Wing)",
+   "level": "50",
+   "stage": 9,
+   "choice": "first_bird",
+   "note": "Needs its wing, 8 Johto badges, the Master Ball from Elm and the Kimono Girls"
+  },
+  {
+   "species": "LUGIA",
+   "kind": "static",
+   "location": "Whirl Islands, Lugia chamber (Silver Wing)",
+   "level": "50",
+   "stage": 9,
+   "choice": "first_bird",
+   "note": "Needs its wing, 8 Johto badges, the Master Ball from Elm and the Kimono Girls"
+  },
+  {
+   "species": "DITTO",
+   "kind": "safari",
+   "location": "Johto Safari Zone (added in 2.0.5)",
+   "stage": 5,
+   "verify": true
+  },
+  {
+   "species": "EEVEE",
+   "kind": "safari",
+   "location": "Johto Safari Zone (added in 2.0.5)",
+   "stage": 5,
+   "verify": true
+  },
+  {
+   "species": "HO_OH",
+   "kind": "static",
+   "location": "Tin Tower roof (second bird: wing from Pewter City)",
+   "level": "50",
+   "note": "Needs its wing, 8 Johto badges, the Master Ball from Elm and the Kimono Girls",
+   "stage": 10
+  },
+  {
+   "species": "LUGIA",
+   "kind": "static",
+   "location": "Whirl Islands, Lugia chamber (second bird: wing from Pewter City)",
+   "level": "50",
+   "note": "Needs its wing, 8 Johto badges, the Master Ball from Elm and the Kimono Girls",
+   "stage": 10
+  },
+  {
+   "species": "LILEEP",
+   "kind": "fossil",
+   "location": "Ruins of Alph Lab (Root Fossil from Pewter Museum)",
+   "level": "20",
+   "stage": 10
+  },
+  {
+   "species": "ANORITH",
+   "kind": "fossil",
+   "location": "Ruins of Alph Lab (Claw Fossil from Pewter Museum)",
+   "level": "20",
+   "stage": 10
+  },
+  {
+   "species": "TREECKO",
+   "kind": "gift",
+   "location": "Saffron City, Silph Co. (Steven)",
+   "level": "5",
+   "stage": 10,
+   "choice": "hoenn_starter"
+  },
+  {
+   "species": "TORCHIC",
+   "kind": "gift",
+   "location": "Saffron City, Silph Co. (Steven)",
+   "level": "5",
+   "stage": 10,
+   "choice": "hoenn_starter"
+  },
+  {
+   "species": "MUDKIP",
+   "kind": "gift",
+   "location": "Saffron City, Silph Co. (Steven)",
+   "level": "5",
+   "stage": 10,
+   "choice": "hoenn_starter"
+  },
+  {
+   "species": "BELDUM",
+   "kind": "trade",
+   "location": "Fuchsia Safari Zone entrance",
+   "gives": "FORRETRESS",
+   "stage": 10
+  },
+  {
+   "species": "BONSLY",
+   "kind": "trade",
+   "location": "Pewter City Gym",
+   "gives": "RHYHORN",
+   "stage": 10
+  },
+  {
+   "species": "HAUNTER",
+   "kind": "trade",
+   "location": "Pewter City Pokémon Center",
+   "gives": "XATU",
+   "stage": 10
+  },
+  {
+   "species": "MAGNETON",
+   "kind": "trade",
+   "location": "Route 10 Power Plant entrance",
+   "gives": "DUGTRIO",
+   "stage": 10
+  },
+  {
+   "species": "MEOWTH",
+   "kind": "trade",
+   "location": "Battle Frontier Lounge 6",
+   "gives": "SKITTY",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "SNORLAX",
+   "kind": "static",
+   "location": "Vermilion City (Poké Flute radio)",
+   "level": "50",
+   "stage": 10
+  },
+  {
+   "species": "ARTICUNO",
+   "kind": "static",
+   "location": "Seafoam Islands B1F",
+   "level": "50",
+   "stage": 10
+  },
+  {
+   "species": "ZAPDOS",
+   "kind": "static",
+   "location": "Route 10 (after the Power Plant is repaired)",
+   "level": "50",
+   "stage": 10
+  },
+  {
+   "species": "SUICUNE",
+   "kind": "static",
+   "location": "Route 25 (after Misty and all sightings)",
+   "level": "50",
+   "stage": 10
+  },
+  {
+   "species": "PICHU",
+   "kind": "static",
+   "location": "Viridian Forest (Spiky-eared Pichu event)",
+   "level": "35",
+   "stage": 10
+  },
+  {
+   "species": "CELEBI",
+   "kind": "static",
+   "location": "Ilex Forest shrine (GS Ball via Kurt)",
+   "level": "40",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "JIRACHI",
+   "kind": "static",
+   "location": "Mt. Moon outside (night)",
+   "level": "50",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "MEW",
+   "kind": "static",
+   "location": "Faraway Island (Old Sea Map from the Vermilion port truck)",
+   "level": "50",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "LATIAS",
+   "kind": "roaming",
+   "location": "Roaming Kanto (pick one Lati to roam)",
+   "level": "60",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "LATIOS",
+   "kind": "roaming",
+   "location": "Roaming Kanto (pick one Lati to roam)",
+   "level": "60",
+   "stage": 10,
+   "verify": true
+  },
+  {
+   "species": "MOLTRES",
+   "kind": "static",
+   "location": "Mt. Silver 1F, Moltres room",
+   "level": "50",
+   "stage": 18
+  },
+  {
+   "species": "MEWTWO",
+   "kind": "static",
+   "location": "Cerulean Cave B2F (after 16 badges)",
+   "level": "80",
+   "stage": 18
+  },
+  {
+   "species": "GROUDON",
+   "kind": "static",
+   "location": "Seafoam Islands secret cave (after 16 badges)",
+   "level": "70",
+   "stage": 18
+  },
+  {
+   "species": "KYOGRE",
+   "kind": "static",
+   "location": "Route 19 cave (after 16 badges)",
+   "level": "70",
+   "stage": 18
+  },
+  {
+   "species": "RAYQUAZA",
+   "kind": "static",
+   "location": "Embedded Tower (after 16 badges)",
+   "level": "70",
+   "stage": 18
+  },
+  {
+   "species": "LATIAS",
+   "kind": "static",
+   "location": "Southern Island (Eon Ticket, after Kanto League)",
+   "level": "50",
+   "stage": 19
+  },
+  {
+   "species": "LATIOS",
+   "kind": "static",
+   "location": "Southern Island (Eon Ticket, after Kanto League)",
+   "level": "50",
+   "stage": 19
+  },
+  {
+   "species": "DEOXYS",
+   "kind": "static",
+   "location": "Birth Island (Aurora Ticket, after Kanto League)",
+   "level": "70",
+   "stage": 19
+  },
+  {
+   "species": "WOOPER_PALDEAN",
+   "kind": "gift",
+   "location": "New Sinjoh house",
+   "level": "5",
+   "stage": 99
+  },
+  {
+   "species": "NOIBAT",
+   "kind": "egg",
+   "location": "Ula Ula house",
+   "stage": 99
+  },
+  {
+   "species": "ARCEUS",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGIROCK",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGICE",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGISTEEL",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGIGIGAS",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGIELEKI",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "REGIDRAGO",
+   "kind": "static",
+   "location": "Sinjoh Ruins",
+   "level": "80",
+   "stage": 99
+  },
+  {
+   "species": "TAPU_KOKO",
+   "kind": "static",
+   "location": "Melemele Isle",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "TAPU_LELE",
+   "kind": "static",
+   "location": "Akala Isle",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "TAPU_BULU",
+   "kind": "static",
+   "location": "Ula Ula Forest",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "TAPU_FINI",
+   "kind": "static",
+   "location": "Poni Isle",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "RAICHU_ALOLAN",
+   "kind": "static",
+   "location": "Akala Forest",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "SANDSLASH_ALOLAN",
+   "kind": "static",
+   "location": "Ula Ula Cave",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "NINETALES_ALOLAN",
+   "kind": "static",
+   "location": "Ula Ula Cave",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "DUGTRIO_ALOLAN",
+   "kind": "static",
+   "location": "Akala Cave",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "GOLEM_ALOLAN",
+   "kind": "static",
+   "location": "Poni Cave",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "MUK_ALOLAN",
+   "kind": "static",
+   "location": "Ula Ula Cave 2",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "EXEGGUTOR_ALOLAN",
+   "kind": "static",
+   "location": "Poni Isle",
+   "level": "60",
+   "stage": 99
+  },
+  {
+   "species": "MAROWAK_ALOLAN",
+   "kind": "static",
+   "location": "Akala Cave",
+   "level": "60",
+   "stage": 99
   }
+ ],
+ "breeding": {
+  "_comment": "Baby Pokémon that need an incense on a parent.",
+  "incense": {
+   "AZURILL": "SEA_INCENSE",
+   "BUDEW": "SEA_INCENSE",
+   "CHINGLING": "SEA_INCENSE",
+   "MANTYKE": "SEA_INCENSE",
+   "WYNAUT": "LAX_INCENSE",
+   "BONSLY": "LAX_INCENSE",
+   "MIME_JR": "LAX_INCENSE",
+   "HAPPINY": "LAX_INCENSE",
+   "MUNCHLAX": "LAX_INCENSE"
+  }
+ }
 }

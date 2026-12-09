@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """Merge extracted + hand-written data and inline it into dist/index.html.
 
-Usage: python3 tools/build.py
+Usage: python3 tools/build.py [/path/to/pokeapi/csv]
+The optional PokeAPI csv folder (data/v2/csv of github.com/PokeAPI/pokeapi)
+provides German Pokémon, item, type and location names; without it the
+previous data/raw/names_de.json is reused.
 """
+import csv
+import sys
 import json
 import os
 import re
@@ -78,9 +83,13 @@ map_stage = {m: int(s) for s, ms in prog["stages"].items() for m in ms}
 # ------------------------------------------------------------ sources
 sources = []
 for r in enc["encounters"]:
+    lv = f"{r['min']}" if r["min"] == r["max"] else f"{r['min']}-{r['max']}"
+    # 2.0 raised Kanto wild levels to about 40; the 1.2.1 values are lower.
+    if map_stage[r["map"]] == 10 and r["max"] < 38:
+        lv = "~40"
     sources.append({
-        "sp": r["species"], "k": "wild", "loc": nice_loc(r["map"]), "m": r["method"],
-        "t": r["time"], "lv": f"{r['min']}" if r["min"] == r["max"] else f"{r['min']}-{r['max']}",
+        "sp": r["species"], "k": "wild", "loc": nice_loc(r["map"]), "lm": r["map"], "m": r["method"],
+        "t": r["time"], "lv": lv,
         "r": r["rate"], "st": map_stage[r["map"]],
         "v": prog["verify"].get(r["map"]),
     })
@@ -208,7 +217,81 @@ bundle = {
     "evoLocations": prog["evoLocations"],
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
-    "built": "Tracker v0.2.1 · Heart & Soul 2.0.6 · encounters from source v1.2.1 (unchanged in 2.0), gifts/trades from pokemonheartsoul.com",
+    "version": "0.3.0",
+}
+
+# ------------------------------------------------------------ German names
+de_cfg = json.load(open(D("data", "i18n_de.json"), encoding="utf-8"))
+names_path = D("data", "raw", "names_de.json")
+if len(sys.argv) > 1:
+    P = sys.argv[1].rstrip("/") + "/"
+
+    def de_names(table, idcol, ident_file):
+        ids = {r["id"]: r["identifier"] for r in csv.DictReader(open(P + ident_file, encoding="utf-8"))}
+        return {ids[r[idcol]]: r["name"] for r in csv.DictReader(open(P + table, encoding="utf-8"))
+                if r["local_language_id"] == "6"}
+    locs = {r["id"]: r for r in csv.DictReader(open(P + "locations.csv", encoding="utf-8"))}
+    en_loc, de_loc = {}, {}
+    for r in csv.DictReader(open(P + "location_names.csv", encoding="utf-8")):
+        if r["local_language_id"] == "9":
+            en_loc.setdefault(r["name"].lower(), []).append(r["location_id"])
+        if r["local_language_id"] == "6":
+            de_loc[r["location_id"]] = r["name"]
+    loc_map = {}
+    for eng, ids in en_loc.items():
+        m = re.match(r"route (\d+)$", eng)
+        if m:
+            ids = [i for i in ids if locs[i]["region_id"] == ("1" if int(m.group(1)) <= 25 else "2")] or ids
+        else:
+            ids = [i for i in ids if locs[i]["region_id"] in ("1", "2")]
+        if ids and ids[0] in de_loc:
+            loc_map[eng] = de_loc[ids[0]]
+    raw_names = {
+        "species": de_names("pokemon_species_names.csv", "pokemon_species_id", "pokemon_species.csv"),
+        "items": de_names("item_names.csv", "item_id", "items.csv"),
+        "types": de_names("type_names.csv", "type_id", "types.csv"),
+        "locations": loc_map,
+    }
+    json.dump(raw_names, open(names_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+raw_names = json.load(open(names_path, encoding="utf-8"))
+
+FORM_DE = {"ALOLAN": "Alola", "PALDEAN": "Paldea", "BLOODMOON": "Blutmond"}
+
+
+def de_species(sid):
+    m = re.match(r"(\w+?)_(ALOLAN|PALDEAN|BLOODMOON)$", sid)
+    if m:
+        return f"{de_species(m.group(1))} ({FORM_DE[m.group(2)]})"
+    return raw_names["species"].get(sid.lower().replace("_", "-"), species.get(sid, {}).get("n", sid))
+
+
+base_de = {k.lower(): v for k, v in raw_names["locations"].items()}
+base_de.update({k.lower(): v for k, v in de_cfg["loc"].items()})
+words = sorted(de_cfg["words"].items(), key=lambda kv: -len(kv[0]))
+
+
+def de_loc_name(name):
+    low = name.lower()
+    best = max((k for k in base_de if low == k or low.startswith(k + " ")), key=len, default=None)
+    if not best:
+        return name
+    rest = name[len(best):]
+    for en, de in words:
+        rest = rest.replace(en, de)
+    return re.sub(r"\s+", " ", base_de[best] + rest).strip()
+
+
+for src in sources:
+    if src["k"] == "wild":
+        src["ld"] = de_loc_name(src["loc"])
+
+items_used = set(prog["items"]) | set(holders) | set(special["breeding"]["incense"].values())
+items_used |= {e["it"] for s in species.values() for e in s["ev"] if e["ty"] == "item"}
+bundle["de"] = {
+    "species": {sid: de_species(sid) for sid in species},
+    "items": {it: raw_names["items"].get(it.lower().replace("_", "-"), it) for it in items_used},
+    "types": {k.title(): v for k, v in raw_names["types"].items()},
+    "text": de_cfg["text"],
 }
 
 tpl = open(D("src", "index.template.html"), encoding="utf-8").read()

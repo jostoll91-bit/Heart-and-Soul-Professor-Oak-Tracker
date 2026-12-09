@@ -27,13 +27,18 @@ works offline). Progress is saved in the browser; use *Setup → Copy progress* 
 - **Levelling** – per gym list of Pokémon to raise, plus parked Pokémon and what they wait for.
 - **Gym levels** – choose your order for Johto gyms 5–7 (their teams scale with badges)
   and for Kanto; targets update everywhere.
-- **Setup** – starter choices, toggles, progress backup/restore.
+- **Setup** – starter and legendary choices, toggles, progress backup/restore.
+- **English / German** – switch in the header; German uses the official names.
+
+## Feedback
+
+Playtest findings go into [GitHub Issues](../../issues), one per topic.
 
 ## How the data is built
 
 ```
 python3 tools/extract.py /path/to/pokemonHnS   # writes data/raw/*.json
-python3 tools/build.py                         # writes dist/index.html
+python3 tools/build.py [/path/to/pokeapi/csv]  # writes dist/index.html (csv folder refreshes German names)
 ```
 
 | File | Content |
@@ -41,6 +46,8 @@ python3 tools/build.py                         # writes dist/index.html
 | `data/raw/*.json` | Extracted from the Heart & Soul source (encounters, evolutions, learnsets, trainer levels) |
 | `data/progression.json` | Hand-made: earliest stage per location, field-move/item availability, timing estimates |
 | `data/specials.json` | Gifts, trades, statics, roamers, Game Corner, eggs (from pokemonheartsoul.com, 2.0) |
+| `data/i18n_de.json` | German texts for locations and free-text data |
+| `data/raw/names_de.json` | German Pokémon/item/type/location names from PokeAPI |
 | `src/index.template.html` | The tracker UI; `build.py` inlines the data |
 
 See [`docs/PLAN.md`](docs/PLAN.md) and [`docs/DECISIONS.md`](docs/DECISIONS.md) for the
