@@ -230,7 +230,7 @@ const DE=()=>S.lang==="de";
 const nm=id=>DE()?(D.de.species[id]||id):(SP[id]?SP[id].n:id.replace(/_/g," "));
 const tx=s=>DE()&&s!=null?(D.de.text[s]??s):s;
 const tyName=x=>DE()?(D.de.types[x]||x):x;
-const ITEM_EN={KINGS_ROCK:"King's Rock",UP_GRADE:"Up-Grade",NEVER_MELT_ICE:"Never-Melt Ice",DEEP_SEA_TOOTH:"Deep Sea Tooth",DEEP_SEA_SCALE:"Deep Sea Scale"};
+const ITEM_EN={KINGS_ROCK:"King's Rock",UPGRADE:"Up-Grade",UP_GRADE:"Up-Grade",NEVER_MELT_ICE:"Never-Melt Ice",DEEP_SEA_TOOTH:"Deep Sea Tooth",DEEP_SEA_SCALE:"Deep Sea Scale"};
 const iname=it=>DE()?(D.de.items[it]||it):(ITEM_EN[it]||it.toLowerCase().replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase()));
 const locOf=src=>DE()&&src.ld?src.ld:tx(src.loc);
 const city=x=>x[DE()?1:0];
@@ -258,25 +258,31 @@ function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH
 function srcStage(src,A,mode){
   if(src.c&&S.choice[src.c]!==src.sp)return INF;
   let st=src.st;
+  if(src.dj)st=Math.max(st,johtoSlot(src.dj.johto)+src.dj.offset);
   if(src.k==="wild")st=Math.max(st,methodStage(src.m,mode));
   if(src.k==="trade")st=Math.max(st,A[src.g]??INF);
   return st;
 }
+/* stage whose boss is the given Johto gym (5-7, depends on the chosen order) */
+const johtoSlot=g=>5+Math.max(0,S.johto.indexOf(g));
+const shopStage=()=>johtoSlot(D.shop.johto);
 const IS={now:{},exp:{}};
 function wildStage(sp,mode){let b=INF;for(const src of BY[sp]||[])if(src.k==="wild")b=Math.min(b,srcStage(src,null,mode));return b;}
 function holdersOf(it,mode){return (D.holders[it]||[]).map(h=>({sp:h.sp,r:h.r,st:wildStage(h.sp,mode)})).filter(h=>h.st<99).sort((a,b)=>(a.st-b.st)||(b.r-a.r));}
-function itemStage(it,mode){let b=ITEMS[it]?ITEMS[it].stage:99;for(const h of holdersOf(it,mode))b=Math.min(b,h.st);return b;}
+function itemStage(it,mode){let b=ITEMS[it]?ITEMS[it].stage:99;if(ITEMS[it]?.shop)b=Math.min(b,shopStage());for(const h of holdersOf(it,mode))b=Math.min(b,h.st);return b;}
 function itemHint(it,mode){
   const fixed=ITEMS[it],hs=holdersOf(it,mode).slice(0,2);
   const parts=[];
   if(hs.length)parts.push(t().wild+" "+hs.map(h=>`${esc(nm(h.sp))} ${h.r}% (${esc(stageInfo(Math.max(1,h.st)).short)})`).join(", "));
-  if(fixed)parts.push(`${esc(tx(fixed.where))} (${esc(stageInfo(fixed.stage).short)})`);
+  if(fixed&&fixed.where)parts.push(`${esc(tx(fixed.where))} (${esc(stageInfo(Math.min(fixed.stage,19)).short)})`);
+  if(fixed&&fixed.shop)parts.push(`${esc(tx(D.shop.where))} (${esc(stageInfo(shopStage()).short)})`);
   return parts.join("; ");
 }
 function condStage(ev,mode="now"){
   if(ev.ty==="level")return stageForLevel(ev.lv);
   if(ev.ty==="item")return IS[mode][ev.it]??99;
   if(ev.ty==="loc")return D.evoLocations[ev.where]?D.evoLocations[ev.where].stage:99;
+  if(ev.x)return 99;
   return 0;
 }
 function breedStage(id,A){
@@ -286,7 +292,7 @@ function breedStage(id,A){
   let best=INF;
   for(const m of FAM[me.fam]){
     const sm=SP[m];if(m===id&&!D.incense[id])continue;
-    if(sm.eg.includes("UNDISCOVERED")||sm.eg.includes("DITTO"))continue;
+    if(sm.eg.includes("NO_EGGS_DISCOVERED")||sm.eg.includes("UNDISCOVERED")||sm.eg.includes("DITTO"))continue;
     let st=A[m];if(st>=99)continue;
     if(sm.g==="GENDERLESS"||sm.g==="MALE")st=Math.max(st,A.DITTO??INF);
     best=Math.min(best,st);

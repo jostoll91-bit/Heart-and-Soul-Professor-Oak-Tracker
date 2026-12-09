@@ -2,6 +2,37 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.4.0] – 2026-12-09
+
+### Changed – data now comes from the Heart & Soul 2.0.6 source
+- New extractor `tools/extract.py` reads the official 2.0 source
+  ([pokehns-expansion](https://github.com/PokemonHnS-Development/pokehns-expansion),
+  tag `Release-v2.0.6`). The 1.2.1 extractor moved to `tools/legacy/`.
+- Wild encounters with the real 2.0 Day/Night tables and levels (Kanto ~40 estimate removed).
+  A map without a night table uses its day table at night, as the game does.
+- Species list = the game's own obtainable dex (482 Pokémon); cosmetic forms (Unown letters,
+  Castform, Dudunsparce) count as their species, regional forms stay separate.
+- Held items from 2.0.6: Slowpoke holds a Lagging Tail, not a King's Rock, so Slowking moves
+  from "before Gym 2" to "before Gym 4" (King's Rock in Slowpoke Well B2F). Magikarp and
+  Misdreavus no longer hold evolution items.
+- Trade evolutions use the item directly (Onix + Metal Coat etc.).
+- Mahogany shop sells most evolution items after the Rocket Hideout. The hideout must be
+  cleared before Pryce, so these items, the hideout and the deep Whirl Islands (Whirlpool +
+  Pryce's badge) follow your chosen order of gyms 5–7.
+- Waterfall needs the 8th badge: Tohjo Falls, Route 26 (Kanto starters) and Mt. Mortar 2F
+  move to "before the Johto League".
+- Breeding uses Gen 9 rules: baby Pokémon hatch without incense (e.g. Azurill before Gym 3).
+- Ditto (Routes 34/35) and Eevee (Johto Safari Zone) are now wild encounters.
+- New gifts: Bagon, Beldum, Castform, Medicham from Baoba's Safari quest.
+- Sinjoh area (Routes 49/50, Snowswept Cavern, Sinjoh Ruins) listed as optional bonus content.
+- Leafeon and Glaceon only evolve at Hoenn locations in 2.0.6, so they are listed as optional.
+
+### Fixed
+- Fossils (#1): Kabuto on foot before Gym 1; Aerodactyl needs Surf, Omanyte needs Surf +
+  Strength (via Union Cave B1F). Checked with the new path search `tools/reach.py`.
+- Union Cave 1F: the day-only entry from 0.3.1 (#6) was removed again; the game falls back to
+  the day table at night, so Sandshrew and Cubone also appear at night.
+
 ## [0.3.1] – 2026-12-09
 
 ### Added

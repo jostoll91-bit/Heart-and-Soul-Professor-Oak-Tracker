@@ -31,6 +31,12 @@
 | D25 | 2026-12-09 | Kanto wild levels: 1.2.1 values under 38 are shown as "~40" until 2.0 data is available. |
 | D26 | 2026-12-09 | Playtest findings that differ from the v1.2.1 data go into `data/overrides_2_0.json` instead of editing extracted files. |
 | D27 | 2026-12-09 | Held-item threshold stays at ≥ 1 % (rates confirmed: rare 10 %, common 45 %). |
+| D28 | 2026-12-09 | Data source switched to the official 2.0.6 source (`pokehns-expansion`, tag `Release-v2.0.6`). Replaces D16. |
+| D29 | 2026-12-09 | The game's obtainable dex (`OBTAINABLE_TO_NATIONAL`, 482 species) defines the checklist. Cosmetic forms count as their species; regional forms are separate entries. |
+| D30 | 2026-12-09 | Maps without a night table count for day and night (engine fallback `OW_TIME_OF_DAY_FALLBACK = TIME_DAY`). Supersedes the issue #6 override. |
+| D31 | 2026-12-09 | Mahogany shop items, the Rocket Hideout and Whirlpool areas depend on the position of Mahogany in the chosen gym 5–7 order. |
+| D32 | 2026-12-09 | Map access questions are answered with a path search over the map data (`tools/reach.py`: walk, Cut, Surf, Rock Smash, Strength, ledges). |
+| D33 | 2026-12-09 | Sinjoh bonus content, Alola islands and region-locked evolutions are optional. |
 
 ## Open questions
 

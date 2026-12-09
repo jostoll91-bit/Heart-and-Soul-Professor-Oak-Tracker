@@ -1,5 +1,5 @@
 {
- "_comment": "Non-wild sources for Heart & Soul 2.0 (pokemonheartsoul.com static/gift/trade page, cross-checked with the 1.2.1 scripts). stage = earliest stage, 99 = postgame / access unclear (optional). choice = only one of the group can be taken.",
+ "_comment": "Non-wild sources for Heart & Soul 2.0.6, checked against the pokehns-expansion scripts (givemon/giveegg/setwildbattle, trade.h, Game Corner). stage = earliest stage, 99 = postgame/bonus or unclear (optional). choice = only one of the group can be taken.",
  "sources": [
   {
    "species": "CHIKORITA",
@@ -188,6 +188,38 @@
    "stage": 4
   },
   {
+   "species": "BAGON",
+   "kind": "gift",
+   "location": "Safari Zone Gate (Baoba's quest reward)",
+   "level": "5",
+   "stage": 5,
+   "verify": true
+  },
+  {
+   "species": "BELDUM",
+   "kind": "gift",
+   "location": "Safari Zone Gate (Baoba's quest reward)",
+   "level": "5",
+   "stage": 5,
+   "verify": true
+  },
+  {
+   "species": "CASTFORM",
+   "kind": "gift",
+   "location": "Safari Zone Gate (Baoba's quest reward)",
+   "level": "5",
+   "stage": 5,
+   "verify": true
+  },
+  {
+   "species": "MEDICHAM",
+   "kind": "gift",
+   "location": "Safari Zone Gate (Baoba's quest reward)",
+   "level": "5",
+   "stage": 5,
+   "verify": true
+  },
+  {
    "species": "SHUCKLE",
    "kind": "gift",
    "location": "Cianwood City house (Shuckie)",
@@ -260,20 +292,6 @@
    "stage": 9,
    "choice": "first_bird",
    "note": "Needs its wing, 8 Johto badges, the Master Ball from Elm and the Kimono Girls"
-  },
-  {
-   "species": "DITTO",
-   "kind": "safari",
-   "location": "Johto Safari Zone (added in 2.0.5)",
-   "stage": 5,
-   "verify": true
-  },
-  {
-   "species": "EEVEE",
-   "kind": "safari",
-   "location": "Johto Safari Zone (added in 2.0.5)",
-   "stage": 5,
-   "verify": true
   },
   {
    "species": "HO_OH",
@@ -497,7 +515,7 @@
    "stage": 19
   },
   {
-   "species": "WOOPER_PALDEAN",
+   "species": "WOOPER_PALDEA",
    "kind": "gift",
    "location": "New Sinjoh house",
    "level": "5",
@@ -587,56 +605,56 @@
    "stage": 99
   },
   {
-   "species": "RAICHU_ALOLAN",
+   "species": "RAICHU_ALOLA",
    "kind": "static",
    "location": "Akala Forest",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "SANDSLASH_ALOLAN",
+   "species": "SANDSLASH_ALOLA",
    "kind": "static",
    "location": "Ula Ula Cave",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "NINETALES_ALOLAN",
+   "species": "NINETALES_ALOLA",
    "kind": "static",
    "location": "Ula Ula Cave",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "DUGTRIO_ALOLAN",
+   "species": "DUGTRIO_ALOLA",
    "kind": "static",
    "location": "Akala Cave",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "GOLEM_ALOLAN",
+   "species": "GOLEM_ALOLA",
    "kind": "static",
    "location": "Poni Cave",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "MUK_ALOLAN",
+   "species": "MUK_ALOLA",
    "kind": "static",
    "location": "Ula Ula Cave 2",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "EXEGGUTOR_ALOLAN",
+   "species": "EXEGGUTOR_ALOLA",
    "kind": "static",
    "location": "Poni Isle",
    "level": "60",
    "stage": 99
   },
   {
-   "species": "MAROWAK_ALOLAN",
+   "species": "MAROWAK_ALOLA",
    "kind": "static",
    "location": "Akala Cave",
    "level": "60",
@@ -644,17 +662,7 @@
   }
  ],
  "breeding": {
-  "_comment": "Baby Pokémon that need an incense on a parent.",
-  "incense": {
-   "AZURILL": "SEA_INCENSE",
-   "BUDEW": "SEA_INCENSE",
-   "CHINGLING": "SEA_INCENSE",
-   "MANTYKE": "SEA_INCENSE",
-   "WYNAUT": "LAX_INCENSE",
-   "BONSLY": "LAX_INCENSE",
-   "MIME_JR": "LAX_INCENSE",
-   "HAPPINY": "LAX_INCENSE",
-   "MUNCHLAX": "LAX_INCENSE"
-  }
+  "_comment": "2.0.6 uses Gen 9 rules (P_INCENSE_BREEDING = GEN_LATEST): baby Pokémon hatch without incense.",
+  "incense": {}
  }
 }

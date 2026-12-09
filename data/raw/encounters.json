@@ -1,613 +1,1015 @@
 {
  "maps": {
-  "ARTISAN_CAVE_B1F": {
-   "dir": "ArtisanCave_B1F",
-   "timeSplitInSource": true
-  },
-  "ARTISAN_CAVE_1F": {
-   "dir": "ArtisanCave_1F",
-   "timeSplitInSource": false
-  },
   "ROUTE29": {
-   "dir": "Route29",
-   "timeSplitInSource": true
+   "dir": "Route29_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE46": {
-   "dir": "Route46",
-   "timeSplitInSource": true
+   "dir": "Route46_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE30": {
-   "dir": "Route30",
-   "timeSplitInSource": true
+   "dir": "Route30_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE31": {
-   "dir": "Route31",
-   "timeSplitInSource": true
+   "dir": "Route31_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "DARK_CAVE_SOUTH_SIDE": {
-   "dir": "DarkCave_SouthSide",
-   "timeSplitInSource": false
+   "dir": "DarkCave_SouthSide_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SPROUT_TOWER_2F": {
-   "dir": "SproutTower_2F",
-   "timeSplitInSource": true
+   "dir": "SproutTower_2F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "SPROUT_TOWER_3F": {
-   "dir": "SproutTower_3F",
-   "timeSplitInSource": true
+   "dir": "SproutTower_3F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE36": {
-   "dir": "Route36",
-   "timeSplitInSource": true
+   "dir": "Route36_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "RUINS_OF_ALPH_B1F": {
-   "dir": "RuinsOfAlph_B1F",
-   "timeSplitInSource": false
+   "dir": "RuinsOfAlph_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "RUINS_OF_ALPH_OUTSIDE": {
-   "dir": "RuinsOfAlph_Outside",
-   "timeSplitInSource": true
+   "dir": "RuinsOfAlph_Outside_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE32": {
-   "dir": "Route32",
-   "timeSplitInSource": true
+   "dir": "Route32_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "UNION_CAVE_1F": {
-   "dir": "UnionCave_1F",
-   "timeSplitInSource": false
+   "dir": "UnionCave_1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "UNION_CAVE_B1F": {
-   "dir": "UnionCave_B1F",
-   "timeSplitInSource": false
+   "dir": "UnionCave_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "UNION_CAVE_B2F": {
-   "dir": "UnionCave_B2F",
-   "timeSplitInSource": false
+   "dir": "UnionCave_B2F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE33": {
-   "dir": "Route33",
-   "timeSplitInSource": true
+   "dir": "Route33_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "SLOWPOKE_WELL_B1F": {
-   "dir": "SlowpokeWell_B1F",
-   "timeSplitInSource": false
+   "dir": "SlowpokeWell_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SLOWPOKE_WELL_B2F": {
-   "dir": "SlowpokeWell_B2F",
-   "timeSplitInSource": false
+   "dir": "SlowpokeWell_B2F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ILEX_FOREST": {
-   "dir": "IlexForest",
-   "timeSplitInSource": true
+   "dir": "IlexForest_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE34": {
-   "dir": "Route34",
-   "timeSplitInSource": true
+   "dir": "Route34_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE35": {
-   "dir": "Route35",
-   "timeSplitInSource": true
+   "dir": "Route35_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "NATIONAL_PARK_NORMAL": {
-   "dir": "NationalPark_Normal",
-   "timeSplitInSource": true
+   "dir": "NationalPark_Normal_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE37": {
-   "dir": "Route37",
-   "timeSplitInSource": true
+   "dir": "Route37_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "BURNED_TOWER_1F": {
-   "dir": "BurnedTower_1F",
-   "timeSplitInSource": true
+   "dir": "BurnedTower_1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "BURNED_TOWER_B1F": {
-   "dir": "BurnedTower_B1F",
-   "timeSplitInSource": true
+   "dir": "BurnedTower_B1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE38": {
-   "dir": "Route38",
-   "timeSplitInSource": true
+   "dir": "Route38_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE39": {
-   "dir": "Route39",
-   "timeSplitInSource": true
+   "dir": "Route39_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE40": {
-   "dir": "Route40",
-   "timeSplitInSource": true
+   "dir": "Route40_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE41": {
-   "dir": "Route41",
-   "timeSplitInSource": false
+   "dir": "Route41_hns",
+   "tables": [
+    "day"
+   ]
   },
   "WHIRL_ISLANDS_1F": {
-   "dir": "WhirlIslands_1F",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "WHIRL_ISLANDS_B1F": {
-   "dir": "WhirlIslands_B1F",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_B1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "WHIRL_ISLANDS_B2F": {
-   "dir": "WhirlIslands_B2F",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_B2F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CLIFF_EDGE_GATE": {
-   "dir": "CliffEdgeGate",
-   "timeSplitInSource": false
+   "dir": "CliffEdgeGate_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE47": {
-   "dir": "Route47",
-   "timeSplitInSource": false
+   "dir": "Route47_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE48": {
-   "dir": "Route48",
-   "timeSplitInSource": false
+   "dir": "Route48_hns",
+   "tables": [
+    "day"
+   ]
   },
   "CLIFF_EDGE_CAVE": {
-   "dir": "CliffEdgeCave",
-   "timeSplitInSource": false
+   "dir": "CliffEdgeCave_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE42": {
-   "dir": "Route42",
-   "timeSplitInSource": true
+   "dir": "Route42_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_MORTAR_1F_SOUTH": {
-   "dir": "MtMortar_1F_South",
-   "timeSplitInSource": true
+   "dir": "MtMortar_1F_South_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_MORTAR_1F_NORTH": {
-   "dir": "MtMortar_1F_North",
-   "timeSplitInSource": true
+   "dir": "MtMortar_1F_North_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_MORTAR_B1F": {
-   "dir": "MtMortar_B1F",
-   "timeSplitInSource": true
+   "dir": "MtMortar_B1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_MORTAR_2F": {
-   "dir": "MtMortar_2F",
-   "timeSplitInSource": true
+   "dir": "MtMortar_2F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE43": {
-   "dir": "Route43",
-   "timeSplitInSource": true
+   "dir": "Route43_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "LAKE_OF_RAGE": {
-   "dir": "LakeOfRage",
-   "timeSplitInSource": false
+   "dir": "LakeOfRage_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE44": {
-   "dir": "Route44",
-   "timeSplitInSource": true
+   "dir": "Route44_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ICE_PATH_1F": {
-   "dir": "IcePath_1F",
-   "timeSplitInSource": true
+   "dir": "IcePath_1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ICE_PATH_B1F": {
-   "dir": "IcePath_B1F",
-   "timeSplitInSource": true
+   "dir": "IcePath_B1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ICE_PATH_B2F": {
-   "dir": "IcePath_B2F",
-   "timeSplitInSource": true
+   "dir": "IcePath_B2F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ICE_PATH_B3F": {
-   "dir": "IcePath_B3F",
-   "timeSplitInSource": true
+   "dir": "IcePath_B3F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ICE_PATH_B4F": {
-   "dir": "IcePath_B4F",
-   "timeSplitInSource": true
+   "dir": "IcePath_B4F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "DRAGONS_DEN_CAVERN": {
-   "dir": "DragonsDen_Cavern",
-   "timeSplitInSource": false
+   "dir": "DragonsDen_Cavern_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE45": {
-   "dir": "Route45",
-   "timeSplitInSource": false
+   "dir": "Route45_hns",
+   "tables": [
+    "day"
+   ]
   },
   "DARK_CAVE_NORTH_SIDE": {
-   "dir": "DarkCave_NorthSide",
-   "timeSplitInSource": true
+   "dir": "DarkCave_NorthSide_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_OUTSIDE": {
-   "dir": "MtSilver_Outside",
-   "timeSplitInSource": true
+   "dir": "MtSilver_Outside_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_1F_ITEM_ROOM": {
-   "dir": "MtSilver_1F_ItemRoom",
-   "timeSplitInSource": false
+   "dir": "MtSilver_1F_ItemRoom_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_1F_MOLTRES_ROOM": {
-   "dir": "MtSilver_1F_MoltresRoom",
-   "timeSplitInSource": true
+   "dir": "MtSilver_1F_MoltresRoom_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_1F_WATERFALL_ROOM": {
-   "dir": "MtSilver_1F_WaterfallRoom",
-   "timeSplitInSource": true
+   "dir": "MtSilver_1F_WaterfallRoom_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_MOUNTAIN_SIDE": {
-   "dir": "MtSilver_MountainSide",
-   "timeSplitInSource": true
+   "dir": "MtSilver_MountainSide_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "TOHJO_FALLS_CAVERN": {
-   "dir": "TohjoFalls_Cavern",
-   "timeSplitInSource": false
+   "dir": "TohjoFalls_Cavern_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE27": {
-   "dir": "Route27",
-   "timeSplitInSource": true
+   "dir": "Route27_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE26": {
-   "dir": "Route26",
-   "timeSplitInSource": true
+   "dir": "Route26_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VICTORY_ROAD_KANTO_B2F": {
-   "dir": "VictoryRoadKanto_B2F",
-   "timeSplitInSource": false
+   "dir": "VictoryRoadKanto_B2F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "VICTORY_ROAD_KANTO_B1F": {
-   "dir": "VictoryRoadKanto_B1F",
-   "timeSplitInSource": false
+   "dir": "VictoryRoadKanto_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "VICTORY_ROAD_KANTO_1F": {
-   "dir": "VictoryRoadKanto_1F",
-   "timeSplitInSource": false
+   "dir": "VictoryRoadKanto_1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROUTE4": {
-   "dir": "Route4",
-   "timeSplitInSource": true
+   "dir": "Route4_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE5": {
-   "dir": "Route5",
-   "timeSplitInSource": true
+   "dir": "Route5_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE6": {
-   "dir": "Route6",
-   "timeSplitInSource": true
+   "dir": "Route6_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE7": {
-   "dir": "Route7",
-   "timeSplitInSource": true
+   "dir": "Route7_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE8": {
-   "dir": "Route8",
-   "timeSplitInSource": true
+   "dir": "Route8_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE9": {
-   "dir": "Route9",
-   "timeSplitInSource": true
+   "dir": "Route9_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE10": {
-   "dir": "Route10",
-   "timeSplitInSource": true
+   "dir": "Route10_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROCK_TUNNEL_B1F": {
-   "dir": "RockTunnel_B1F",
-   "timeSplitInSource": true
+   "dir": "RockTunnel_B1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROCK_TUNNEL_1F": {
-   "dir": "RockTunnel_1F",
-   "timeSplitInSource": true
+   "dir": "RockTunnel_1F_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE11": {
-   "dir": "Route11",
-   "timeSplitInSource": true
+   "dir": "Route11_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE12": {
-   "dir": "Route12",
-   "timeSplitInSource": true
+   "dir": "Route12_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE13": {
-   "dir": "Route13",
-   "timeSplitInSource": true
+   "dir": "Route13_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE14": {
-   "dir": "Route14",
-   "timeSplitInSource": true
+   "dir": "Route14_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE15": {
-   "dir": "Route15",
-   "timeSplitInSource": true
+   "dir": "Route15_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE16": {
-   "dir": "Route16",
-   "timeSplitInSource": true
+   "dir": "Route16_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE17": {
-   "dir": "Route17",
-   "timeSplitInSource": true
+   "dir": "Route17_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE18": {
-   "dir": "Route18",
-   "timeSplitInSource": true
+   "dir": "Route18_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE24": {
-   "dir": "Route24",
-   "timeSplitInSource": true
+   "dir": "Route24_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE25": {
-   "dir": "Route25",
-   "timeSplitInSource": true
+   "dir": "Route25_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "DIGLETTS_CAVE_TUNNEL": {
-   "dir": "DiglettsCave_Tunnel",
-   "timeSplitInSource": false
+   "dir": "DiglettsCave_Tunnel_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE1": {
-   "dir": "Route1",
-   "timeSplitInSource": true
+   "dir": "Route1_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE2": {
-   "dir": "Route2",
-   "timeSplitInSource": true
+   "dir": "Route2_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE3": {
-   "dir": "Route3",
-   "timeSplitInSource": true
+   "dir": "Route3_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_MOON_CAVE": {
-   "dir": "MtMoon_Cave",
-   "timeSplitInSource": true
+   "dir": "MtMoon_Cave_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE19": {
-   "dir": "Route19",
-   "timeSplitInSource": true
+   "dir": "Route19_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE20": {
-   "dir": "Route20",
-   "timeSplitInSource": true
+   "dir": "Route20_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CINNABAR_ISLAND": {
-   "dir": "CinnabarIsland",
-   "timeSplitInSource": true
+   "dir": "CinnabarIsland_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE21": {
-   "dir": "Route21",
-   "timeSplitInSource": true
+   "dir": "Route21_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE22": {
-   "dir": "Route22",
-   "timeSplitInSource": true
+   "dir": "Route22_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ROUTE28": {
-   "dir": "Route28",
-   "timeSplitInSource": true
+   "dir": "Route28_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "NEW_BARK_TOWN": {
-   "dir": "NewBarkTown",
-   "timeSplitInSource": true
+   "dir": "NewBarkTown_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CHERRYGROVE_CITY": {
-   "dir": "CherrygroveCity",
-   "timeSplitInSource": true
+   "dir": "CherrygroveCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VIOLET_CITY": {
-   "dir": "VioletCity",
-   "timeSplitInSource": true
+   "dir": "VioletCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "ECRUTEAK_CITY": {
-   "dir": "EcruteakCity",
-   "timeSplitInSource": true
+   "dir": "EcruteakCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "OLIVINE_CITY": {
-   "dir": "OlivineCity",
-   "timeSplitInSource": true
+   "dir": "OlivineCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "OLIVINE_CITY_PORT_OUTSIDE": {
-   "dir": "OlivineCity_PortOutside",
-   "timeSplitInSource": false
+   "dir": "OlivineCity_PortOutside_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CIANWOOD_CITY": {
-   "dir": "CianwoodCity",
-   "timeSplitInSource": true
+   "dir": "CianwoodCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "BLACKTHORN_CITY": {
-   "dir": "BlackthornCity",
-   "timeSplitInSource": true
+   "dir": "BlackthornCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VERMILION_CITY": {
-   "dir": "VermilionCity",
-   "timeSplitInSource": true
+   "dir": "VermilionCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VERMILION_CITY_PORT_OUTSIDE": {
-   "dir": "VermilionCity_PortOutside",
-   "timeSplitInSource": false
+   "dir": "VermilionCity_PortOutside_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CERULEAN_CITY": {
-   "dir": "CeruleanCity",
-   "timeSplitInSource": false
+   "dir": "CeruleanCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "CELADON_CITY": {
-   "dir": "CeladonCity",
-   "timeSplitInSource": false
+   "dir": "CeladonCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "FUCHSIA_CITY": {
-   "dir": "FuchsiaCity",
-   "timeSplitInSource": false
+   "dir": "FuchsiaCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VIRIDIAN_CITY": {
-   "dir": "ViridianCity",
-   "timeSplitInSource": false
+   "dir": "ViridianCity_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "VIRIDIAN_FOREST": {
-   "dir": "ViridianForest",
-   "timeSplitInSource": false
+   "dir": "ViridianForest_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SEAFOAM_ISLANDS_1F": {
-   "dir": "SeafoamIslands_1F",
-   "timeSplitInSource": false
+   "dir": "SeafoamIslands_1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "MT_SILVER_2F": {
-   "dir": "MtSilver_2F",
-   "timeSplitInSource": true
+   "dir": "MtSilver_2F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "MT_SILVER_SNOW": {
-   "dir": "MtSilver_Snow",
-   "timeSplitInSource": true
+   "dir": "MtSilver_Snow_hns",
+   "tables": [
+    "day",
+    "night"
+   ]
   },
   "MT_SILVER_3F": {
-   "dir": "MtSilver_3F",
-   "timeSplitInSource": true
+   "dir": "MtSilver_3F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "MAHOGANYTOWN": {
-   "dir": "Mahoganytown",
-   "timeSplitInSource": false
+   "dir": "Mahoganytown_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SEAFOAM_ISLANDS_B1F": {
-   "dir": "SeafoamIslands_B1F",
-   "timeSplitInSource": false
+   "dir": "SeafoamIslands_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "CERULEAN_CAVE_1F": {
-   "dir": "CeruleanCave_1F",
-   "timeSplitInSource": false
+   "dir": "CeruleanCave_1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "CERULEAN_CAVE_B1F": {
-   "dir": "CeruleanCave_B1F",
-   "timeSplitInSource": false
+   "dir": "CeruleanCave_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "CERULEAN_CAVE_B2F": {
-   "dir": "CeruleanCave_B2F",
-   "timeSplitInSource": false
+   "dir": "CeruleanCave_B2F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_3F": {
-   "dir": "TinTower_3F",
-   "timeSplitInSource": false
+   "dir": "TinTower_3F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_4F": {
-   "dir": "TinTower_4F",
-   "timeSplitInSource": false
+   "dir": "TinTower_4F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_5F": {
-   "dir": "TinTower_5F",
-   "timeSplitInSource": false
+   "dir": "TinTower_5F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_6F": {
-   "dir": "TinTower_6F",
-   "timeSplitInSource": false
+   "dir": "TinTower_6F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_7F": {
-   "dir": "TinTower_7F",
-   "timeSplitInSource": false
+   "dir": "TinTower_7F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_8F": {
-   "dir": "TinTower_8F",
-   "timeSplitInSource": false
+   "dir": "TinTower_8F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "TIN_TOWER_9F": {
-   "dir": "TinTower_9F",
-   "timeSplitInSource": false
+   "dir": "TinTower_9F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "NATIONAL_PARK_BUG_CONTEST": {
-   "dir": "NationalPark_BugContest",
-   "timeSplitInSource": false
+   "dir": "NationalPark_BugContest_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_TOP_MID": {
-   "dir": "SafariZone_Top_Mid",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Top_Mid_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_LOW_MID": {
-   "dir": "SafariZone_Low_Mid",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Low_Mid_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_LOW_LEFT": {
-   "dir": "SafariZone_Low_Left",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Low_Left_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_TOP_LEFT": {
-   "dir": "SafariZone_Top_Left",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Top_Left_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_LOW_RIGHT": {
-   "dir": "SafariZone_Low_Right",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Low_Right_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_TOP_RIGHT": {
-   "dir": "SafariZone_Top_Right",
-   "timeSplitInSource": false
+   "dir": "SafariZone_Top_Right_hns",
+   "tables": [
+    "day"
+   ]
   },
   "ROCKET_HIDEOUT_B1F": {
-   "dir": "RocketHideout_B1F",
-   "timeSplitInSource": false
+   "dir": "RocketHideout_B1F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "FUCHSIA_CITY_SAFARI_ZONE_BEACH": {
-   "dir": "FuchsiaCity_SafariZoneBeach",
-   "timeSplitInSource": false
+   "dir": "FuchsiaCity_SafariZoneBeach_hns",
+   "tables": [
+    "day"
+   ]
   },
   "FUCHSIA_CITY_SAFARI_ZONE_CAVE": {
-   "dir": "FuchsiaCity_SafariZoneCave",
-   "timeSplitInSource": false
+   "dir": "FuchsiaCity_SafariZoneCave_hns",
+   "tables": [
+    "day"
+   ]
   },
   "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN": {
-   "dir": "FuchsiaCity_SafariZoneMountain",
-   "timeSplitInSource": false
+   "dir": "FuchsiaCity_SafariZoneMountain_hns",
+   "tables": [
+    "day"
+   ]
   },
   "FUCHSIA_CITY_SAFARI_ZONE_BRUSH": {
-   "dir": "FuchsiaCity_SafariZoneBrush",
-   "timeSplitInSource": false
+   "dir": "FuchsiaCity_SafariZoneBrush_hns",
+   "tables": [
+    "day"
+   ]
   },
   "AZALEA_TOWN": {
-   "dir": "AzaleaTown",
-   "timeSplitInSource": false
+   "dir": "AzaleaTown_hns",
+   "tables": [
+    "day"
+   ]
   },
   "GOLDENROD_CITY": {
-   "dir": "GoldenrodCity",
-   "timeSplitInSource": false
+   "dir": "GoldenrodCity_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFARI_ZONE_GATE": {
-   "dir": "SafariZoneGate",
-   "timeSplitInSource": false
+   "dir": "SafariZoneGate_hns",
+   "tables": [
+    "day"
+   ]
   },
   "PALLET_TOWN": {
-   "dir": "PalletTown",
-   "timeSplitInSource": false
+   "dir": "PalletTown_hns",
+   "tables": [
+    "day"
+   ]
   },
   "PEWTER_CITY": {
-   "dir": "PewterCity",
-   "timeSplitInSource": false
+   "dir": "PewterCity_hns",
+   "tables": [
+    "day"
+   ]
   },
   "LAVENDER_TOWN": {
-   "dir": "LavenderTown",
-   "timeSplitInSource": false
+   "dir": "LavenderTown_hns",
+   "tables": [
+    "day"
+   ]
   },
   "SAFFRON_CITY": {
-   "dir": "SaffronCity",
-   "timeSplitInSource": false
+   "dir": "SaffronCity_hns",
+   "tables": [
+    "day"
+   ]
   },
   "WHIRL_ISLANDS_B1F_INNER": {
-   "dir": "WhirlIslands_B1F_Inner",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_B1F_Inner_hns",
+   "tables": [
+    "day"
+   ]
   },
   "WHIRL_ISLANDS_B3F": {
-   "dir": "WhirlIslands_B3F",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_B3F_hns",
+   "tables": [
+    "day"
+   ]
   },
   "WHIRL_ISLANDS_DESCENT": {
-   "dir": "WhirlIslands_Descent",
-   "timeSplitInSource": false
+   "dir": "WhirlIslands_Descent_hns",
+   "tables": [
+    "day"
+   ]
+  },
+  "SNOWSWEPT_CAVERN": {
+   "dir": "SnowsweptCavern_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "NEWSINJOH_HOTSPRINGS": {
+   "dir": "NewSinjoh_HotSprings_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "ROUTE49": {
+   "dir": "Route49_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "ROUTE50": {
+   "dir": "Route50_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "SINJOH_RUINS_TEMPLE": {
+   "dir": "SinjohRuins_Temple_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "SINJOH_RUINS_REGIROCK_ROOM": {
+   "dir": "SinjohRuins_RegirockRoom_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "SINJOH_RUINS_REGICE_ROOM": {
+   "dir": "SinjohRuins_RegiceRoom_hns",
+   "tables": [
+    "any"
+   ]
+  },
+  "SINJOH_RUINS": {
+   "dir": "SinjohRuins_hns",
+   "tables": [
+    "any",
+    "night"
+   ]
   }
  },
  "encounters": [
-  {
-   "map": "ARTISAN_CAVE_B1F",
-   "time": "any",
-   "method": "grass",
-   "species": "SMEARGLE",
-   "rate": 100,
-   "min": 40,
-   "max": 50
-  },
-  {
-   "map": "ARTISAN_CAVE_1F",
-   "time": "any",
-   "method": "grass",
-   "species": "SMEARGLE",
-   "rate": 100,
-   "min": 40,
-   "max": 50
-  },
   {
    "map": "ROUTE29",
    "time": "day",
@@ -1610,7 +2012,7 @@
   {
    "map": "ROUTE32",
    "time": "any",
-   "method": "headbutt",
+   "method": "rock_smash",
    "species": "PINECO",
    "rate": 60,
    "min": 10,
@@ -1619,7 +2021,7 @@
   {
    "map": "ROUTE32",
    "time": "any",
-   "method": "headbutt",
+   "method": "rock_smash",
    "species": "EXEGGCUTE",
    "rate": 30,
    "min": 10,
@@ -1628,7 +2030,7 @@
   {
    "map": "ROUTE32",
    "time": "any",
-   "method": "headbutt",
+   "method": "rock_smash",
    "species": "EKANS",
    "rate": 10,
    "min": 10,
@@ -8228,8 +8630,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 30,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE4",
@@ -8237,8 +8639,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 64,
-   "min": 5,
-   "max": 10
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE4",
@@ -8246,8 +8648,8 @@
    "method": "grass",
    "species": "EKANS",
    "rate": 15,
-   "min": 8,
-   "max": 8
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE4",
@@ -8255,8 +8657,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 25,
-   "min": 5,
-   "max": 10
+   "min": 41,
+   "max": 45
   },
   {
    "map": "ROUTE4",
@@ -8264,8 +8666,8 @@
    "method": "grass",
    "species": "SANDSHREW",
    "rate": 14,
-   "min": 5,
-   "max": 10
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE4",
@@ -8273,8 +8675,8 @@
    "method": "grass",
    "species": "ZANGOOSE",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8282,8 +8684,8 @@
    "method": "grass",
    "species": "ARBOK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8291,8 +8693,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 99,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE4",
@@ -8300,8 +8702,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 1,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE4",
@@ -8309,8 +8711,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8318,8 +8720,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8327,8 +8729,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8336,8 +8738,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8345,8 +8747,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8354,8 +8756,8 @@
    "method": "old_rod",
    "species": "GOLDEEN",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE4",
@@ -8363,8 +8765,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE4",
@@ -8372,8 +8774,8 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 40,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE4",
@@ -8381,8 +8783,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 45,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE4",
@@ -8399,8 +8801,8 @@
    "method": "super_rod",
    "species": "GOLDEEN",
    "rate": 15,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE4",
@@ -8408,8 +8810,8 @@
    "method": "grass",
    "species": "SEVIPER",
    "rate": 5,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE4",
@@ -8417,8 +8819,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 4,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE4",
@@ -8426,8 +8828,8 @@
    "method": "grass",
    "species": "CLEFAIRY",
    "rate": 2,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE5",
@@ -8435,8 +8837,8 @@
    "method": "grass",
    "species": "PIDGEY",
    "rate": 30,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE5",
@@ -8444,8 +8846,8 @@
    "method": "grass",
    "species": "SNUBBULL",
    "rate": 20,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE5",
@@ -8453,8 +8855,8 @@
    "method": "grass",
    "species": "MEOWTH",
    "rate": 30,
-   "min": 13,
-   "max": 15
+   "min": 44,
+   "max": 48
   },
   {
    "map": "ROUTE5",
@@ -8462,8 +8864,8 @@
    "method": "grass",
    "species": "ABRA",
    "rate": 20,
-   "min": 12,
-   "max": 14
+   "min": 43,
+   "max": 47
   },
   {
    "map": "ROUTE5",
@@ -8471,8 +8873,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 5,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE5",
@@ -8480,8 +8882,8 @@
    "method": "grass",
    "species": "SPINDA",
    "rate": 10,
-   "min": 12,
-   "max": 14
+   "min": 43,
+   "max": 47
   },
   {
    "map": "ROUTE5",
@@ -8489,8 +8891,8 @@
    "method": "grass",
    "species": "JIGGLYPUFF",
    "rate": 5,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE5",
@@ -8498,8 +8900,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE5",
@@ -8507,8 +8909,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE5",
@@ -8516,8 +8918,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE5",
@@ -8525,8 +8927,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE5",
@@ -8534,8 +8936,8 @@
    "method": "grass",
    "species": "HOOTHOOT",
    "rate": 20,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE5",
@@ -8543,8 +8945,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE6",
@@ -8552,8 +8954,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 30,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE6",
@@ -8561,8 +8963,8 @@
    "method": "grass",
    "species": "SNUBBULL",
    "rate": 31,
-   "min": 12,
-   "max": 13
+   "min": 43,
+   "max": 46
   },
   {
    "map": "ROUTE6",
@@ -8570,8 +8972,8 @@
    "method": "grass",
    "species": "MAGNEMITE",
    "rate": 10,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE6",
@@ -8579,8 +8981,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 11,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE6",
@@ -8588,8 +8990,8 @@
    "method": "grass",
    "species": "PLUSLE",
    "rate": 5,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE6",
@@ -8597,8 +8999,8 @@
    "method": "grass",
    "species": "MINUN",
    "rate": 5,
-   "min": 12,
-   "max": 15
+   "min": 43,
+   "max": 48
   },
   {
    "map": "ROUTE6",
@@ -8606,8 +9008,8 @@
    "method": "grass",
    "species": "GRANBULL",
    "rate": 8,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE6",
@@ -8615,8 +9017,8 @@
    "method": "surf",
    "species": "PSYDUCK",
    "rate": 99,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE6",
@@ -8624,8 +9026,8 @@
    "method": "surf",
    "species": "GOLDUCK",
    "rate": 1,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE6",
@@ -8633,8 +9035,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8642,8 +9044,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8651,8 +9053,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8660,8 +9062,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8669,8 +9071,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8678,8 +9080,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE6",
@@ -8687,8 +9089,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE6",
@@ -8696,8 +9098,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE6",
@@ -8705,8 +9107,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE6",
@@ -8732,8 +9134,8 @@
    "method": "grass",
    "species": "MEOWTH",
    "rate": 30,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE6",
@@ -8741,8 +9143,8 @@
    "method": "grass",
    "species": "DROWZEE",
    "rate": 30,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE6",
@@ -8750,8 +9152,8 @@
    "method": "grass",
    "species": "PSYDUCK",
    "rate": 11,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE6",
@@ -8759,8 +9161,8 @@
    "method": "grass",
    "species": "JIGGLYPUFF",
    "rate": 1,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE7",
@@ -8768,8 +9170,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 20,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8777,8 +9179,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 30,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8786,8 +9188,8 @@
    "method": "grass",
    "species": "SNUBBULL",
    "rate": 20,
-   "min": 17,
-   "max": 18
+   "min": 40,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8795,8 +9197,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 14,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE7",
@@ -8804,8 +9206,8 @@
    "method": "grass",
    "species": "RALTS",
    "rate": 5,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE7",
@@ -8813,8 +9215,8 @@
    "method": "grass",
    "species": "JIGGLYPUFF",
    "rate": 11,
-   "min": 17,
-   "max": 18
+   "min": 40,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8822,8 +9224,8 @@
    "method": "grass",
    "species": "ABRA",
    "rate": 5,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE7",
@@ -8831,8 +9233,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE7",
@@ -8840,8 +9242,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE7",
@@ -8849,8 +9251,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE7",
@@ -8858,8 +9260,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE7",
@@ -8867,8 +9269,8 @@
    "method": "grass",
    "species": "MEOWTH",
    "rate": 20,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8876,8 +9278,8 @@
    "method": "grass",
    "species": "MURKROW",
    "rate": 30,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE7",
@@ -8885,8 +9287,8 @@
    "method": "grass",
    "species": "HOUNDOUR",
    "rate": 15,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE7",
@@ -8894,8 +9296,8 @@
    "method": "grass",
    "species": "PERSIAN",
    "rate": 14,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE8",
@@ -8903,8 +9305,8 @@
    "method": "grass",
    "species": "SNUBBULL",
    "rate": 30,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE8",
@@ -8912,8 +9314,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 30,
-   "min": 19,
-   "max": 19
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE8",
@@ -8921,8 +9323,8 @@
    "method": "grass",
    "species": "ABRA",
    "rate": 20,
-   "min": 16,
-   "max": 20
+   "min": 42,
+   "max": 49
   },
   {
    "map": "ROUTE8",
@@ -8930,8 +9332,8 @@
    "method": "grass",
    "species": "GROWLITHE",
    "rate": 14,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE8",
@@ -8939,8 +9341,8 @@
    "method": "grass",
    "species": "VULPIX",
    "rate": 5,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE8",
@@ -8948,8 +9350,8 @@
    "method": "grass",
    "species": "KADABRA",
    "rate": 5,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE8",
@@ -8957,8 +9359,8 @@
    "method": "grass",
    "species": "JIGGLYPUFF",
    "rate": 6,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE8",
@@ -8966,8 +9368,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE8",
@@ -8975,8 +9377,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE8",
@@ -8984,8 +9386,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE8",
@@ -8993,8 +9395,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE8",
@@ -9002,8 +9404,8 @@
    "method": "grass",
    "species": "MEOWTH",
    "rate": 30,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE8",
@@ -9011,8 +9413,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE8",
@@ -9020,8 +9422,8 @@
    "method": "grass",
    "species": "HAUNTER",
    "rate": 14,
-   "min": 17,
-   "max": 17
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE8",
@@ -9029,8 +9431,8 @@
    "method": "grass",
    "species": "DUSKULL",
    "rate": 5,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE9",
@@ -9038,8 +9440,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 20,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9047,8 +9449,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 30,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9056,8 +9458,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 24,
-   "min": 15,
-   "max": 18
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9065,8 +9467,8 @@
    "method": "grass",
    "species": "FEAROW",
    "rate": 15,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9074,8 +9476,8 @@
    "method": "grass",
    "species": "ARON",
    "rate": 5,
-   "min": 15,
-   "max": 18
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9083,8 +9485,8 @@
    "method": "grass",
    "species": "MAROWAK",
    "rate": 9,
-   "min": 18,
-   "max": 18
+   "min": 40,
+   "max": 42
   },
   {
    "map": "ROUTE9",
@@ -9092,8 +9494,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 99,
-   "min": 10,
-   "max": 19
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9101,8 +9503,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 1,
-   "min": 15,
-   "max": 19
+   "min": 46,
+   "max": 46
   },
   {
    "map": "ROUTE9",
@@ -9110,8 +9512,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9119,8 +9521,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9128,8 +9530,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9137,8 +9539,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9146,8 +9548,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9155,8 +9557,8 @@
    "method": "old_rod",
    "species": "GOLDEEN",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE9",
@@ -9164,8 +9566,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE9",
@@ -9173,8 +9575,8 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 40,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE9",
@@ -9182,8 +9584,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 45,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE9",
@@ -9200,8 +9602,8 @@
    "method": "super_rod",
    "species": "GOLDEEN",
    "rate": 15,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE9",
@@ -9209,8 +9611,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 30,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9218,8 +9620,8 @@
    "method": "grass",
    "species": "VENOMOTH",
    "rate": 11,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE9",
@@ -9227,8 +9629,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 10,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE10",
@@ -9236,8 +9638,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 20,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE10",
@@ -9245,8 +9647,8 @@
    "method": "grass",
    "species": "VOLTORB",
    "rate": 30,
-   "min": 37,
-   "max": 37
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9254,8 +9656,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 20,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE10",
@@ -9272,8 +9674,8 @@
    "method": "grass",
    "species": "ELECTRIKE",
    "rate": 5,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE10",
@@ -9299,8 +9701,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 99,
-   "min": 10,
-   "max": 19
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9308,8 +9710,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 1,
-   "min": 15,
-   "max": 19
+   "min": 46,
+   "max": 46
   },
   {
    "map": "ROUTE10",
@@ -9317,8 +9719,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9326,8 +9728,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9335,8 +9737,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9344,8 +9746,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9353,8 +9755,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9362,8 +9764,8 @@
    "method": "old_rod",
    "species": "GOLDEEN",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE10",
@@ -9371,8 +9773,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE10",
@@ -9380,8 +9782,8 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 40,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE10",
@@ -9389,8 +9791,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 45,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE10",
@@ -9407,8 +9809,8 @@
    "method": "super_rod",
    "species": "GOLDEEN",
    "rate": 15,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE10",
@@ -9416,8 +9818,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 20,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE10",
@@ -9434,8 +9836,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 9,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROCK_TUNNEL_B1F",
@@ -9605,8 +10007,8 @@
    "method": "grass",
    "species": "HOPPIP",
    "rate": 21,
-   "min": 14,
-   "max": 16
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9614,8 +10016,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 30,
-   "min": 13,
-   "max": 16
+   "min": 44,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9623,8 +10025,8 @@
    "method": "grass",
    "species": "MAGNEMITE",
    "rate": 16,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE11",
@@ -9632,8 +10034,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 14,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9641,8 +10043,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 14,
-   "min": 14,
-   "max": 16
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9650,8 +10052,8 @@
    "method": "grass",
    "species": "SLAKOTH",
    "rate": 5,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9659,8 +10061,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE11",
@@ -9668,8 +10070,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE11",
@@ -9677,8 +10079,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE11",
@@ -9686,8 +10088,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE11",
@@ -9695,8 +10097,8 @@
    "method": "grass",
    "species": "DROWZEE",
    "rate": 30,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE11",
@@ -9704,8 +10106,8 @@
    "method": "grass",
    "species": "MEOWTH",
    "rate": 30,
-   "min": 13,
-   "max": 13
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE11",
@@ -9713,8 +10115,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 4,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE11",
@@ -9722,8 +10124,8 @@
    "method": "grass",
    "species": "HYPNO",
    "rate": 2,
-   "min": 16,
-   "max": 16
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9731,8 +10133,8 @@
    "method": "grass",
    "species": "NIDORINO",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9740,8 +10142,8 @@
    "method": "grass",
    "species": "NIDORINA",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9749,8 +10151,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9758,8 +10160,8 @@
    "method": "grass",
    "species": "HOPPIP",
    "rate": 18,
-   "min": 25,
-   "max": 27
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9767,8 +10169,8 @@
    "method": "grass",
    "species": "SEEDOT",
    "rate": 5,
-   "min": 23,
-   "max": 27
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9776,8 +10178,8 @@
    "method": "grass",
    "species": "CHANSEY",
    "rate": 2,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9785,8 +10187,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 95,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9794,8 +10196,8 @@
    "method": "surf",
    "species": "CARVANHA",
    "rate": 10,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9803,8 +10205,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9812,8 +10214,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9821,8 +10223,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9830,8 +10232,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9839,8 +10241,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9848,8 +10250,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE12",
@@ -9857,8 +10259,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE12",
@@ -9866,8 +10268,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE12",
@@ -9875,8 +10277,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE12",
@@ -9884,8 +10286,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE12",
@@ -9920,8 +10322,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE12",
@@ -9929,8 +10331,8 @@
    "method": "grass",
    "species": "QUAGSIRE",
    "rate": 34,
-   "min": 23,
-   "max": 25
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9938,8 +10340,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE12",
@@ -9947,8 +10349,8 @@
    "method": "grass",
    "species": "VENOMOTH",
    "rate": 14,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -9956,8 +10358,8 @@
    "method": "grass",
    "species": "NIDORINO",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -9965,8 +10367,8 @@
    "method": "grass",
    "species": "NIDORINA",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -9974,8 +10376,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -9983,8 +10385,8 @@
    "method": "grass",
    "species": "HOPPIP",
    "rate": 18,
-   "min": 25,
-   "max": 27
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -9992,8 +10394,8 @@
    "method": "grass",
    "species": "SEEDOT",
    "rate": 5,
-   "min": 23,
-   "max": 27
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -10001,8 +10403,8 @@
    "method": "grass",
    "species": "CHANSEY",
    "rate": 2,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -10010,8 +10412,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 90,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -10019,8 +10421,8 @@
    "method": "surf",
    "species": "QUAGSIRE",
    "rate": 10,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -10028,8 +10430,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10037,8 +10439,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10046,8 +10448,8 @@
    "method": "headbutt",
    "species": "SEEDOT",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10055,8 +10457,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10064,8 +10466,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10073,8 +10475,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE13",
@@ -10082,8 +10484,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE13",
@@ -10091,8 +10493,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE13",
@@ -10100,8 +10502,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE13",
@@ -10109,8 +10511,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE13",
@@ -10145,8 +10547,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE13",
@@ -10154,8 +10556,8 @@
    "method": "grass",
    "species": "QUAGSIRE",
    "rate": 34,
-   "min": 23,
-   "max": 25
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -10163,8 +10565,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE13",
@@ -10172,8 +10574,8 @@
    "method": "grass",
    "species": "VENOMOTH",
    "rate": 14,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE14",
@@ -10181,8 +10583,8 @@
    "method": "grass",
    "species": "NIDORINO",
    "rate": 30,
-   "min": 26,
-   "max": 26
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE14",
@@ -10190,8 +10592,8 @@
    "method": "grass",
    "species": "NIDORINA",
    "rate": 30,
-   "min": 26,
-   "max": 26
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE14",
@@ -10199,8 +10601,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 10,
-   "min": 28,
-   "max": 28
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10208,8 +10610,8 @@
    "method": "grass",
    "species": "HOPPIP",
    "rate": 14,
-   "min": 28,
-   "max": 28
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10217,8 +10619,8 @@
    "method": "grass",
    "species": "SHROOMISH",
    "rate": 5,
-   "min": 26,
-   "max": 28
+   "min": 41,
+   "max": 48
   },
   {
    "map": "ROUTE14",
@@ -10226,8 +10628,8 @@
    "method": "grass",
    "species": "SKIPLOOM",
    "rate": 9,
-   "min": 30,
-   "max": 30
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE14",
@@ -10235,8 +10637,8 @@
    "method": "grass",
    "species": "CHANSEY",
    "rate": 32,
-   "min": 26,
-   "max": 28
+   "min": 41,
+   "max": 48
   },
   {
    "map": "ROUTE14",
@@ -10244,8 +10646,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 90,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE14",
@@ -10253,8 +10655,8 @@
    "method": "surf",
    "species": "QUAGSIRE",
    "rate": 10,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE14",
@@ -10262,8 +10664,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10271,8 +10673,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10280,8 +10682,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE14",
@@ -10289,8 +10691,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE14",
@@ -10298,8 +10700,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE14",
@@ -10307,8 +10709,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE14",
@@ -10343,8 +10745,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 30,
-   "min": 26,
-   "max": 26
+   "min": 48,
+   "max": 50
   },
   {
    "map": "ROUTE14",
@@ -10352,8 +10754,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 28,
-   "max": 28
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10361,8 +10763,8 @@
    "method": "grass",
    "species": "VENOMOTH",
    "rate": 14,
-   "min": 28,
-   "max": 28
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE14",
@@ -10370,8 +10772,8 @@
    "method": "grass",
    "species": "QUAGSIRE",
    "rate": 4,
-   "min": 26,
-   "max": 28
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE15",
@@ -10379,8 +10781,8 @@
    "method": "grass",
    "species": "NIDORINO",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10388,8 +10790,8 @@
    "method": "grass",
    "species": "NIDORINA",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10397,8 +10799,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE15",
@@ -10406,8 +10808,8 @@
    "method": "grass",
    "species": "HOPPIP",
    "rate": 18,
-   "min": 25,
-   "max": 27
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10415,8 +10817,8 @@
    "method": "grass",
    "species": "VOLBEAT",
    "rate": 5,
-   "min": 25,
-   "max": 27
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10424,8 +10826,8 @@
    "method": "grass",
    "species": "CHANSEY",
    "rate": 2,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE15",
@@ -10433,8 +10835,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 90,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10442,8 +10844,8 @@
    "method": "surf",
    "species": "QUAGSIRE",
    "rate": 10,
-   "min": 25,
-   "max": 29
+   "min": 47,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10451,8 +10853,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE15",
@@ -10460,8 +10862,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE15",
@@ -10469,8 +10871,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE15",
@@ -10478,8 +10880,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE15",
@@ -10487,8 +10889,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE15",
@@ -10496,8 +10898,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE15",
@@ -10532,8 +10934,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 30,
-   "min": 23,
-   "max": 23
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE15",
@@ -10541,8 +10943,8 @@
    "method": "grass",
    "species": "QUAGSIRE",
    "rate": 34,
-   "min": 23,
-   "max": 25
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE15",
@@ -10550,8 +10952,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE15",
@@ -10559,8 +10961,8 @@
    "method": "grass",
    "species": "VENOMOTH",
    "rate": 14,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE15",
@@ -10568,8 +10970,8 @@
    "method": "grass",
    "species": "ILLUMISE",
    "rate": 5,
-   "min": 23,
-   "max": 25
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE16",
@@ -10577,8 +10979,8 @@
    "method": "grass",
    "species": "GRIMER",
    "rate": 78,
-   "min": 26,
-   "max": 28
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE16",
@@ -10586,8 +10988,8 @@
    "method": "grass",
    "species": "FEAROW",
    "rate": 39,
-   "min": 27,
-   "max": 29
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE16",
@@ -10595,8 +10997,8 @@
    "method": "grass",
    "species": "SLUGMA",
    "rate": 11,
-   "min": 29,
-   "max": 29
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE16",
@@ -10604,8 +11006,8 @@
    "method": "grass",
    "species": "MUK",
    "rate": 11,
-   "min": 30,
-   "max": 30
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE16",
@@ -10613,8 +11015,8 @@
    "method": "grass",
    "species": "ROSELIA",
    "rate": 5,
-   "min": 26,
-   "max": 28
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE16",
@@ -10622,8 +11024,8 @@
    "method": "grass",
    "species": "MURKROW",
    "rate": 15,
-   "min": 29,
-   "max": 29
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE16",
@@ -10631,8 +11033,8 @@
    "method": "grass",
    "species": "SHUPPET",
    "rate": 5,
-   "min": 26,
-   "max": 28
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE17",
@@ -10640,8 +11042,8 @@
    "method": "grass",
    "species": "FEAROW",
    "rate": 34,
-   "min": 30,
-   "max": 34
+   "min": 43,
+   "max": 49
   },
   {
    "map": "ROUTE17",
@@ -10649,8 +11051,8 @@
    "method": "grass",
    "species": "GRIMER",
    "rate": 74,
-   "min": 29,
-   "max": 33
+   "min": 42,
+   "max": 48
   },
   {
    "map": "ROUTE17",
@@ -10658,8 +11060,8 @@
    "method": "grass",
    "species": "MUK",
    "rate": 11,
-   "min": 33,
-   "max": 33
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE17",
@@ -10667,8 +11069,8 @@
    "method": "grass",
    "species": "HOUNDOUR",
    "rate": 11,
-   "min": 29,
-   "max": 33
+   "min": 42,
+   "max": 48
   },
   {
    "map": "ROUTE17",
@@ -10676,8 +11078,8 @@
    "method": "grass",
    "species": "GULPIN",
    "rate": 5,
-   "min": 29,
-   "max": 33
+   "min": 42,
+   "max": 48
   },
   {
    "map": "ROUTE18",
@@ -10685,8 +11087,8 @@
    "method": "grass",
    "species": "DODUO",
    "rate": 31,
-   "min": 26,
-   "max": 29
+   "min": 42,
+   "max": 48
   },
   {
    "map": "ROUTE18",
@@ -10694,8 +11096,8 @@
    "method": "grass",
    "species": "FEAROW",
    "rate": 39,
-   "min": 27,
-   "max": 29
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE18",
@@ -10703,8 +11105,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 10,
-   "min": 30,
-   "max": 30
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE18",
@@ -10712,8 +11114,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 15,
-   "min": 26,
-   "max": 30
+   "min": 43,
+   "max": 48
   },
   {
    "map": "ROUTE18",
@@ -10721,8 +11123,8 @@
    "method": "grass",
    "species": "KECLEON",
    "rate": 5,
-   "min": 26,
-   "max": 28
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE18",
@@ -10730,8 +11132,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 25,
-   "min": 27,
-   "max": 29
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE18",
@@ -10739,8 +11141,8 @@
    "method": "grass",
    "species": "HAUNTER",
    "rate": 15,
-   "min": 26,
-   "max": 29
+   "min": 40,
+   "max": 48
   },
   {
    "map": "ROUTE18",
@@ -10748,8 +11150,8 @@
    "method": "grass",
    "species": "GASTLY",
    "rate": 10,
-   "min": 27,
-   "max": 29
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE24",
@@ -10757,8 +11159,8 @@
    "method": "grass",
    "species": "CATERPIE",
    "rate": 34,
-   "min": 8,
-   "max": 10
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE24",
@@ -10766,8 +11168,8 @@
    "method": "grass",
    "species": "SUNKERN",
    "rate": 30,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE24",
@@ -10775,8 +11177,8 @@
    "method": "grass",
    "species": "ABRA",
    "rate": 14,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE24",
@@ -10784,8 +11186,8 @@
    "method": "grass",
    "species": "BELLSPROUT",
    "rate": 10,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE24",
@@ -10793,8 +11195,8 @@
    "method": "grass",
    "species": "SURSKIT",
    "rate": 5,
-   "min": 8,
-   "max": 10
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE24",
@@ -10802,8 +11204,8 @@
    "method": "grass",
    "species": "METAPOD",
    "rate": 5,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE24",
@@ -10811,8 +11213,8 @@
    "method": "grass",
    "species": "BUTTERFREE",
    "rate": 2,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE24",
@@ -10820,8 +11222,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 95,
-   "min": 10,
-   "max": 19
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE24",
@@ -10829,8 +11231,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 5,
-   "min": 15,
-   "max": 19
+   "min": 46,
+   "max": 46
   },
   {
    "map": "ROUTE24",
@@ -10838,8 +11240,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE24",
@@ -10847,8 +11249,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE24",
@@ -10856,8 +11258,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE24",
@@ -10865,8 +11267,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE24",
@@ -10874,8 +11276,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE24",
@@ -10901,8 +11303,8 @@
    "method": "grass",
    "species": "ODDISH",
    "rate": 29,
-   "min": 10,
-   "max": 12
+   "min": 41,
+   "max": 45
   },
   {
    "map": "ROUTE24",
@@ -10910,8 +11312,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 40,
-   "min": 10,
-   "max": 12
+   "min": 41,
+   "max": 45
   },
   {
    "map": "ROUTE24",
@@ -10919,8 +11321,8 @@
    "method": "grass",
    "species": "SPOINK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE24",
@@ -10928,8 +11330,8 @@
    "method": "grass",
    "species": "GLOOM",
    "rate": 2,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE25",
@@ -10937,8 +11339,8 @@
    "method": "grass",
    "species": "CATERPIE",
    "rate": 20,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -10946,8 +11348,8 @@
    "method": "grass",
    "species": "PIDGEY",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -10955,8 +11357,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 15,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE25",
@@ -10964,8 +11366,8 @@
    "method": "grass",
    "species": "METAPOD",
    "rate": 11,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE25",
@@ -10973,8 +11375,8 @@
    "method": "grass",
    "species": "BELLSPROUT",
    "rate": 11,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -10982,8 +11384,8 @@
    "method": "grass",
    "species": "SWABLU",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -10991,8 +11393,8 @@
    "method": "grass",
    "species": "BUTTERFREE",
    "rate": 8,
-   "min": 14,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE25",
@@ -11000,8 +11402,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 95,
-   "min": 10,
-   "max": 19
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11009,8 +11411,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 5,
-   "min": 15,
-   "max": 19
+   "min": 46,
+   "max": 46
   },
   {
    "map": "ROUTE25",
@@ -11018,8 +11420,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11027,8 +11429,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11036,8 +11438,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE25",
@@ -11045,8 +11447,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE25",
@@ -11054,8 +11456,8 @@
    "method": "good_rod",
    "species": "LUVDISC",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE25",
@@ -11063,8 +11465,8 @@
    "method": "super_rod",
    "species": "LUVDISC",
    "rate": 100,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE25",
@@ -11072,8 +11474,8 @@
    "method": "grass",
    "species": "ODDISH",
    "rate": 34,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11081,8 +11483,8 @@
    "method": "grass",
    "species": "HOOTHOOT",
    "rate": 20,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11090,8 +11492,8 @@
    "method": "grass",
    "species": "VENONAT",
    "rate": 20,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE25",
@@ -11099,8 +11501,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 19,
-   "min": 12,
-   "max": 14
+   "min": 43,
+   "max": 47
   },
   {
    "map": "DIGLETTS_CAVE_TUNNEL",
@@ -11108,8 +11510,8 @@
    "method": "grass",
    "species": "DIGLETT",
    "rate": 85,
-   "min": 2,
-   "max": 32
+   "min": 42,
+   "max": 49
   },
   {
    "map": "DIGLETTS_CAVE_TUNNEL",
@@ -11117,8 +11519,8 @@
    "method": "grass",
    "species": "DUGTRIO",
    "rate": 15,
-   "min": 16,
-   "max": 32
+   "min": 45,
+   "max": 49
   },
   {
    "map": "ROUTE1",
@@ -11126,8 +11528,8 @@
    "method": "grass",
    "species": "PIDGEY",
    "rate": 34,
-   "min": 2,
-   "max": 4
+   "min": 42,
+   "max": 46
   },
   {
    "map": "ROUTE1",
@@ -11135,8 +11537,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 40,
-   "min": 2,
-   "max": 3
+   "min": 42,
+   "max": 45
   },
   {
    "map": "ROUTE1",
@@ -11144,8 +11546,8 @@
    "method": "grass",
    "species": "SENTRET",
    "rate": 15,
-   "min": 2,
-   "max": 6
+   "min": 42,
+   "max": 48
   },
   {
    "map": "ROUTE1",
@@ -11153,8 +11555,8 @@
    "method": "grass",
    "species": "FURRET",
    "rate": 16,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE1",
@@ -11162,8 +11564,8 @@
    "method": "grass",
    "species": "POOCHYENA",
    "rate": 5,
-   "min": 2,
-   "max": 4
+   "min": 42,
+   "max": 46
   },
   {
    "map": "ROUTE1",
@@ -11171,8 +11573,8 @@
    "method": "surf",
    "species": "POLIWAG",
    "rate": 96,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE1",
@@ -11180,8 +11582,8 @@
    "method": "surf",
    "species": "POLIWHIRL",
    "rate": 4,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE1",
@@ -11189,8 +11591,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11198,8 +11600,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11207,8 +11609,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11216,8 +11618,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11225,8 +11627,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11234,8 +11636,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE1",
@@ -11243,8 +11645,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE1",
@@ -11252,8 +11654,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE1",
@@ -11261,8 +11663,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE1",
@@ -11288,8 +11690,8 @@
    "method": "grass",
    "species": "HOOTHOOT",
    "rate": 44,
-   "min": 2,
-   "max": 4
+   "min": 42,
+   "max": 46
   },
   {
    "map": "ROUTE1",
@@ -11297,8 +11699,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 6,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE2",
@@ -11306,8 +11708,8 @@
    "method": "grass",
    "species": "PIDGEY",
    "rate": 30,
-   "min": 3,
-   "max": 5
+   "min": 43,
+   "max": 47
   },
   {
    "map": "ROUTE2",
@@ -11315,8 +11717,8 @@
    "method": "grass",
    "species": "CATERPIE",
    "rate": 30,
-   "min": 3,
-   "max": 3
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE2",
@@ -11324,8 +11726,8 @@
    "method": "grass",
    "species": "BUTTERFREE",
    "rate": 10,
-   "min": 7,
-   "max": 7
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE2",
@@ -11333,8 +11735,8 @@
    "method": "grass",
    "species": "PIDGEOTTO",
    "rate": 11,
-   "min": 7,
-   "max": 7
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE2",
@@ -11342,8 +11744,8 @@
    "method": "grass",
    "species": "ZIGZAGOON",
    "rate": 5,
-   "min": 3,
-   "max": 5
+   "min": 43,
+   "max": 47
   },
   {
    "map": "ROUTE2",
@@ -11351,8 +11753,8 @@
    "method": "grass",
    "species": "LEDYBA",
    "rate": 10,
-   "min": 3,
-   "max": 4
+   "min": 43,
+   "max": 46
   },
   {
    "map": "ROUTE2",
@@ -11360,8 +11762,8 @@
    "method": "grass",
    "species": "LEDIAN",
    "rate": 4,
-   "min": 7,
-   "max": 7
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE2",
@@ -11369,8 +11771,8 @@
    "method": "surf",
    "species": "POLIWAG",
    "rate": 96,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE2",
@@ -11378,8 +11780,8 @@
    "method": "surf",
    "species": "POLIWHIRL",
    "rate": 4,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE2",
@@ -11387,8 +11789,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11396,8 +11798,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11405,8 +11807,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11414,8 +11816,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11423,8 +11825,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11432,8 +11834,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE2",
@@ -11441,8 +11843,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE2",
@@ -11450,8 +11852,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE2",
@@ -11459,8 +11861,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE2",
@@ -11486,8 +11888,8 @@
    "method": "grass",
    "species": "HOOTHOOT",
    "rate": 35,
-   "min": 3,
-   "max": 7
+   "min": 43,
+   "max": 49
   },
   {
    "map": "ROUTE2",
@@ -11495,8 +11897,8 @@
    "method": "grass",
    "species": "SPINARAK",
    "rate": 34,
-   "min": 3,
-   "max": 3
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE2",
@@ -11504,8 +11906,8 @@
    "method": "grass",
    "species": "NOCTOWL",
    "rate": 15,
-   "min": 4,
-   "max": 7
+   "min": 44,
+   "max": 49
   },
   {
    "map": "ROUTE2",
@@ -11513,8 +11915,8 @@
    "method": "grass",
    "species": "ARIADOS",
    "rate": 11,
-   "min": 7,
-   "max": 7
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE3",
@@ -11522,8 +11924,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 20,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE3",
@@ -11531,8 +11933,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 42,
-   "min": 5,
-   "max": 10
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE3",
@@ -11540,8 +11942,8 @@
    "method": "grass",
    "species": "JIGGLYPUFF",
    "rate": 25,
-   "min": 8,
-   "max": 10
+   "min": 41,
+   "max": 50
   },
   {
    "map": "ROUTE3",
@@ -11549,8 +11951,8 @@
    "method": "grass",
    "species": "SANDSHREW",
    "rate": 11,
-   "min": 5,
-   "max": 10
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE3",
@@ -11558,8 +11960,8 @@
    "method": "grass",
    "species": "SKITTY",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11567,8 +11969,8 @@
    "method": "grass",
    "species": "ARBOK",
    "rate": 8,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11576,8 +11978,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 24,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11585,8 +11987,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11594,8 +11996,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11603,8 +12005,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11612,8 +12014,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE3",
@@ -11621,8 +12023,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 15,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE3",
@@ -11630,8 +12032,8 @@
    "method": "grass",
    "species": "CLEFAIRY",
    "rate": 14,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "ROUTE3",
@@ -11639,8 +12041,8 @@
    "method": "grass",
    "species": "NINCADA",
    "rate": 5,
-   "min": 5,
-   "max": 10
+   "min": 45,
+   "max": 45
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11648,8 +12050,8 @@
    "method": "grass",
    "species": "GEODUDE",
    "rate": 30,
-   "min": 8,
-   "max": 10
+   "min": 48,
+   "max": 48
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11657,8 +12059,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 30,
-   "min": 6,
-   "max": 6
+   "min": 46,
+   "max": 48
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11666,8 +12068,8 @@
    "method": "grass",
    "species": "SANDSHREW",
    "rate": 10,
-   "min": 8,
-   "max": 8
+   "min": 48,
+   "max": 50
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11675,8 +12077,8 @@
    "method": "grass",
    "species": "PARAS",
    "rate": 14,
-   "min": 12,
-   "max": 12
+   "min": 43,
+   "max": 45
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11684,8 +12086,8 @@
    "method": "grass",
    "species": "CLEFAIRY",
    "rate": 21,
-   "min": 8,
-   "max": 12
+   "min": 48,
+   "max": 50
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11693,8 +12095,8 @@
    "method": "grass",
    "species": "SOLROCK",
    "rate": 5,
-   "min": 8,
-   "max": 8
+   "min": 48,
+   "max": 50
   },
   {
    "map": "MT_MOON_CAVE",
@@ -11702,8 +12104,8 @@
    "method": "grass",
    "species": "LUNATONE",
    "rate": 5,
-   "min": 8,
-   "max": 12
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE19",
@@ -11711,8 +12113,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 91,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE19",
@@ -11720,8 +12122,8 @@
    "method": "surf",
    "species": "WINGULL",
    "rate": 5,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE19",
@@ -11729,8 +12131,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE19",
@@ -11738,8 +12140,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE19",
@@ -11747,8 +12149,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE19",
@@ -11756,8 +12158,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE19",
@@ -11765,8 +12167,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE19",
@@ -11774,8 +12176,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE19",
@@ -11783,8 +12185,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE19",
@@ -11819,8 +12221,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 96,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE20",
@@ -11828,8 +12230,8 @@
    "method": "surf",
    "species": "SEEL",
    "rate": 30,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE20",
@@ -11837,8 +12239,8 @@
    "method": "surf",
    "species": "DEWGONG",
    "rate": 5,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 48
   },
   {
    "map": "ROUTE20",
@@ -11846,8 +12248,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE20",
@@ -11855,8 +12257,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE20",
@@ -11864,8 +12266,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE20",
@@ -11873,8 +12275,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE20",
@@ -11882,8 +12284,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE20",
@@ -11891,8 +12293,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE20",
@@ -11918,8 +12320,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -11927,8 +12329,8 @@
    "method": "grass",
    "species": "SLUGMA",
    "rate": 20,
-   "min": 30,
-   "max": 35
+   "min": 43,
+   "max": 50
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -11936,8 +12338,8 @@
    "method": "grass",
    "species": "KOFFING",
    "rate": 20,
-   "min": 30,
-   "max": 35
+   "min": 43,
+   "max": 50
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -11945,7 +12347,7 @@
    "method": "grass",
    "species": "GRAVELER",
    "rate": 10,
-   "min": 37,
+   "min": 41,
    "max": 41
   },
   {
@@ -11954,7 +12356,7 @@
    "method": "grass",
    "species": "WEEZING",
    "rate": 10,
-   "min": 39,
+   "min": 43,
    "max": 42
   },
   {
@@ -11963,8 +12365,8 @@
    "method": "grass",
    "species": "MAGMAR",
    "rate": 15,
-   "min": 33,
-   "max": 42
+   "min": 42,
+   "max": 46
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -11972,7 +12374,7 @@
    "method": "grass",
    "species": "MAGCARGO",
    "rate": 10,
-   "min": 36,
+   "min": 40,
    "max": 41
   },
   {
@@ -11981,7 +12383,7 @@
    "method": "grass",
    "species": "TORKOAL",
    "rate": 5,
-   "min": 37,
+   "min": 41,
    "max": 43
   },
   {
@@ -11990,8 +12392,8 @@
    "method": "grass",
    "species": "MAGBY",
    "rate": 10,
-   "min": 10,
-   "max": 20
+   "min": 41,
+   "max": 44
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -11999,8 +12401,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 91,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12008,8 +12410,8 @@
    "method": "surf",
    "species": "WAILMER",
    "rate": 5,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12017,8 +12419,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12026,8 +12428,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12035,8 +12437,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12044,8 +12446,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12053,8 +12455,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12062,8 +12464,8 @@
    "method": "good_rod",
    "species": "CHINCHOU",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12071,8 +12473,8 @@
    "method": "super_rod",
    "species": "SHELLDER",
    "rate": 55,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "CINNABAR_ISLAND",
@@ -12107,8 +12509,8 @@
    "method": "grass",
    "species": "MISDREAVUS",
    "rate": 10,
-   "min": 10,
-   "max": 20
+   "min": 41,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12116,8 +12518,8 @@
    "method": "grass",
    "species": "TANGELA",
    "rate": 56,
-   "min": 28,
-   "max": 35
+   "min": 41,
+   "max": 50
   },
   {
    "map": "ROUTE21",
@@ -12125,8 +12527,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 30,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "ROUTE21",
@@ -12134,8 +12536,8 @@
    "method": "grass",
    "species": "RATICATE",
    "rate": 14,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12143,8 +12545,8 @@
    "method": "grass",
    "species": "MR_MIME",
    "rate": 26,
-   "min": 28,
-   "max": 30
+   "min": 41,
+   "max": 45
   },
   {
    "map": "ROUTE21",
@@ -12152,8 +12554,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 96,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "ROUTE21",
@@ -12161,8 +12563,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "ROUTE21",
@@ -12170,8 +12572,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE21",
@@ -12179,8 +12581,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE21",
@@ -12188,8 +12590,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12197,8 +12599,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12206,8 +12608,8 @@
    "method": "good_rod",
    "species": "CORPHISH",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12215,8 +12617,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE21",
@@ -12233,8 +12635,8 @@
    "method": "grass",
    "species": "SPEAROW",
    "rate": 35,
-   "min": 3,
-   "max": 7
+   "min": 43,
+   "max": 49
   },
   {
    "map": "ROUTE22",
@@ -12242,8 +12644,8 @@
    "method": "grass",
    "species": "RATTATA",
    "rate": 85,
-   "min": 3,
-   "max": 7
+   "min": 43,
+   "max": 49
   },
   {
    "map": "ROUTE22",
@@ -12251,8 +12653,8 @@
    "method": "grass",
    "species": "DODUO",
    "rate": 14,
-   "min": 4,
-   "max": 4
+   "min": 44,
+   "max": 46
   },
   {
    "map": "ROUTE22",
@@ -12260,8 +12662,8 @@
    "method": "grass",
    "species": "PONYTA",
    "rate": 11,
-   "min": 4,
-   "max": 6
+   "min": 44,
+   "max": 48
   },
   {
    "map": "ROUTE22",
@@ -12269,8 +12671,8 @@
    "method": "grass",
    "species": "TAILLOW",
    "rate": 5,
-   "min": 3,
-   "max": 7
+   "min": 43,
+   "max": 49
   },
   {
    "map": "ROUTE22",
@@ -12278,8 +12680,8 @@
    "method": "surf",
    "species": "POLIWAG",
    "rate": 96,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "ROUTE22",
@@ -12287,8 +12689,8 @@
    "method": "surf",
    "species": "POLIWHIRL",
    "rate": 4,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "ROUTE22",
@@ -12296,8 +12698,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE22",
@@ -12305,8 +12707,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "ROUTE22",
@@ -12314,8 +12716,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE22",
@@ -12323,8 +12725,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "ROUTE22",
@@ -12332,8 +12734,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "ROUTE22",
@@ -12359,8 +12761,8 @@
    "method": "grass",
    "species": "POLIWAG",
    "rate": 10,
-   "min": 3,
-   "max": 4
+   "min": 43,
+   "max": 46
   },
   {
    "map": "ROUTE28",
@@ -13574,8 +13976,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 96,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "VERMILION_CITY",
@@ -13583,8 +13985,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "VERMILION_CITY",
@@ -13592,8 +13994,8 @@
    "method": "rock_smash",
    "species": "GEODUDE",
    "rate": 95,
-   "min": 20,
-   "max": 22
+   "min": 42,
+   "max": 46
   },
   {
    "map": "VERMILION_CITY",
@@ -13601,8 +14003,8 @@
    "method": "rock_smash",
    "species": "SHUCKLE",
    "rate": 5,
-   "min": 20,
-   "max": 22
+   "min": 42,
+   "max": 46
   },
   {
    "map": "VERMILION_CITY",
@@ -13610,8 +14012,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VERMILION_CITY",
@@ -13619,8 +14021,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VERMILION_CITY",
@@ -13628,8 +14030,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY",
@@ -13637,8 +14039,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY",
@@ -13646,8 +14048,8 @@
    "method": "good_rod",
    "species": "CHINCHOU",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY",
@@ -13655,8 +14057,8 @@
    "method": "super_rod",
    "species": "SHELLDER",
    "rate": 55,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY",
@@ -13691,8 +14093,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 96,
-   "min": 30,
-   "max": 39
+   "min": 43,
+   "max": 45
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13700,8 +14102,8 @@
    "method": "surf",
    "species": "TENTACRUEL",
    "rate": 4,
-   "min": 35,
-   "max": 39
+   "min": 48,
+   "max": 48
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13709,8 +14111,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13718,8 +14120,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13727,8 +14129,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13736,8 +14138,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13745,8 +14147,8 @@
    "method": "good_rod",
    "species": "CHINCHOU",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13754,8 +14156,8 @@
    "method": "super_rod",
    "species": "SHELLDER",
    "rate": 55,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "VERMILION_CITY_PORT_OUTSIDE",
@@ -13790,8 +14192,8 @@
    "method": "surf",
    "species": "GOLDEEN",
    "rate": 96,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "CERULEAN_CITY",
@@ -13799,8 +14201,8 @@
    "method": "surf",
    "species": "SEAKING",
    "rate": 4,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "CERULEAN_CITY",
@@ -13808,8 +14210,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13817,8 +14219,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13826,8 +14228,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13835,8 +14237,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13844,8 +14246,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13853,8 +14255,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CERULEAN_CITY",
@@ -13862,8 +14264,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "CERULEAN_CITY",
@@ -13871,8 +14273,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "CERULEAN_CITY",
@@ -13880,8 +14282,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 44,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "CERULEAN_CITY",
@@ -13907,8 +14309,8 @@
    "method": "surf",
    "species": "GRIMER",
    "rate": 99,
-   "min": 15,
-   "max": 24
+   "min": 46,
+   "max": 48
   },
   {
    "map": "CELADON_CITY",
@@ -13916,8 +14318,8 @@
    "method": "surf",
    "species": "MUK",
    "rate": 1,
-   "min": 15,
-   "max": 19
+   "min": 46,
+   "max": 46
   },
   {
    "map": "CELADON_CITY",
@@ -13925,8 +14327,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CELADON_CITY",
@@ -13934,8 +14336,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CELADON_CITY",
@@ -13943,8 +14345,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CELADON_CITY",
@@ -13952,8 +14354,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "CELADON_CITY",
@@ -13961,8 +14363,8 @@
    "method": "old_rod",
    "species": "GRIMER",
    "rate": 100,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "CELADON_CITY",
@@ -13970,8 +14372,8 @@
    "method": "good_rod",
    "species": "GRIMER",
    "rate": 100,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "CELADON_CITY",
@@ -13979,8 +14381,8 @@
    "method": "super_rod",
    "species": "GRIMER",
    "rate": 100,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY",
@@ -13988,8 +14390,8 @@
    "method": "surf",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 10,
-   "max": 24
+   "min": 41,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY",
@@ -13997,8 +14399,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14006,8 +14408,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14015,8 +14417,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14024,8 +14426,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14033,8 +14435,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14042,8 +14444,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14051,8 +14453,8 @@
    "method": "good_rod",
    "species": "GYARADOS",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY",
@@ -14078,8 +14480,8 @@
    "method": "surf",
    "species": "POLIWAG",
    "rate": 96,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14087,8 +14489,8 @@
    "method": "surf",
    "species": "POLIWHIRL",
    "rate": 4,
-   "min": 10,
-   "max": 14
+   "min": 41,
+   "max": 47
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14096,8 +14498,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14105,8 +14507,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14114,8 +14516,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14123,8 +14525,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14132,8 +14534,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14141,8 +14543,8 @@
    "method": "old_rod",
    "species": "POLIWAG",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14150,8 +14552,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 80,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14159,8 +14561,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "VIRIDIAN_CITY",
@@ -14195,8 +14597,8 @@
    "method": "grass",
    "species": "CATERPIE",
    "rate": 20,
-   "min": 5,
-   "max": 10
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14204,8 +14606,8 @@
    "method": "grass",
    "species": "WEEDLE",
    "rate": 20,
-   "min": 5,
-   "max": 13
+   "min": 45,
+   "max": 46
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14213,8 +14615,8 @@
    "method": "grass",
    "species": "KAKUNA",
    "rate": 10,
-   "min": 5,
-   "max": 13
+   "min": 45,
+   "max": 46
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14222,8 +14624,8 @@
    "method": "grass",
    "species": "METAPOD",
    "rate": 10,
-   "min": 5,
-   "max": 11
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14231,8 +14633,8 @@
    "method": "grass",
    "species": "ODDISH",
    "rate": 10,
-   "min": 5,
-   "max": 11
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14240,8 +14642,8 @@
    "method": "grass",
    "species": "PARAS",
    "rate": 10,
-   "min": 5,
-   "max": 13
+   "min": 45,
+   "max": 46
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14249,8 +14651,8 @@
    "method": "grass",
    "species": "PIKACHU",
    "rate": 5,
-   "min": 5,
-   "max": 10
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14258,8 +14660,8 @@
    "method": "grass",
    "species": "WURMPLE",
    "rate": 5,
-   "min": 5,
-   "max": 11
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14267,8 +14669,8 @@
    "method": "grass",
    "species": "BUTTERFREE",
    "rate": 5,
-   "min": 5,
-   "max": 11
+   "min": 45,
+   "max": 45
   },
   {
    "map": "VIRIDIAN_FOREST",
@@ -14276,8 +14678,8 @@
    "method": "grass",
    "species": "BEEDRILL",
    "rate": 5,
-   "min": 5,
-   "max": 11
+   "min": 45,
+   "max": 45
   },
   {
    "map": "SEAFOAM_ISLANDS_1F",
@@ -14285,8 +14687,8 @@
    "method": "grass",
    "species": "SEEL",
    "rate": 20,
-   "min": 30,
-   "max": 32
+   "min": 43,
+   "max": 47
   },
   {
    "map": "SEAFOAM_ISLANDS_1F",
@@ -14303,8 +14705,8 @@
    "method": "grass",
    "species": "JYNX",
    "rate": 20,
-   "min": 35,
-   "max": 42
+   "min": 40,
+   "max": 48
   },
   {
    "map": "SEAFOAM_ISLANDS_1F",
@@ -14328,7 +14730,7 @@
    "map": "SEAFOAM_ISLANDS_1F",
    "time": "any",
    "method": "grass",
-   "species": "SPHEAL",
+   "species": "SNORUNT",
    "rate": 5,
    "min": 40,
    "max": 44
@@ -14339,8 +14741,8 @@
    "method": "grass",
    "species": "SMOOCHUM",
    "rate": 10,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "MT_SILVER_2F",
@@ -14535,10 +14937,10 @@
    "map": "MT_SILVER_SNOW",
    "time": "any",
    "method": "grass",
-   "species": "MACHOKE",
+   "species": "ANNIHILAPE",
    "rate": 10,
-   "min": 61,
-   "max": 69
+   "min": 68,
+   "max": 68
   },
   {
    "map": "MT_SILVER_SNOW",
@@ -14551,9 +14953,9 @@
   },
   {
    "map": "MT_SILVER_SNOW",
-   "time": "day",
+   "time": "any",
    "method": "grass",
-   "species": "MISMAGIUS",
+   "species": "MACHOKE",
    "rate": 10,
    "min": 61,
    "max": 69
@@ -14593,15 +14995,6 @@
    "rate": 5,
    "min": 61,
    "max": 69
-  },
-  {
-   "map": "MT_SILVER_SNOW",
-   "time": "night",
-   "method": "grass",
-   "species": "ANNIHILAPE",
-   "rate": 10,
-   "min": 68,
-   "max": 68
   },
   {
    "map": "MT_SILVER_3F",
@@ -14699,8 +15092,8 @@
    "method": "grass",
    "species": "SEEL",
    "rate": 20,
-   "min": 30,
-   "max": 32
+   "min": 43,
+   "max": 47
   },
   {
    "map": "SEAFOAM_ISLANDS_B1F",
@@ -14717,8 +15110,8 @@
    "method": "grass",
    "species": "JYNX",
    "rate": 20,
-   "min": 35,
-   "max": 42
+   "min": 40,
+   "max": 48
   },
   {
    "map": "SEAFOAM_ISLANDS_B1F",
@@ -14742,7 +15135,7 @@
    "map": "SEAFOAM_ISLANDS_B1F",
    "time": "any",
    "method": "grass",
-   "species": "SNORUNT",
+   "species": "SPHEAL",
    "rate": 5,
    "min": 40,
    "max": 42
@@ -14753,8 +15146,8 @@
    "method": "grass",
    "species": "SMOOCHUM",
    "rate": 10,
-   "min": 5,
-   "max": 14
+   "min": 45,
+   "max": 47
   },
   {
    "map": "CERULEAN_CAVE_1F",
@@ -14879,7 +15272,7 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 1,
+   "min": 41,
    "max": 60
   },
   {
@@ -14888,7 +15281,7 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 60,
-   "min": 30,
+   "min": 43,
    "max": 50
   },
   {
@@ -14897,7 +15290,7 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 20,
-   "min": 30,
+   "min": 43,
    "max": 50
   },
   {
@@ -14906,7 +15299,7 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 30,
+   "min": 43,
    "max": 60
   },
   {
@@ -14942,7 +15335,7 @@
    "method": "super_rod",
    "species": "PSYDUCK",
    "rate": 5,
-   "min": 30,
+   "min": 43,
    "max": 50
   },
   {
@@ -15086,8 +15479,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15095,8 +15488,8 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 60,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15104,8 +15497,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 15,
-   "max": 25
+   "min": 46,
+   "max": 49
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15113,8 +15506,8 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 20,
-   "min": 15,
-   "max": 15
+   "min": 46,
+   "max": 48
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15122,8 +15515,8 @@
    "method": "super_rod",
    "species": "POLIWAG",
    "rate": 40,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15131,8 +15524,8 @@
    "method": "super_rod",
    "species": "POLIWHIRL",
    "rate": 40,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15140,8 +15533,8 @@
    "method": "super_rod",
    "species": "GYARADOS",
    "rate": 15,
-   "min": 25,
-   "max": 25
+   "min": 47,
+   "max": 49
   },
   {
    "map": "CERULEAN_CAVE_B1F",
@@ -15149,8 +15542,8 @@
    "method": "super_rod",
    "species": "PSYDUCK",
    "rate": 5,
-   "min": 35,
-   "max": 35
+   "min": 48,
+   "max": 50
   },
   {
    "map": "CERULEAN_CAVE_B2F",
@@ -15275,7 +15668,7 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 5,
+   "min": 45,
    "max": 60
   },
   {
@@ -15284,7 +15677,7 @@
    "method": "good_rod",
    "species": "POLIWAG",
    "rate": 60,
-   "min": 5,
+   "min": 45,
    "max": 40
   },
   {
@@ -15293,7 +15686,7 @@
    "method": "good_rod",
    "species": "GOLDEEN",
    "rate": 20,
-   "min": 5,
+   "min": 45,
    "max": 40
   },
   {
@@ -15302,7 +15695,7 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 20,
-   "min": 5,
+   "min": 45,
    "max": 60
   },
   {
@@ -15311,7 +15704,7 @@
    "method": "super_rod",
    "species": "POLIWAG",
    "rate": 40,
-   "min": 5,
+   "min": 45,
    "max": 40
   },
   {
@@ -15320,7 +15713,7 @@
    "method": "super_rod",
    "species": "POLIWHIRL",
    "rate": 40,
-   "min": 5,
+   "min": 45,
    "max": 50
   },
   {
@@ -15354,127 +15747,577 @@
    "map": "TIN_TOWER_3F",
    "time": "any",
    "method": "grass",
-   "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "species": "AIPOM",
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_3F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "RATTATA",
+   "rate": 20,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "RATICATE",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "NOCTOWL",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "FURRET",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_3F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "AIPOM",
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_4F",
    "time": "any",
    "method": "grass",
    "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_4F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "RATICATE",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "NOCTOWL",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "FURRET",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_4F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "AIPOM",
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_5F",
    "time": "any",
    "method": "grass",
    "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_5F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "RATICATE",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "NOCTOWL",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "FURRET",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_5F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "AIPOM",
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_6F",
    "time": "any",
    "method": "grass",
    "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_6F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "RATICATE",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "NOCTOWL",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "FURRET",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_6F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "AIPOM",
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_7F",
    "time": "any",
    "method": "grass",
    "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "rate": 20,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_7F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "RATICATE",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "NOCTOWL",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "FURRET",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_7F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_8F",
    "time": "any",
    "method": "grass",
-   "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "species": "GASTLY",
+   "rate": 40,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_8F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "NOCTOWL",
+   "rate": 20,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_8F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_8F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 15,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_8F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_8F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_8F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_9F",
    "time": "any",
    "method": "grass",
-   "species": "RATTATA",
-   "rate": 65,
-   "min": 3,
-   "max": 5
+   "species": "GASTLY",
+   "rate": 40,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "TIN_TOWER_9F",
    "time": "any",
    "method": "grass",
-   "species": "GASTLY",
-   "rate": 35,
-   "min": 4,
-   "max": 6
+   "species": "NOCTOWL",
+   "rate": 20,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_9F",
+   "time": "any",
+   "method": "grass",
+   "species": "AMBIPOM",
+   "rate": 10,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_9F",
+   "time": "any",
+   "method": "grass",
+   "species": "FEAROW",
+   "rate": 15,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_9F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISMAGIUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_9F",
+   "time": "any",
+   "method": "grass",
+   "species": "HAUNTER",
+   "rate": 5,
+   "min": 35,
+   "max": 45
+  },
+  {
+   "map": "TIN_TOWER_9F",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 35,
+   "max": 45
   },
   {
    "map": "NATIONAL_PARK_BUG_CONTEST",
@@ -15570,7 +16413,7 @@
    "map": "SAFARI_ZONE_TOP_MID",
    "time": "any",
    "method": "grass",
-   "species": "MISDREAVUS",
+   "species": "PARAS",
    "rate": 20,
    "min": 19,
    "max": 26
@@ -15588,25 +16431,7 @@
    "map": "SAFARI_ZONE_TOP_MID",
    "time": "any",
    "method": "grass",
-   "species": "PIDGEOTTO",
-   "rate": 20,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_TOP_MID",
-   "time": "any",
-   "method": "grass",
-   "species": "WEEPINBELL",
-   "rate": 20,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_TOP_MID",
-   "time": "any",
-   "method": "grass",
-   "species": "MURKROW",
+   "species": "GIRAFARIG",
    "rate": 10,
    "min": 19,
    "max": 26
@@ -15615,7 +16440,52 @@
    "map": "SAFARI_ZONE_TOP_MID",
    "time": "any",
    "method": "grass",
-   "species": "ARBOK",
+   "species": "PIDGEOTTO",
+   "rate": 10,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_MID",
+   "time": "any",
+   "method": "grass",
+   "species": "ABRA",
+   "rate": 10,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_MID",
+   "time": "any",
+   "method": "grass",
+   "species": "HOOTHOOT",
+   "rate": 10,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_MID",
+   "time": "any",
+   "method": "grass",
+   "species": "MURKROW",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_MID",
+   "time": "any",
+   "method": "grass",
+   "species": "EEVEE",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_MID",
+   "time": "any",
+   "method": "grass",
+   "species": "TANGELA",
    "rate": 5,
    "min": 19,
    "max": 26
@@ -15777,7 +16647,7 @@
    "map": "SAFARI_ZONE_LOW_MID",
    "time": "any",
    "method": "grass",
-   "species": "NIDORINO",
+   "species": "SKARMORY",
    "rate": 5,
    "min": 19,
    "max": 26
@@ -15786,8 +16656,8 @@
    "map": "SAFARI_ZONE_LOW_MID",
    "time": "any",
    "method": "grass",
-   "species": "NIDORINA",
-   "rate": 5,
+   "species": "TEDDIURSA",
+   "rate": 10,
    "min": 19,
    "max": 26
   },
@@ -15795,16 +16665,7 @@
    "map": "SAFARI_ZONE_LOW_MID",
    "time": "any",
    "method": "grass",
-   "species": "MACHOP",
-   "rate": 5,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_LOW_MID",
-   "time": "any",
-   "method": "grass",
-   "species": "ONIX",
+   "species": "AIPOM",
    "rate": 5,
    "min": 19,
    "max": 26
@@ -15931,7 +16792,7 @@
    "time": "any",
    "method": "grass",
    "species": "GLIGAR",
-   "rate": 19,
+   "rate": 10,
    "min": 19,
    "max": 26
   },
@@ -15957,7 +16818,7 @@
    "map": "SAFARI_ZONE_LOW_LEFT",
    "time": "any",
    "method": "grass",
-   "species": "KANGASKHAN",
+   "species": "PHANPY",
    "rate": 5,
    "min": 19,
    "max": 26
@@ -15967,7 +16828,16 @@
    "time": "any",
    "method": "grass",
    "species": "LARVITAR",
-   "rate": 1,
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_LEFT",
+   "time": "any",
+   "method": "grass",
+   "species": "ONIX",
+   "rate": 5,
    "min": 19,
    "max": 26
   },
@@ -15975,7 +16845,7 @@
    "map": "SAFARI_ZONE_TOP_LEFT",
    "time": "any",
    "method": "grass",
-   "species": "EKANS",
+   "species": "MILTANK",
    "rate": 20,
    "min": 19,
    "max": 26
@@ -15984,7 +16854,7 @@
    "map": "SAFARI_ZONE_TOP_LEFT",
    "time": "any",
    "method": "grass",
-   "species": "PONYTA",
+   "species": "DODUO",
    "rate": 20,
    "min": 19,
    "max": 26
@@ -15994,7 +16864,7 @@
    "time": "any",
    "method": "grass",
    "species": "YANMA",
-   "rate": 20,
+   "rate": 10,
    "min": 19,
    "max": 26
   },
@@ -16003,7 +16873,7 @@
    "time": "any",
    "method": "grass",
    "species": "SCYTHER",
-   "rate": 15,
+   "rate": 10,
    "min": 19,
    "max": 26
   },
@@ -16012,7 +16882,7 @@
    "time": "any",
    "method": "grass",
    "species": "PINSIR",
-   "rate": 15,
+   "rate": 10,
    "min": 19,
    "max": 26
   },
@@ -16026,76 +16896,139 @@
    "max": 26
   },
   {
+   "map": "SAFARI_ZONE_TOP_LEFT",
+   "time": "any",
+   "method": "grass",
+   "species": "PINECO",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_LEFT",
+   "time": "any",
+   "method": "grass",
+   "species": "HERACROSS",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_LEFT",
+   "time": "any",
+   "method": "grass",
+   "species": "CHANSEY",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_LEFT",
+   "time": "any",
+   "method": "grass",
+   "species": "DITTO",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
    "map": "SAFARI_ZONE_LOW_RIGHT",
    "time": "any",
    "method": "grass",
    "species": "WOOPER",
-   "rate": 44,
-   "min": 19,
-   "max": 26
+   "rate": 40,
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "QUAGSIRE",
-   "rate": 20,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_LOW_RIGHT",
-   "time": "any",
-   "method": "grass",
-   "species": "GOLDUCK",
-   "rate": 20,
-   "min": 19,
-   "max": 26
+   "species": "PUPITAR",
+   "rate": 10,
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
    "time": "any",
    "method": "grass",
    "species": "DRATINI",
-   "rate": 10,
-   "min": 19,
-   "max": 26
+   "rate": 15,
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "LARVITAR",
-   "rate": 6,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_LOW_RIGHT",
-   "time": "any",
-   "method": "surf",
-   "species": "POLIWAG",
-   "rate": 60,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_LOW_RIGHT",
-   "time": "any",
-   "method": "surf",
-   "species": "REMORAID",
-   "rate": 30,
-   "min": 19,
-   "max": 26
-  },
-  {
-   "map": "SAFARI_ZONE_LOW_RIGHT",
-   "time": "any",
-   "method": "surf",
-   "species": "POLIWHIRL",
+   "species": "DRAGONAIR",
    "rate": 10,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "grass",
+   "species": "DUNSPARCE",
+   "rate": 14,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "grass",
+   "species": "PILOSWINE",
+   "rate": 5,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "grass",
+   "species": "SNEASEL",
+   "rate": 5,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "grass",
+   "species": "DUDUNSPARCE_THREE_SEGMENT",
+   "rate": 1,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "surf",
+   "species": "WOOPER",
+   "rate": 60,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "surf",
+   "species": "GOLDUCK",
+   "rate": 35,
+   "min": 35,
+   "max": 40
+  },
+  {
+   "map": "SAFARI_ZONE_LOW_RIGHT",
+   "time": "any",
+   "method": "surf",
+   "species": "QUAGSIRE",
+   "rate": 5,
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
@@ -16103,8 +17036,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
@@ -16112,8 +17045,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
@@ -16121,8 +17054,8 @@
    "method": "good_rod",
    "species": "DRATINI",
    "rate": 40,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
@@ -16130,8 +17063,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_LOW_RIGHT",
@@ -16139,8 +17072,8 @@
    "method": "super_rod",
    "species": "DRAGONAIR",
    "rate": 20,
-   "min": 19,
-   "max": 26
+   "min": 35,
+   "max": 40
   },
   {
    "map": "SAFARI_ZONE_TOP_RIGHT",
@@ -16155,8 +17088,8 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "RATTATA",
-   "rate": 30,
+   "species": "PSYDUCK",
+   "rate": 25,
    "min": 19,
    "max": 26
   },
@@ -16164,8 +17097,8 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "RATICATE",
-   "rate": 10,
+   "species": "WOOPER",
+   "rate": 20,
    "min": 19,
    "max": 26
   },
@@ -16173,7 +17106,7 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "TAUROS",
+   "species": "SKIPLOOM",
    "rate": 10,
    "min": 19,
    "max": 26
@@ -16191,8 +17124,8 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "grass",
-   "species": "PSYDUCK",
-   "rate": 10,
+   "species": "SHUCKLE",
+   "rate": 5,
    "min": 19,
    "max": 26
   },
@@ -16218,7 +17151,7 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "surf",
-   "species": "GYARADOS",
+   "species": "STARYU",
    "rate": 30,
    "min": 19,
    "max": 26
@@ -16227,8 +17160,17 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "surf",
-   "species": "SEADRA",
-   "rate": 10,
+   "species": "CORSOLA",
+   "rate": 5,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_RIGHT",
+   "time": "any",
+   "method": "surf",
+   "species": "DRATINI",
+   "rate": 5,
    "min": 19,
    "max": 26
   },
@@ -16245,7 +17187,7 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "good_rod",
-   "species": "MAGIKARP",
+   "species": "QWILFISH",
    "rate": 60,
    "min": 19,
    "max": 26
@@ -16254,7 +17196,7 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "good_rod",
-   "species": "HORSEA",
+   "species": "CHINCHOU",
    "rate": 20,
    "min": 19,
    "max": 26
@@ -16263,7 +17205,7 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "good_rod",
-   "species": "KRABBY",
+   "species": "SHELLDER",
    "rate": 20,
    "min": 19,
    "max": 26
@@ -16272,8 +17214,8 @@
    "map": "SAFARI_ZONE_TOP_RIGHT",
    "time": "any",
    "method": "super_rod",
-   "species": "SEADRA",
-   "rate": 60,
+   "species": "QWILFISH",
+   "rate": 40,
    "min": 19,
    "max": 26
   },
@@ -16283,6 +17225,24 @@
    "method": "super_rod",
    "species": "KINGLER",
    "rate": 40,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_RIGHT",
+   "time": "any",
+   "method": "super_rod",
+   "species": "SHELLDER",
+   "rate": 15,
+   "min": 19,
+   "max": 26
+  },
+  {
+   "map": "SAFARI_ZONE_TOP_RIGHT",
+   "time": "any",
+   "method": "super_rod",
+   "species": "CHINCHOU",
+   "rate": 5,
    "min": 19,
    "max": 26
   },
@@ -16319,8 +17279,8 @@
    "method": "grass",
    "species": "LOTAD",
    "rate": 20,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16328,8 +17288,8 @@
    "method": "grass",
    "species": "CACNEA",
    "rate": 20,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16337,8 +17297,8 @@
    "method": "grass",
    "species": "MAKUHITA",
    "rate": 20,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16346,8 +17306,8 @@
    "method": "grass",
    "species": "LOMBRE",
    "rate": 10,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16355,8 +17315,8 @@
    "method": "grass",
    "species": "TRAPINCH",
    "rate": 20,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16364,8 +17324,8 @@
    "method": "grass",
    "species": "BELDUM",
    "rate": 5,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16373,8 +17333,8 @@
    "method": "grass",
    "species": "VIBRAVA",
    "rate": 5,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16382,8 +17342,8 @@
    "method": "surf",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16391,8 +17351,8 @@
    "method": "surf",
    "species": "TENTACOOL",
    "rate": 40,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16400,8 +17360,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16409,8 +17369,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16418,8 +17378,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16427,8 +17387,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16436,8 +17396,8 @@
    "method": "good_rod",
    "species": "QUAGSIRE",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16445,8 +17405,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
@@ -16481,8 +17441,8 @@
    "method": "grass",
    "species": "WHISMUR",
    "rate": 40,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16490,8 +17450,8 @@
    "method": "grass",
    "species": "NOSEPASS",
    "rate": 30,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16499,8 +17459,8 @@
    "method": "grass",
    "species": "GEODUDE",
    "rate": 15,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16508,8 +17468,8 @@
    "method": "grass",
    "species": "BAGON",
    "rate": 5,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16517,8 +17477,8 @@
    "method": "grass",
    "species": "ZUBAT",
    "rate": 10,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16526,8 +17486,8 @@
    "method": "surf",
    "species": "RELICANTH",
    "rate": 60,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16535,8 +17495,8 @@
    "method": "surf",
    "species": "WOOPER",
    "rate": 30,
-   "min": 10,
-   "max": 30
+   "min": 41,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16544,8 +17504,8 @@
    "method": "surf",
    "species": "QUAGSIRE",
    "rate": 10,
-   "min": 10,
-   "max": 30
+   "min": 41,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16553,8 +17513,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16562,8 +17522,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16571,8 +17531,8 @@
    "method": "super_rod",
    "species": "MAGIKARP",
    "rate": 99,
-   "min": 20,
-   "max": 30
+   "min": 42,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
@@ -16580,8 +17540,8 @@
    "method": "super_rod",
    "species": "FEEBAS",
    "rate": 1,
-   "min": 30,
-   "max": 30
+   "min": 43,
+   "max": 45
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16589,8 +17549,8 @@
    "method": "grass",
    "species": "MEDITITE",
    "rate": 40,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16598,8 +17558,8 @@
    "method": "grass",
    "species": "NUMEL",
    "rate": 20,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16607,8 +17567,8 @@
    "method": "grass",
    "species": "BALTOY",
    "rate": 20,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16616,8 +17576,8 @@
    "method": "grass",
    "species": "GEODUDE",
    "rate": 10,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16625,8 +17585,8 @@
    "method": "grass",
    "species": "ABSOL",
    "rate": 8,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16634,8 +17594,8 @@
    "method": "grass",
    "species": "MEDICHAM",
    "rate": 1,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16643,8 +17603,8 @@
    "method": "grass",
    "species": "CAMERUPT",
    "rate": 1,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16652,8 +17612,8 @@
    "method": "surf",
    "species": "BARBOACH",
    "rate": 99,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16661,8 +17621,8 @@
    "method": "surf",
    "species": "WHISCASH",
    "rate": 1,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16670,8 +17630,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 100,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16679,8 +17639,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16688,8 +17648,8 @@
    "method": "good_rod",
    "species": "BARBOACH",
    "rate": 40,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16697,8 +17657,8 @@
    "method": "super_rod",
    "species": "BARBOACH",
    "rate": 60,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
@@ -16706,8 +17666,8 @@
    "method": "super_rod",
    "species": "WHISCASH",
    "rate": 40,
-   "min": 5,
-   "max": 5
+   "min": 45,
+   "max": 47
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
@@ -16715,8 +17675,8 @@
    "method": "grass",
    "species": "TROPIUS",
    "rate": 50,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
@@ -16724,8 +17684,8 @@
    "method": "grass",
    "species": "CHIMECHO",
    "rate": 40,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
@@ -16733,8 +17693,8 @@
    "method": "grass",
    "species": "ABSOL",
    "rate": 9,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
@@ -16742,8 +17702,8 @@
    "method": "grass",
    "species": "CASTFORM",
    "rate": 1,
-   "min": 17,
-   "max": 30
+   "min": 48,
+   "max": 48
   },
   {
    "map": "AZALEA_TOWN",
@@ -16859,8 +17819,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16868,8 +17828,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16877,8 +17837,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16886,8 +17846,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16895,8 +17855,8 @@
    "method": "old_rod",
    "species": "MAGIKARP",
    "rate": 70,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16904,8 +17864,8 @@
    "method": "old_rod",
    "species": "TENTACOOL",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PALLET_TOWN",
@@ -16913,8 +17873,8 @@
    "method": "good_rod",
    "species": "MAGIKARP",
    "rate": 60,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "PALLET_TOWN",
@@ -16922,8 +17882,8 @@
    "method": "good_rod",
    "species": "TENTACOOL",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "PALLET_TOWN",
@@ -16931,8 +17891,8 @@
    "method": "good_rod",
    "species": "CORPHISH",
    "rate": 20,
-   "min": 20,
-   "max": 20
+   "min": 42,
+   "max": 44
   },
   {
    "map": "PALLET_TOWN",
@@ -16940,8 +17900,8 @@
    "method": "super_rod",
    "species": "QUAGSIRE",
    "rate": 80,
-   "min": 20,
-   "max": 40
+   "min": 40,
+   "max": 44
   },
   {
    "map": "PALLET_TOWN",
@@ -16958,8 +17918,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PEWTER_CITY",
@@ -16967,8 +17927,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PEWTER_CITY",
@@ -16976,8 +17936,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "PEWTER_CITY",
@@ -16985,8 +17945,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "LAVENDER_TOWN",
@@ -16994,8 +17954,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "LAVENDER_TOWN",
@@ -17003,8 +17963,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "LAVENDER_TOWN",
@@ -17012,8 +17972,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "LAVENDER_TOWN",
@@ -17021,8 +17981,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "SAFFRON_CITY",
@@ -17030,8 +17990,8 @@
    "method": "headbutt",
    "species": "PINECO",
    "rate": 60,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "SAFFRON_CITY",
@@ -17039,8 +17999,8 @@
    "method": "headbutt",
    "species": "EXEGGCUTE",
    "rate": 30,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "SAFFRON_CITY",
@@ -17048,8 +18008,8 @@
    "method": "headbutt",
    "species": "SPINARAK",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "SAFFRON_CITY",
@@ -17057,8 +18017,8 @@
    "method": "headbutt",
    "species": "LEDYBA",
    "rate": 5,
-   "min": 10,
-   "max": 10
+   "min": 41,
+   "max": 43
   },
   {
    "map": "WHIRL_ISLANDS_B1F_INNER",
@@ -17428,6 +18388,843 @@
    "rate": 5,
    "min": 40,
    "max": 40
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "SNEASEL_HISUI",
+   "rate": 30,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "PILOSWINE",
+   "rate": 20,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "SMOOCHUM",
+   "rate": 10,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "JYNX",
+   "rate": 10,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "GOLBAT",
+   "rate": 10,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "SABLEYE",
+   "rate": 5,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "MEDITITE",
+   "rate": 5,
+   "min": 50,
+   "max": 70
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "SNEASLER",
+   "rate": 5,
+   "min": 50,
+   "max": 70
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "grass",
+   "species": "MEDICHAM",
+   "rate": 5,
+   "min": 50,
+   "max": 70
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "rock_smash",
+   "species": "GRAVELER",
+   "rate": 60,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "rock_smash",
+   "species": "GEODUDE",
+   "rate": 30,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "rock_smash",
+   "species": "NOSEPASS",
+   "rate": 5,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "SNOWSWEPT_CAVERN",
+   "time": "any",
+   "method": "rock_smash",
+   "species": "ARON",
+   "rate": 5,
+   "min": 50,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "GROWLITHE_HISUI",
+   "rate": 30,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "RHYHORN",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "MAGCARGO",
+   "rate": 10,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "MAGMAR",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "RHYDON",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "URSALUNA",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "TORKOAL",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "NEWSINJOH_HOTSPRINGS",
+   "time": "any",
+   "method": "grass",
+   "species": "ARCANINE_HISUI",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "STANTLER",
+   "rate": 30,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "URSARING",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "PILOSWINE",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "MR_MIME",
+   "rate": 10,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "SNEASEL_HISUI",
+   "rate": 14,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "WYRDEER",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "grass",
+   "species": "SNEASLER",
+   "rate": 1,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "surf",
+   "species": "GYARADOS",
+   "rate": 60,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "surf",
+   "species": "QWILFISH_HISUI",
+   "rate": 30,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "surf",
+   "species": "OVERQWIL",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "surf",
+   "species": "RELICANTH",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "old_rod",
+   "species": "MAGIKARP",
+   "rate": 100,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "good_rod",
+   "species": "RELICANTH",
+   "rate": 60,
+   "min": 30,
+   "max": 30
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "good_rod",
+   "species": "QWILFISH_HISUI",
+   "rate": 40,
+   "min": 30,
+   "max": 30
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "super_rod",
+   "species": "GYARADOS",
+   "rate": 40,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "super_rod",
+   "species": "QWILFISH_HISUI",
+   "rate": 40,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "super_rod",
+   "species": "RELICANTH",
+   "rate": 15,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "ROUTE49",
+   "time": "any",
+   "method": "super_rod",
+   "species": "OVERQWIL",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "SCYTHER",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "VOLTORB_HISUI",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "URSARING",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "STANTLER",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "SNORUNT",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "CASTFORM_SNOWY",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "KLEAVOR",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "grass",
+   "species": "ELECTRODE_HISUI",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "headbutt",
+   "species": "SCYTHER",
+   "rate": 60,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "headbutt",
+   "species": "FORRETRESS",
+   "rate": 30,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "headbutt",
+   "species": "KLEAVOR",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "ROUTE50",
+   "time": "any",
+   "method": "headbutt",
+   "species": "NINCADA",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN",
+   "rate": 40,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_B",
+   "rate": 20,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_C",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_W",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "LILEEP",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "ANORITH",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_I",
+   "rate": 4,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "AERODACTYL",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_TEMPLE",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_QUESTION",
+   "rate": 1,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_M",
+   "rate": 20,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_N",
+   "rate": 20,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_O",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_P",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_Q",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_D",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_S",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_T",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_U",
+   "rate": 4,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_V",
+   "rate": 4,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_W",
+   "rate": 1,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGIROCK_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_X",
+   "rate": 1,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_E",
+   "rate": 25,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_L",
+   "rate": 20,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_H",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_R",
+   "rate": 14,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_Q",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_F",
+   "rate": 10,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_M",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN",
+   "rate": 5,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS_REGICE_ROOM",
+   "time": "any",
+   "method": "grass",
+   "species": "UNOWN_EXCLAMATION",
+   "rate": 1,
+   "min": 5,
+   "max": 5
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "GROWLITHE_HISUI",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "STANTLER",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "VOLTORB_HISUI",
+   "rate": 20,
+   "min": 45,
+   "max": 66
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "URSARING",
+   "rate": 20,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "MISDREAVUS",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "NOSEPASS",
+   "rate": 5,
+   "min": 45,
+   "max": 60
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "CHIMECHO",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "grass",
+   "species": "ARCANINE_HISUI",
+   "rate": 5,
+   "min": 45,
+   "max": 70
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "headbutt",
+   "species": "GEODUDE",
+   "rate": 60,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "headbutt",
+   "species": "GRAVELER",
+   "rate": 30,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "headbutt",
+   "species": "NOSEPASS",
+   "rate": 5,
+   "min": 45,
+   "max": 50
+  },
+  {
+   "map": "SINJOH_RUINS",
+   "time": "any",
+   "method": "headbutt",
+   "species": "BALTOY",
+   "rate": 5,
+   "min": 45,
+   "max": 50
   }
  ]
 }

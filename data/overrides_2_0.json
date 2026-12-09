@@ -1,6 +1,4 @@
 {
- "_comment": "Corrections for Heart & Soul 2.0 found in playtests, applied on top of the v1.2.1 encounter data by tools/build.py. 'time' sets day or night for the listed species on that map.",
- "encounters": [
-  {"map": "UNION_CAVE_1F", "species": ["SANDSHREW", "CUBONE"], "time": "day", "source": "In-game Pokédex, issue #6"}
- ]
+ "_comment": "Corrections found in playtests that the 2.0.6 source does not explain, applied by tools/build.py. Empty since 0.4.0: the Union Cave 1F entry (issue #6) was dropped because the game falls back to the day table at night, so Sandshrew and Cubone can appear at night too.",
+ "encounters": []
 }

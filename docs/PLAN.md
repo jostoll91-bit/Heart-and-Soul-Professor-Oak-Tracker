@@ -1,6 +1,12 @@
 # Implementation plan
 
-## 0. Status (2026-12-08)
+## 0. Status (2026-12-09)
+
+Since 0.4.0 all game data comes from the official 2.0.6 source (`pokehns-expansion`, tag
+`Release-v2.0.6`); see CHANGELOG and D28–D33. The notes below describe the original
+1.2.1-based approach and are kept for history.
+
+### 0.1 Original status (2026-12-08)
 
 First working version built: `dist/index.html`. Source pinned to v1.2.1
 (commit `751823a`) because the 2.0 source is not public; see D16 in the decision log.

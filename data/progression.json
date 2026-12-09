@@ -85,10 +85,7 @@
    "WHIRL_ISLANDS_B2F",
    "WHIRL_ISLANDS_B3F",
    "WHIRL_ISLANDS_B1F_INNER",
-   "WHIRL_ISLANDS_DESCENT",
-   "MT_MORTAR_2F",
-   "TOHJO_FALLS_CAVERN",
-   "ROUTE26"
+   "WHIRL_ISLANDS_DESCENT"
   ],
   "9": [
    "VICTORY_ROAD_KANTO_1F",
@@ -100,7 +97,10 @@
    "TIN_TOWER_6F",
    "TIN_TOWER_7F",
    "TIN_TOWER_8F",
-   "TIN_TOWER_9F"
+   "TIN_TOWER_9F",
+   "TOHJO_FALLS_CAVERN",
+   "ROUTE26",
+   "MT_MORTAR_2F"
   ],
   "10": [
    "VERMILION_CITY",
@@ -148,9 +148,7 @@
    "FUCHSIA_CITY_SAFARI_ZONE_BEACH",
    "FUCHSIA_CITY_SAFARI_ZONE_CAVE",
    "FUCHSIA_CITY_SAFARI_ZONE_MOUNTAIN",
-   "FUCHSIA_CITY_SAFARI_ZONE_BRUSH",
-   "ARTISAN_CAVE_1F",
-   "ARTISAN_CAVE_B1F"
+   "FUCHSIA_CITY_SAFARI_ZONE_BRUSH"
   ],
   "18": [
    "ROUTE28",
@@ -165,11 +163,21 @@
    "CERULEAN_CAVE_1F",
    "CERULEAN_CAVE_B1F",
    "CERULEAN_CAVE_B2F"
+  ],
+  "99": [
+   "NEWSINJOH_HOTSPRINGS",
+   "ROUTE49",
+   "ROUTE50",
+   "SINJOH_RUINS",
+   "SINJOH_RUINS_REGICE_ROOM",
+   "SINJOH_RUINS_REGIROCK_ROOM",
+   "SINJOH_RUINS_TEMPLE",
+   "SNOWSWEPT_CAVERN"
   ]
  },
  "verify": {
   "ROUTE36": "Grass near the Violet City side is assumed reachable before Sudowoodo is moved.",
-  "RUINS_OF_ALPH_OUTSIDE": "Assumed reachable early through the Route 36 gate.",
+  "RUINS_OF_ALPH_OUTSIDE": "South part with the Aerodactyl/Omanyte chambers needs Surf (and Strength via Union Cave).",
   "RUINS_OF_ALPH_B1F": "Assumed reachable early through the Route 36 gate.",
   "SLOWPOKE_WELL_B2F": "Needs Strength (Olivine City cafe).",
   "ROUTE42": "Assumed walkable from Ecruteak before Gym 4.",
@@ -181,14 +189,24 @@
   "LAKE_OF_RAGE": "Possibly reachable before Gym 4 via Route 42.",
   "ROUTE27": "West part reachable by surfing east from New Bark Town.",
   "WHIRL_ISLANDS_B1F": "Outer part assumed reachable without Whirlpool.",
-  "TOHJO_FALLS_CAVERN": "Needs Waterfall (Ice Path).",
-  "ROUTE26": "Reached through Tohjo Falls (Waterfall).",
-  "MT_MORTAR_2F": "Needs Waterfall.",
+  "TOHJO_FALLS_CAVERN": "Needs Waterfall, which needs the 8th badge.",
+  "ROUTE26": "Reached through Tohjo Falls (Waterfall, 8th badge).",
+  "MT_MORTAR_2F": "Needs Waterfall, which needs the 8th badge.",
   "TIN_TOWER_3F": "Tin Tower climb assumed after Gym 8 (Ho-Oh/Lugia unlock).",
   "SAFARI_ZONE_TOP_MID": "Johto Safari Zone areas may unlock gradually (Baoba).",
-  "ROCKET_HIDEOUT_B1F": "In 2.0 the Rocket takeover starts after the 7th badge.",
-  "ARTISAN_CAVE_1F": "Reached via the Battle Frontier boat (assumed after the Johto League).",
-  "ARTISAN_CAVE_B1F": "Reached via the Battle Frontier boat (assumed after the Johto League)."
+  "ROCKET_HIDEOUT_B1F": "The Rocket Hideout has to be cleared before Pryce (a tree blocks the gym).",
+  "WHIRL_ISLANDS_B2F": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "WHIRL_ISLANDS_B3F": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "WHIRL_ISLANDS_B1F_INNER": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "WHIRL_ISLANDS_DESCENT": "Needs Whirlpool (Rocket Hideout) and Pryce's badge.",
+  "NEWSINJOH_HOTSPRINGS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "ROUTE49": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "ROUTE50": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_REGICE_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_REGIROCK_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SINJOH_RUINS_TEMPLE": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
+  "SNOWSWEPT_CAVERN": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center."
  },
  "methods": {
   "old_rod": {
@@ -224,89 +242,174 @@
  },
  "items": {
   "MOON_STONE": {
-   "stage": 1,
-   "where": "Ruins of Alph (Aerodactyl chamber reward), Bug Contest 1st, Route 27, Mt. Moon shop",
-   "verify": true
-  },
-  "WATER_STONE": {
-   "stage": 1,
-   "where": "Ruins of Alph (Omanyte chamber reward), Bug Contest 2nd, Goldenrod Dept. Store",
-   "verify": true
-  },
-  "FIRE_STONE": {
    "stage": 3,
-   "where": "Bug Contest 2nd place, Goldenrod Dept. Store"
-  },
-  "THUNDER_STONE": {
-   "stage": 3,
-   "where": "Bug Contest 2nd place, Goldenrod Dept. Store"
-  },
-  "LEAF_STONE": {
-   "stage": 3,
-   "where": "Bug Contest 1st place (random), Bill's Grandpa"
+   "where": "Bug Contest 1st place (random), later Ruins of Alph reward, Route 27, Mt. Moon shop"
   },
   "SUN_STONE": {
    "stage": 3,
-   "where": "Bug Contest 1st place (random), Bill's Grandpa"
+   "where": "Bug Contest 1st place (random)"
+  },
+  "LEAF_STONE": {
+   "stage": 3,
+   "where": "Bug Contest 1st place (random), Viridian Forest"
+  },
+  "WATER_STONE": {
+   "stage": 3,
+   "where": "Goldenrod Dept. Store 2F"
+  },
+  "FIRE_STONE": {
+   "stage": 3,
+   "where": "Goldenrod Dept. Store 2F"
+  },
+  "THUNDER_STONE": {
+   "stage": 3,
+   "where": "Goldenrod Dept. Store 2F"
   },
   "KINGS_ROCK": {
    "stage": 4,
-   "where": "Slowpoke Well B2F (Strength), later Mahogany shop"
+   "where": "Slowpoke Well B2F (Strength)",
+   "shop": true
   },
-  "HEART_SCALE": {
+  "DUBIOUS_DISC": {
    "stage": 4,
-   "where": "Rock Smash"
+   "where": "Route 42",
+   "shop": true,
+   "verify": true
   },
-  "LAX_INCENSE": {
-   "stage": 4,
-   "where": "Route 38"
-  },
-  "SEA_INCENSE": {
+  "PROTECTOR": {
    "stage": 5,
-   "where": "Safari Zone Gate shop"
-  },
-  "METAL_COAT": {
-   "stage": 8,
-   "where": "Mahogany shop after the Rocket Hideout, S.S. Aqua"
+   "where": "Mt. Mortar 1F North",
+   "shop": true
   },
   "DRAGON_SCALE": {
-   "stage": 8,
-   "where": "Mahogany shop after the Rocket Hideout, Mt. Mortar"
+   "stage": 9,
+   "where": "Mt. Mortar 2F (Waterfall)",
+   "shop": true
   },
-  "UP_GRADE": {
-   "stage": 8,
-   "where": "Mahogany shop after the Rocket Hideout, Silph Co."
-  },
-  "NEVER_MELT_ICE": {
-   "stage": 8,
-   "where": "Ice Path, Mahogany shop"
-  },
-  "SPELL_TAG": {
-   "stage": 8,
-   "where": "Blackthorn City, Mahogany shop"
+  "METAL_COAT": {
+   "stage": 10,
+   "where": "S.S. Aqua",
+   "shop": true
   },
   "DEEP_SEA_TOOTH": {
    "stage": 10,
-   "where": "Bill's Grandpa (Route 25), Pewter Museum shards"
+   "where": "Route 20"
   },
   "DEEP_SEA_SCALE": {
    "stage": 10,
-   "where": "Bill's Grandpa (Route 25), Pewter Museum shards"
+   "where": "Route 20"
+  },
+  "REAPER_CLOTH": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "ELECTIRIZER": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "MAGMARIZER": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "OVAL_STONE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "RAZOR_CLAW": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "RAZOR_FANG": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "SHINY_STONE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "DUSK_STONE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "DAWN_STONE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "ICE_STONE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "NEVER_MELT_ICE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "BLACK_AUGURITE": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "PEAT_BLOCK": {
+   "stage": 99,
+   "where": "",
+   "shop": true
+  },
+  "UPGRADE": {
+   "stage": 10,
+   "where": "Silph Co.",
+   "shop": true
   }
  },
  "evoLocations": {
-  "MAPSEC_VICTORY_ROAD": {
-   "stage": 9,
-   "label": "Victory Road"
+  "MAPSEC_ROUTE_10": {
+   "stage": 10,
+   "label": "Route 10 / Power Plant"
   },
-  "MAPSEC_MT_SILVER": {
-   "stage": 18,
-   "label": "Mt. Silver"
+  "MAPSEC_POWER_PLANT": {
+   "stage": 10,
+   "label": "Power Plant"
   },
   "MAPSEC_MT_MOON": {
    "stage": 10,
    "label": "Mt. Moon"
   }
  },
- "dayCareStage": 3
+ "dayCareStage": 3,
+ "dynamic": {
+  "ROCKET_HIDEOUT_B1F": {
+   "johto": "MAHOGANY",
+   "offset": 0
+  },
+  "WHIRL_ISLANDS_B2F": {
+   "johto": "MAHOGANY",
+   "offset": 1
+  },
+  "WHIRL_ISLANDS_B3F": {
+   "johto": "MAHOGANY",
+   "offset": 1
+  },
+  "WHIRL_ISLANDS_B1F_INNER": {
+   "johto": "MAHOGANY",
+   "offset": 1
+  },
+  "WHIRL_ISLANDS_DESCENT": {
+   "johto": "MAHOGANY",
+   "offset": 1
+  }
+ },
+ "_dynamic": "Stage depends on the chosen order of Johto gyms 5-7: the stage whose boss is Mahogany (+offset). Rocket Hideout comes before Pryce; Whirlpool needs Pryce's badge.",
+ "shop": {
+  "johto": "MAHOGANY",
+  "where": "Mahogany shop (after the Rocket Hideout)"
+ }
 }

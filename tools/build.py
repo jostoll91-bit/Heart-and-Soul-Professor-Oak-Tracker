@@ -24,7 +24,7 @@ special = json.load(open(D("data", "specials.json")))
 NAME_FIX = {
     "MR_MIME": "Mr. Mime", "MIME_JR": "Mime Jr.", "FARFETCHD": "Farfetch'd", "HO_OH": "Ho-Oh",
     "PORYGON_Z": "Porygon-Z", "PORYGON2": "Porygon2", "NIDORAN_F": "Nidoran♀", "NIDORAN_M": "Nidoran♂",
-    "URSALUNA_BLOODMOON": "Ursaluna (Bloodmoon)", "WOOPER_PALDEAN": "Wooper (Paldean)",
+    "URSALUNA_BLOODMOON": "Ursaluna (Bloodmoon)", "PICHU_SPIKY_EARED": "Pichu (Spiky-eared)",
     "TAPU_KOKO": "Tapu Koko", "TAPU_LELE": "Tapu Lele", "TAPU_BULU": "Tapu Bulu", "TAPU_FINI": "Tapu Fini",
 }
 
@@ -32,9 +32,12 @@ NAME_FIX = {
 def nice_species(sid):
     if sid in NAME_FIX:
         return NAME_FIX[sid]
-    m = re.match(r"(\w+)_ALOLAN$", sid)
+    m = re.match(r"(\w+?)_(ALOLA|PALDEA|GALAR|HISUI)$", sid)
     if m:
-        return nice_species(m.group(1)) + " (Alolan)"
+        return nice_species(m.group(1)) + {"ALOLA": " (Alolan)", "PALDEA": " (Paldean)",
+                                           "GALAR": " (Galarian)", "HISUI": " (Hisuian)"}[m.group(2)]
+    if sid.endswith("_NORMAL"):
+        return nice_species(sid[:-7])
     raw = spc["names"].get(sid, sid.replace("_", " "))
     return " ".join(w.capitalize() for w in raw.split(" "))
 
@@ -77,6 +80,43 @@ def nice_loc(mid):
     return " ".join(words)
 
 
+# ------------------------------------------------------------ species ids
+# Heart & Soul's list of obtainable species (national dex names). Some names are
+# form tables in 2.0 (CASTFORM -> CASTFORM_NORMAL).
+REGIONAL = ("_ALOLA", "_GALAR", "_HISUI", "_PALDEA")
+_obt_names = json.load(open(D("data", "raw", "obtainable.json")))
+
+
+def _resolve(name):
+    """National dex name -> species id with data (CASTFORM -> CASTFORM_NORMAL)."""
+    if name in spc["info"]:
+        return name
+    for k in spc["info"]:
+        if k.startswith(name + "_"):
+            return k
+    return name
+
+
+obtainable = [_resolve(n) for n in _obt_names]
+_obt_set = set(obtainable)
+_base_of = {n: _resolve(n) for n in _obt_names}
+
+
+def canon(sid):
+    """Cosmetic forms (Unown letters, Castform weather, Dudunsparce segments) count
+    as their species; regional forms stay separate."""
+    if sid in _base_of:
+        return _base_of[sid]
+    if sid in _obt_set or sid.endswith(REGIONAL) or "_" not in sid:
+        return sid
+    parts = sid.split("_")
+    for i in range(len(parts) - 1, 0, -1):
+        base = "_".join(parts[:i])
+        if base in _base_of:
+            return _base_of[base]
+    return sid
+dex_order = {sid: i for i, sid in enumerate(obtainable)}
+
 # ------------------------------------------------------------ stages
 map_stage = {m: int(s) for s, ms in prog["stages"].items() for m in ms}
 
@@ -91,17 +131,17 @@ for o in overrides["encounters"]:
 sources = []
 for r in enc["encounters"]:
     lv = f"{r['min']}" if r["min"] == r["max"] else f"{r['min']}-{r['max']}"
-    # 2.0 raised Kanto wild levels to about 40; the 1.2.1 values are lower.
-    if map_stage[r["map"]] == 10 and r["max"] < 38:
-        lv = "~40"
-    sources.append({
-        "sp": r["species"], "k": "wild", "loc": nice_loc(r["map"]), "lm": r["map"], "m": r["method"],
+    src = {
+        "sp": canon(r["species"]), "k": "wild", "loc": nice_loc(r["map"]), "lm": r["map"], "m": r["method"],
         "t": r["time"], "lv": lv,
         "r": r["rate"], "st": map_stage[r["map"]],
         "v": prog["verify"].get(r["map"]),
-    })
+    }
+    if r["map"] in prog.get("dynamic", {}):
+        src["dj"] = prog["dynamic"][r["map"]]
+    sources.append(src)
 for s in special["sources"]:
-    src = {"sp": s["species"], "k": s["kind"], "loc": s["location"], "st": s["stage"]}
+    src = {"sp": canon(s["species"]), "k": s["kind"], "loc": s["location"], "st": s["stage"]}
     for key, short in (("level", "lv"), ("note", "n"), ("gives", "g"), ("choice", "c")):
         if key in s:
             src[short] = s[key]
@@ -113,8 +153,11 @@ for s in special["sources"]:
 evos_raw = spc["evolutions"]
 
 
+ITEM_ALIAS = {"UP_GRADE": "UPGRADE"}
+
+
 def norm_evo(e):
-    m, p = e["method"], e["param"]
+    m, p = e["method"], ITEM_ALIAS.get(e["param"], e["param"])
     if m == "MOVE":
         return {"to": e["to"], "ty": "level", "lv": e.get("learnLevel") or 1,
                 "c": f"knows {p.replace('_', ' ').title()}"}
@@ -138,17 +181,26 @@ def norm_evo(e):
         return {"to": e["to"], "ty": "loc", "where": p}
     if m == "BEAUTY":
         return {"to": e["to"], "ty": "special", "c": f"Beauty {p}"}
-    return {"to": e["to"], "ty": "special", "c": m.title()}
+    if m == "SPECIAL" and p.startswith("REGION_"):
+        # Regional forms that only evolve in another region: postgame/unavailable.
+        return {"to": e["to"], "ty": "special", "c": f"only in the {p[7:].title()} region", "x": 1}
+    text = {"TRADE": "trade", "IF_SPECIES_IN_PARTY": "with a certain Pokémon in the party",
+            "IF_USED_MOVE_X_TIMES": "after using its signature move 20 times"}.get(p, "special condition")
+    out = {"to": e["to"], "ty": "special", "c": text}
+    if p not in ("TRADE", "IF_SPECIES_IN_PARTY"):
+        out["x"] = 1  # needs moves or mechanics not available before Red
+    return out
 
 
-universe = {s["sp"] for s in sources}
+universe = {s["sp"] for s in sources} | set(obtainable)
+allowed = set(universe)  # evolutions only link species that exist in Heart & Soul
 changed = True
 while changed:
     changed = False
     for frm, lst in evos_raw.items():
         if frm in universe:
             for e in lst:
-                if e["to"] not in universe:
+                if e["to"] not in universe and e["to"] in allowed:
                     universe.add(e["to"])
                     changed = True
 # pre-evolutions of anything in the universe can be bred (babies etc.)
@@ -161,7 +213,7 @@ while changed:
     changed = False
     for sp in list(universe):
         for p in pre.get(sp, []):
-            if p not in universe:
+            if p not in universe and p in allowed:
                 universe.add(p)
                 changed = True
 
@@ -189,14 +241,14 @@ for sid in sorted(universe):
         "ty": [t.title() for t in info.get("types", [])],
         "g": (info.get("gender") or "").replace("MON_", "").replace("PERCENT_FEMALE", "F"),
         "eg": info.get("eggGroups", []),
-        "ev": [norm_evo(e) for e in evos_raw.get(sid, []) if e["to"] in universe],
+        "ev": [norm_evo(dict(e, to=canon(e["to"]))) for e in evos_raw.get(sid, []) if canon(e["to"]) in universe],
         "pre": [p for p in pre.get(sid, []) if p in universe],
         "fam": find(sid),
     }
-# national-dex-ish ordering: order of first appearance in species_names.h
-order = {sid: i for i, sid in enumerate(spc["names"].keys())}
+# national dex order from the obtainable list; forms after their base species
 for sid in species:
-    species[sid]["o"] = order.get(sid, 9000)
+    base = re.sub(r"_(ALOLA|PALDEA|GALAR|HISUI|BLOODMOON|SPIKY_EARED)$", "", sid)
+    species[sid]["o"] = dex_order.get(sid, dex_order.get(base, 9000) + 0.5)
 
 # Wild Pokémon holding evolution items. Engine roll: 45 % nothing, 45 % common,
 # 10 % rare; same item in both slots = 100 %.
@@ -224,7 +276,8 @@ bundle = {
     "evoLocations": prog["evoLocations"],
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
-    "version": "0.3.1",
+    "shop": prog["shop"],
+    "version": "0.4.0",
 }
 
 # ------------------------------------------------------------ German names
@@ -262,11 +315,14 @@ if len(sys.argv) > 1:
     json.dump(raw_names, open(names_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 raw_names = json.load(open(names_path, encoding="utf-8"))
 
-FORM_DE = {"ALOLAN": "Alola", "PALDEAN": "Paldea", "BLOODMOON": "Blutmond"}
+FORM_DE = {"ALOLA": "Alola", "PALDEA": "Paldea", "GALAR": "Galar", "HISUI": "Hisui",
+           "BLOODMOON": "Blutmond", "SPIKY_EARED": "Strubbelohr"}
 
 
 def de_species(sid):
-    m = re.match(r"(\w+?)_(ALOLAN|PALDEAN|BLOODMOON)$", sid)
+    if sid.endswith("_NORMAL"):
+        sid = sid[:-7]
+    m = re.match(r"(\w+?)_(ALOLA|PALDEA|GALAR|HISUI|BLOODMOON|SPIKY_EARED)$", sid)
     if m:
         return f"{de_species(m.group(1))} ({FORM_DE[m.group(2)]})"
     return raw_names["species"].get(sid.lower().replace("_", "-"), species.get(sid, {}).get("n", sid))
@@ -296,7 +352,7 @@ items_used = set(prog["items"]) | set(holders) | set(special["breeding"]["incens
 items_used |= {e["it"] for s in species.values() for e in s["ev"] if e["ty"] == "item"}
 bundle["de"] = {
     "species": {sid: de_species(sid) for sid in species},
-    "items": {it: raw_names["items"].get(it.lower().replace("_", "-"), it) for it in items_used},
+    "items": {it: raw_names["items"].get({"UPGRADE": "up-grade"}.get(it, it.lower().replace("_", "-")), it) for it in items_used},
     "types": {k.title(): v for k, v in raw_names["types"].items()},
     "text": de_cfg["text"],
 }

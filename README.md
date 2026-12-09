@@ -1,7 +1,7 @@
 # Heart & Soul – Professor Oak Challenge Tracker
 
 A mobile-friendly checklist for a **modified Professor Oak Challenge** in
-[Pokémon Heart & Soul](https://github.com/PokemonHnS-Development/pokemonHnS) 2.0.6
+[Pokémon Heart & Soul](https://github.com/PokemonHnS-Development/pokehns-expansion) 2.0.6
 (a GBA decomp remake of HeartGold/SoulSilver).
 
 **Use it:** open [`dist/index.html`](dist/index.html) in a browser (single self-contained file,
@@ -37,15 +37,16 @@ Playtest findings go into [GitHub Issues](../../issues), one per topic.
 ## How the data is built
 
 ```
-python3 tools/extract.py /path/to/pokemonHnS   # writes data/raw/*.json
+python3 tools/extract.py /path/to/pokehns-expansion   # tag Release-v2.0.6, needs gcc; writes data/raw/*.json
+python3 tools/reach.py /path/to/pokehns-expansion MapDir x,y   # path search: which warps are reachable with which field moves
 python3 tools/build.py [/path/to/pokeapi/csv]  # writes dist/index.html (csv folder refreshes German names)
 ```
 
 | File | Content |
 | --- | --- |
-| `data/raw/*.json` | Extracted from the Heart & Soul source (encounters, evolutions, learnsets, trainer levels) |
+| `data/raw/*.json` | Extracted from the Heart & Soul 2.0.6 source (encounters, species, evolutions, held items, trainer levels, obtainable dex) |
 | `data/progression.json` | Hand-made: earliest stage per location, field-move/item availability, timing estimates |
-| `data/specials.json` | Gifts, trades, statics, roamers, Game Corner, eggs (from pokemonheartsoul.com, 2.0) |
+| `data/specials.json` | Gifts, trades, statics, roamers, Game Corner, eggs (checked against the 2.0.6 scripts) |
 | `data/overrides_2_0.json` | Playtest corrections for 2.0 (e.g. day-only encounters) |
 | `data/i18n_de.json` | German texts for locations and free-text data |
 | `data/raw/names_de.json` | German Pokémon/item/type/location names from PokeAPI |
