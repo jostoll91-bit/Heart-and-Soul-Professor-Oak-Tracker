@@ -2,6 +2,11 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.4.1] – 2026-12-09
+
+### Fixed
+- Setup → Data still described the old 1.2.1 data source; it now names the 2.0.6 source.
+
 ## [0.4.0] – 2026-12-09
 
 ### Changed – data now comes from the Heart & Soul 2.0.6 source
