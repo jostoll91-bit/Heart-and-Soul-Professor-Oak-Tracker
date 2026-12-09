@@ -2,6 +2,20 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.6.0] – 2026-12-09
+
+### Added
+- Gym levels → Johto gyms 5–7: recommended order **Mahogany → Cianwood → Olivine** with the
+  reason and a button "Use recommended order" (#7). All six orders were computed: Mahogany
+  first makes 250 Pokémon required before gym 5 instead of 232, because the Mahogany shop
+  opens the item evolutions (Electivire, Gliscor, Weavile, Togekiss, …) that early.
+
+### Changed
+- New default order of gyms 5–7 is the recommended one. An order you already saved is kept;
+  use the button to switch.
+- Docs: Olivine can also come first. Jasmine only needs the Secret Potion from Cianwood,
+  not Chuck's badge.
+
 ## [0.5.0] – 2026-12-09
 
 ### Added

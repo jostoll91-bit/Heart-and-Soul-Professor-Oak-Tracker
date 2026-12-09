@@ -39,6 +39,7 @@
 | D33 | 2026-12-09 | Sinjoh bonus content, Alola islands and region-locked evolutions are optional. |
 | D34 | 2026-12-09 | Access timings are split into *confirmed* (map path search or script) and *estimated*; only estimates carry the "check" mark. |
 | D35 | 2026-12-09 | `tools/reach_world.py` follows the engine's elevation rules (IsElevationMismatchAt, surf mount from elevation 3, dismount onto elevation 3). Story NPCs only block when passed explicitly. |
+| D36 | 2026-12-09 | Recommended Johto order Mahogany → Cianwood → Olivine is the default and shown as a recommendation; the order stays free (option, not a rule, #7). Saved orders are kept. |
 
 ## Open questions
 

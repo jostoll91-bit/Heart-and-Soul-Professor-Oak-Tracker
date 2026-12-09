@@ -94,10 +94,27 @@ how many badges you already have (4, 5 or 6).
 | Jasmine | 36 | 36 | 38 |
 | Pryce | 33 | 35 | 38 |
 
-Jasmine requires the medicine from Cianwood, so Chuck's city is always visited
-before Jasmine. Possible orders: **Chuck → Jasmine → Pryce**,
-**Chuck → Pryce → Jasmine**, **Pryce → Chuck → Jasmine** (to be verified in game).
-The tracker lets the player pick the order and recalculates targets.
+Jasmine only returns to her gym after the Secret Potion from the Cianwood pharmacy
+(script `OlivineCity_Lighthouse`), so Cianwood is *visited* before Jasmine, but Chuck
+does not have to be beaten first. All six orders are possible. The tracker lets the
+player pick the order and recalculates targets.
+
+**Recommended order (issue #7): Mahogany → Cianwood → Olivine** (the default since 0.6.0).
+Computed for all six orders (expected field moves, data 0.5.0):
+
+| Order (gym 5-6-7) | Targets | Required by gym 5 / 6 / 7 |
+| --- | --- | --- |
+| Cianwood-Olivine-Mahogany | 31 / 36 / 38 | 232 / 244 / 260 |
+| Cianwood-Mahogany-Olivine | 31 / 35 / 38 | 232 / 251 / 260 |
+| Olivine-Cianwood-Mahogany | 36 / 36 / 38 | 244 / 244 / 260 |
+| Olivine-Mahogany-Cianwood | 36 / 35 / 38 | 244 / 255 / 260 |
+| **Mahogany-Cianwood-Olivine** | 33 / 36 / 38 | 250 / 255 / 260 |
+| Mahogany-Olivine-Cianwood | 33 / 36 / 38 | 250 / 255 / 260 |
+
+Only 23 species move. 11 item evolutions follow the Mahogany shop. 12 level
+evolutions follow the gym 5 target level; that is more leveling, not more access.
+Mahogany first is best, and of the two tied orders Cianwood → Olivine follows the
+Secret Potion story. It is an option, not a rule: the order stays free.
 
 ### 3.2 Kanto gyms
 

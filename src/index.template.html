@@ -141,6 +141,7 @@ details.sec>summary{cursor:pointer;font:600 17px "Chakra Petch",sans-serif;margi
 select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px;min-height:40px;font-size:16px;width:100%}
 .ord{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;align-items:center;margin-top:8px}
 textarea{width:100%;min-height:120px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.4 ui-monospace,monospace}
+.rec{border:1px solid var(--gold);border-radius:10px;padding:10px 12px;margin:10px 0}.rec .note{margin:6px 0}.rec .ok{color:var(--gold)}
 .btn{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px}
 .btn.gold{background:var(--gold);border-color:var(--gold);color:#121418;font-weight:600}
 .btn.red{border-color:var(--warn);color:var(--warn)}
@@ -157,6 +158,8 @@ const SP=D.species, METH=D.methods, ITEMS=D.items;
 const KEY="hns-oak-v1";
 const JOHTO_MID={CIANWOOD:{n:["Cianwood","Anemonia"],lv:[31,36,38]},OLIVINE:{n:["Olivine","Oliviana"],lv:[36,36,38]},MAHOGANY:{n:["Mahogany","Mahagonia"],lv:[33,35,38]}};
 const KANTO={VERMILION:[["Vermilion","Orania"],60],SAFFRON:[["Saffron","Saffronia"],66],CERULEAN:[["Cerulean","Azuria"],63],CELADON:[["Celadon","Prismania"],62],FUCHSIA:[["Fuchsia","Fuchsania"],64],PEWTER:[["Pewter","Marmoria"],66],SEAFOAM:[["Seafoam (Blaine)","Seeschauminseln (Pyro)"],67],VIRIDIAN:[["Viridian","Vertania"],69]};
+/* Recommended order (issue #7): Mahogany first opens the shop with the evolution items before gym 5; Cianwood before Olivine follows the Secret Potion story. */
+const REC_JOHTO=["MAHOGANY","CIANWOOD","OLIVINE"];
 const FIX={1:11,2:16,3:21,4:25,8:45,9:56,18:70,19:93};
 
 /* ---------- texts ---------- */
@@ -179,7 +182,7 @@ en:{sub:"Pokémon Heart & Soul 2.0.6 · catch everything, level to the next lead
  nothingLevel:"Nothing to level. Tick Pokémon as caught in the checklist first.",parked:"Parked or waiting to evolve",parkedNote:'Their next evolution needs an item, friendship or a place, so they do not have to be leveled. Evolve them as soon as it says "available now".',noParked:"No parked Pokémon.",
  evolvesInto:(x,l)=>`evolves into ${x} at Lv ${l}`,nextEvo:l=>`next evolution at Lv ${l}`,becomesParked:(x,l)=>`becomes ${x} at Lv ${l}, then parked (no further level evolution)`,fullyAt:(x,l,L)=>`fully evolved as ${x} at Lv ${l}, no need to go to Lv ${L}`,leveled:x=>`Leveled ${x}`,
  possibleNow:"possible now",noSource:"no known source",availNow:"available now",fromStage:x=>`from ${x}`,specialLoc:"special location",
- perStage:"Target level per stage",stage:"Stage",level:"Level",johtoOrder:"Johto gyms 5–7: your order",johtoNote:"Cianwood, Olivine and Mahogany can be done in any order. Their teams grow with the number of these three you have already beaten.",
+ perStage:"Target level per stage",stage:"Stage",level:"Level",johtoOrder:"Johto gyms 5–7: your order",johtoNote:"Cianwood, Olivine and Mahogany can be done in any order. Their teams grow with the number of these three you have already beaten.",recTitle:"Recommended: Mahogany → Cianwood → Olivine",recNote:"Mahogany first opens the Mahogany shop (after the Rocket Hideout) before gym 5, so all item evolutions there are required earliest. Visit Cianwood next anyway: Jasmine only returns to her gym after the Secret Potion from the Cianwood pharmacy.",recUse:"Use recommended order",recOn:"Recommended order is active",
  first:"1st",second:"2nd",third:"3rd",kantoOrder:"Kanto gyms: your order",kantoNote:"Kanto leaders do not scale. Pick the order you will play so each stage shows the right target.",
  choices:"Your choices",choicesNote:"Only one starter per region and one legendary bird before the Johto League can be taken first; the others move to later or leave the list.",johtoStarter:"Johto starter",hoennStarter:"Hoenn starter (Silph Co.)",firstBird:"First legendary bird (before the Johto League)",
  language:"Language",fieldMoves:"Field moves and rods",fieldNote:"Tick one when you get it. It counts from the stop you are at when you tick it; encounters that need it stay greyed out until then.",
@@ -205,7 +208,7 @@ de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel b
  nothingLevel:"Nichts zu leveln. Hake zuerst Pokémon in der Checkliste als gefangen ab.",parked:"Geparkt oder bereit zur Entwicklung",parkedNote:"Ihre nächste Entwicklung braucht ein Item, Freundschaft oder einen Ort, deshalb müssen sie nicht gelevelt werden. Entwickle sie, sobald „jetzt verfügbar“ dasteht.",noParked:"Keine geparkten Pokémon.",
  evolvesInto:(x,l)=>`entwickelt sich zu ${x} auf Lv ${l}`,nextEvo:l=>`nächste Entwicklung auf Lv ${l}`,becomesParked:(x,l)=>`wird zu ${x} auf Lv ${l}, danach geparkt (keine weitere Level-Entwicklung)`,fullyAt:(x,l,L)=>`voll entwickelt als ${x} auf Lv ${l}, Lv ${L} nicht nötig`,leveled:x=>`${x} gelevelt`,
  possibleNow:"jetzt möglich",noSource:"keine bekannte Quelle",availNow:"jetzt verfügbar",fromStage:x=>`ab ${x}`,specialLoc:"besonderer Ort",
- perStage:"Ziel-Level pro Abschnitt",stage:"Abschnitt",level:"Level",johtoOrder:"Johto-Arenen 5–7: deine Reihenfolge",johtoNote:"Anemonia, Oliviana und Mahagonia gehen in beliebiger Reihenfolge. Ihre Teams werden stärker, je mehr dieser drei du schon besiegt hast.",
+ perStage:"Ziel-Level pro Abschnitt",stage:"Abschnitt",level:"Level",johtoOrder:"Johto-Arenen 5–7: deine Reihenfolge",johtoNote:"Anemonia, Oliviana und Mahagonia gehen in beliebiger Reihenfolge. Ihre Teams werden stärker, je mehr dieser drei du schon besiegt hast.",recTitle:"Empfohlen: Mahagonia → Anemonia → Oliviana",recNote:"Mit Mahagonia zuerst öffnet der Laden in Mahagonia (nach dem Rocket-Versteck) schon vor Arena 5, alle Item-Entwicklungen von dort sind also am frühesten Pflicht. Anemonia musst du danach ohnehin besuchen: Jasmin kehrt erst mit dem Geheimtrank aus der Apotheke in Anemonia in ihre Arena zurück.",recUse:"Empfohlene Reihenfolge übernehmen",recOn:"Empfohlene Reihenfolge ist aktiv",
  first:"1.",second:"2.",third:"3.",kantoOrder:"Kanto-Arenen: deine Reihenfolge",kantoNote:"Kanto-Arenaleiter skalieren nicht. Wähle die Reihenfolge, die du spielst, damit jeder Abschnitt das richtige Ziel zeigt.",
  choices:"Deine Auswahl",choicesNote:"Pro Region gibt es nur einen Starter, und vor der Johto-Liga nur einen legendären Vogel; die anderen rutschen nach hinten oder fallen weg.",johtoStarter:"Johto-Starter",hoennStarter:"Hoenn-Starter (Silph Co.)",firstBird:"Erster legendärer Vogel (vor der Johto-Liga)",
  language:"Sprache",fieldMoves:"VMs und Angeln",fieldNote:"Hake sie ab, sobald du sie hast. Sie zählen ab dem Halt, an dem du beim Abhaken stehst; Encounter, die sie brauchen, bleiben bis dahin ausgegraut.",
@@ -216,7 +219,7 @@ de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel b
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-let S={stage:1,johto:["CIANWOOD","OLIVINE","MAHOGANY"],kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},view:"list",show:"open",time:"any",q:"",lang:null};
+let S={stage:1,johto:REC_JOHTO.slice(),kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},view:"list",show:"open",time:"any",q:"",lang:null};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
 if(window.claude?.hot?.data&&window.claude.hot.data.caught)S=Object.assign(S,window.claude.hot.data);
 if(!S.lang)S.lang=(navigator.language||"en").toLowerCase().startsWith("de")?"de":"en";
@@ -465,6 +468,7 @@ function renderGyms(){
   $("gyms").innerHTML=`<div class="cols"><div class="pane"><h3>${L.perStage}</h3><div class="scroll"><table class="tbl"><thead><tr><th>${L.stage}</th><th>${L.before}</th><th style="text-align:right">${L.level}</th></tr></thead><tbody>
    ${STAGES.map(s=>{const i=stageInfo(s);return `<tr class="${s===cur?"cur":""}"><td>${s}</td><td>${esc(i.label)}</td><td class="n">${i.lv}</td></tr>`}).join("")}</tbody></table></div></div>
    <div><div class="pane"><h3>${L.johtoOrder}</h3><p class="note">${L.johtoNote}</p>
+   <div class="rec"><b>${L.recTitle}</b><p class="note">${L.recNote}</p>${S.johto.join()===REC_JOHTO.join()?`<p class="note ok">✓ ${L.recOn}</p>`:`<button class="btn gold" data-rec="1">${L.recUse}</button>`}</div>
    <div class="ord">${[0,1,2].map(i=>`<label for="jo${i}">${L.gym} ${i+5}</label><select id="jo${i}" data-jo="${i}">${opts(Object.keys(JOHTO_MID),S.johto[i],k=>city(JOHTO_MID[k].n))}</select>`).join("")}</div>
    <div class="scroll" style="margin-top:12px"><table class="tbl"><thead><tr><th>${L.gym}</th><th style="text-align:right">${L.first}</th><th style="text-align:right">${L.second}</th><th style="text-align:right">${L.third}</th></tr></thead><tbody>${Object.values(JOHTO_MID).map(g=>`<tr><td>${esc(city(g.n))}</td>${g.lv.map(l=>`<td class="n">${l}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>
    <div class="pane" style="margin-top:18px"><h3>${L.kantoOrder}</h3><p class="note">${L.kantoNote}</p>
@@ -507,6 +511,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.v){S.view=b.dataset.v;render();return;}
   if(b.dataset.m){S.meth[b.dataset.m]=S.meth[b.dataset.m]?0:S.stage;render();return;}
   if(b.dataset.ch){S.choice[b.dataset.ch]=S.choice[b.dataset.ch]===b.dataset.sp?null:b.dataset.sp;render();return;}
+  if(b.dataset.rec){S.johto=REC_JOHTO.slice();render();return;}
   if(b.dataset.lv){S.lv[b.dataset.lv]=!S.lv[b.dataset.lv];render();return;}
   if(b.dataset.x){const seg=b.parentElement.id;if(seg==="fShow")S.show=b.dataset.x;else S.time=b.dataset.x;render();return;}
   const c=b.closest(".card");
