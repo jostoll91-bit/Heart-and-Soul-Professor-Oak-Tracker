@@ -2,6 +2,12 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.6.2] – 2026-12-11
+
+### Fixed
+- Old Rod: earliest stage is Gym 2, because the rod is only available after Gym 1
+  (confirmed in game). A tick before that counts from Gym 2.
+
 ## [0.6.1] – 2026-12-11
 
 ### Fixed

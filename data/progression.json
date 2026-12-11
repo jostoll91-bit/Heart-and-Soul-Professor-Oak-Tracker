@@ -197,7 +197,8 @@
   "old_rod": {
    "label": "Old Rod",
    "stage": 2,
-   "where": "Route 32 Pokémon Center (Fishing Guru)"
+   "where": "Route 32 Pokémon Center (Fishing Guru)",
+   "min": 2
   },
   "headbutt": {
    "label": "Headbutt",
