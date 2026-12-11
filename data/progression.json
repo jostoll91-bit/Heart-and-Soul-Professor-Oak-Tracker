@@ -202,27 +202,32 @@
   "headbutt": {
    "label": "Headbutt",
    "stage": 3,
-   "where": "Unlocked after Gym 2 (Azalea Town)"
+   "where": "Unlocked after Gym 2 (Azalea Town)",
+   "min": 3
   },
   "good_rod": {
    "label": "Good Rod",
    "stage": 4,
-   "where": "Olivine City house"
+   "where": "Olivine City house",
+   "min": 4
   },
   "rock_smash": {
    "label": "Rock Smash",
    "stage": 4,
-   "where": "Route 36, after Sudowoodo is moved"
+   "where": "Route 36, after Sudowoodo is moved",
+   "min": 4
   },
   "surf": {
    "label": "Surf",
    "stage": 5,
-   "where": "Ecruteak Theater, after Gym 4"
+   "where": "Ecruteak Theater, after Gym 4",
+   "min": 5
   },
   "super_rod": {
    "label": "Super Rod",
    "stage": 10,
-   "where": "Route 12 house (Kanto)"
+   "where": "Route 12 house (Kanto)",
+   "min": 10
   }
  },
  "items": {

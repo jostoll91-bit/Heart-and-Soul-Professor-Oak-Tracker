@@ -2,6 +2,21 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.6.1] – 2026-12-11
+
+### Fixed
+- Field moves can no longer be ticked earlier than the game allows (#9). Ticking Headbutt
+  before Gym 2 showed the Headbutt Pokémon too early. Each method now has an earliest stage
+  taken from the 2.0.6 scripts; a tick before that counts from there (also for ticks you
+  already saved):
+  - Headbutt: from Gym 3. `FLAG_GET_HEADBUTT` comes from Bugsy; the Ilex tutor is behind the
+    cut tree.
+  - Rock Smash: from Gym 4. The HM is given only after Sudowoodo, which needs the
+    SquirtBottle after Gym 3.
+  - Good Rod: from Gym 4 (Olivine).
+  - Surf: from Gym 5 (Badge 4).
+  - Super Rod: from Kanto.
+
 ## [0.6.0] – 2026-12-09
 
 ### Added

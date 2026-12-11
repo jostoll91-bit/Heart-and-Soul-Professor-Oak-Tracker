@@ -257,7 +257,9 @@ const BY={};for(const src of D.sources)(BY[src.sp]=BY[src.sp]||[]).push(src);
 const FAM={};for(const id in SP)(FAM[SP[id].fam]=FAM[SP[id].fam]||[]).push(id);
 const INF=999;
 /* S.meth[m] = stage at which the method was obtained (set when ticked). */
-function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH[m].stage;return S.meth[m]?S.meth[m]:INF;}
+/* min = earliest stage the game allows (badge or story gate, #9); a tick before that counts from there. */
+const mMin=m=>(METH[m]&&METH[m].min)||0;
+function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH[m].stage;return S.meth[m]?Math.max(S.meth[m],mMin(m)):INF;}
 function srcStage(src,A,mode){
   if(src.c&&S.choice[src.c]!==src.sp)return INF;
   let st=src.st;
@@ -417,7 +419,7 @@ function match(id){
 }
 function methodChip(k,m,cur){
   const L=t(),got=S.meth[k];
-  const sub=got?`✓ ${L.gotAt} ${stageInfo(got).short}`:`${L.from} ${stageInfo(m.stage).short}`;
+  const sub=got?`✓ ${L.gotAt} ${stageInfo(Math.max(got,mMin(k))).short}`:`${L.from} ${stageInfo(m.stage).short}`;
   return `<button class="chip ${!got&&m.stage<=cur?"due":""}" data-m="${k}" aria-pressed="${!!got}" title="${esc(tx(m.where))}">${L.m[k]} · ${esc(sub)}</button>`;
 }
 function renderList(){
@@ -509,7 +511,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.lang){S.lang=b.dataset.lang;railShown=0;render();return;}
   if(b.dataset.s){S.stage=+b.dataset.s;render();return;}
   if(b.dataset.v){S.view=b.dataset.v;render();return;}
-  if(b.dataset.m){S.meth[b.dataset.m]=S.meth[b.dataset.m]?0:S.stage;render();return;}
+  if(b.dataset.m){const k=b.dataset.m;S.meth[k]=S.meth[k]?0:Math.max(S.stage,mMin(k));render();return;}
   if(b.dataset.ch){S.choice[b.dataset.ch]=S.choice[b.dataset.ch]===b.dataset.sp?null:b.dataset.sp;render();return;}
   if(b.dataset.rec){S.johto=REC_JOHTO.slice();render();return;}
   if(b.dataset.lv){S.lv[b.dataset.lv]=!S.lv[b.dataset.lv];render();return;}

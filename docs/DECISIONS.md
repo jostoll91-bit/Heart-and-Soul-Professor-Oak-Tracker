@@ -40,6 +40,7 @@
 | D34 | 2026-12-09 | Access timings are split into *confirmed* (map path search or script) and *estimated*; only estimates carry the "check" mark. |
 | D35 | 2026-12-09 | `tools/reach_world.py` follows the engine's elevation rules (IsElevationMismatchAt, surf mount from elevation 3, dismount onto elevation 3). Story NPCs only block when passed explicitly. |
 | D36 | 2026-12-09 | Recommended Johto order Mahogany → Cianwood → Olivine is the default and shown as a recommendation; the order stays free (option, not a rule, #7). Saved orders are kept. |
+| D37 | 2026-12-11 | Field moves and rods have a hard earliest stage (`min` in progression.json) from badge and story checks in the scripts; ticks before it are clamped (#9). Path checks before Gym 3 must block Sudowoodo (`--block FLAG_HIDE_SUDOWOODO`): it closes Route 36 west to the National Park/Route 35, not only Route 37. |
 
 ## Open questions
 
