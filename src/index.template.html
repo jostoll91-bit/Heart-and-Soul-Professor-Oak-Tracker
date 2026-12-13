@@ -113,6 +113,7 @@ details.sec>summary{cursor:pointer;font:600 17px "Chakra Petch",sans-serif;margi
   <div class="tools">
    <input type="search" id="q" data-tp="search" aria-label="Search">
    <div class="seg" id="fShow"><button data-x="open" data-t="open" aria-pressed="true"></button><button data-x="all" data-t="all"></button></div>
+   <div class="seg" id="fKind" aria-label="Kind"></div>
    <div class="seg" id="fTime"><button data-x="any" data-t="anyTime" aria-pressed="true"></button><button data-x="day" data-t="day"></button><button data-x="night" data-t="night"></button></div>
   </div>
   <div class="chips" id="mchips" aria-label="Field moves and rods"></div>
@@ -184,7 +185,7 @@ en:{sub:"Pokémon Heart & Soul 2.0.6 · catch everything, level to the next lead
  possibleNow:"possible now",noSource:"no known source",availNow:"available now",fromStage:x=>`from ${x}`,specialLoc:"special location",
  perStage:"Target level per stage",stage:"Stage",level:"Level",johtoOrder:"Johto gyms 5–7: your order",johtoNote:"Cianwood, Olivine and Mahogany can be done in any order. Their teams grow with the number of these three you have already beaten.",recTitle:"Recommended: Mahogany → Cianwood → Olivine",recNote:"Mahogany first opens the Mahogany shop (after the Rocket Hideout) before gym 5, so all item evolutions there are required earliest. Visit Cianwood next anyway: Jasmine only returns to her gym after the Secret Potion from the Cianwood pharmacy.",recUse:"Use recommended order",recOn:"Recommended order is active",
  first:"1st",second:"2nd",third:"3rd",kantoOrder:"Kanto gyms: your order",kantoNote:"Kanto leaders do not scale. Pick the order you will play so each stage shows the right target.",
- choices:"Your choices",choicesNote:"Only one starter per region and one legendary bird before the Johto League can be taken first; the others move to later or leave the list.",johtoStarter:"Johto starter",hoennStarter:"Hoenn starter (Silph Co.)",firstBird:"First legendary bird (before the Johto League)",
+ choices:"Your choices",choicesNote:"Only one starter per region and one legendary bird before the Johto League can be taken first; the others move to later or leave the list.",johtoStarter:"Johto starter",hoennStarter:"Hoenn starter (Silph Co.)",firstBird:"First legendary bird (before the Johto League)",oddEgg:"Odd Egg (Route 34 Day Care): which baby hatched? Until then all seven count.",kind:{catch:"Catch",evolve:"Evolve",breed:"Breed",get:"Receive"},
  language:"Language",fieldMoves:"Field moves and rods",fieldNote:"Tick one when you get it. It counts from the stop you are at when you tick it; encounters that need it stay greyed out until then.",
  backup:"Back up your progress",backupNote:"Progress is saved in this browser only. Copy the code below to keep it safe or move it to another device, then paste it there and press Load.",
  copy:"Copy progress",load:"Load pasted progress",reset:"Reset all",resetSure:"Tap again to erase everything",copied:"Copied.",copyFail:"Select the text and copy it.",badCode:"That does not look like a progress code.",
@@ -210,7 +211,7 @@ de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel b
  possibleNow:"jetzt möglich",noSource:"keine bekannte Quelle",availNow:"jetzt verfügbar",fromStage:x=>`ab ${x}`,specialLoc:"besonderer Ort",
  perStage:"Ziel-Level pro Abschnitt",stage:"Abschnitt",level:"Level",johtoOrder:"Johto-Arenen 5–7: deine Reihenfolge",johtoNote:"Anemonia, Oliviana und Mahagonia gehen in beliebiger Reihenfolge. Ihre Teams werden stärker, je mehr dieser drei du schon besiegt hast.",recTitle:"Empfohlen: Mahagonia → Anemonia → Oliviana",recNote:"Mit Mahagonia zuerst öffnet der Laden in Mahagonia (nach dem Rocket-Versteck) schon vor Arena 5, alle Item-Entwicklungen von dort sind also am frühesten Pflicht. Anemonia musst du danach ohnehin besuchen: Jasmin kehrt erst mit dem Geheimtrank aus der Apotheke in Anemonia in ihre Arena zurück.",recUse:"Empfohlene Reihenfolge übernehmen",recOn:"Empfohlene Reihenfolge ist aktiv",
  first:"1.",second:"2.",third:"3.",kantoOrder:"Kanto-Arenen: deine Reihenfolge",kantoNote:"Kanto-Arenaleiter skalieren nicht. Wähle die Reihenfolge, die du spielst, damit jeder Abschnitt das richtige Ziel zeigt.",
- choices:"Deine Auswahl",choicesNote:"Pro Region gibt es nur einen Starter, und vor der Johto-Liga nur einen legendären Vogel; die anderen rutschen nach hinten oder fallen weg.",johtoStarter:"Johto-Starter",hoennStarter:"Hoenn-Starter (Silph Co.)",firstBird:"Erster legendärer Vogel (vor der Johto-Liga)",
+ choices:"Deine Auswahl",choicesNote:"Pro Region gibt es nur einen Starter, und vor der Johto-Liga nur einen legendären Vogel; die anderen rutschen nach hinten oder fallen weg.",johtoStarter:"Johto-Starter",hoennStarter:"Hoenn-Starter (Silph Co.)",firstBird:"Erster legendärer Vogel (vor der Johto-Liga)",oddEgg:"Seltsames Ei (Pension Route 34): welches Baby ist geschlüpft? Bis dahin zählen alle sieben.",kind:{catch:"Fangen",evolve:"Entwickeln",breed:"Ausbrüten",get:"Erhalten"},
  language:"Sprache",fieldMoves:"VMs und Angeln",fieldNote:"Hake sie ab, sobald du sie hast. Sie zählen ab dem Halt, an dem du beim Abhaken stehst; Encounter, die sie brauchen, bleiben bis dahin ausgegraut.",
  backup:"Fortschritt sichern",backupNote:"Der Fortschritt wird nur in diesem Browser gespeichert. Kopiere den Code, um ihn zu sichern oder auf ein anderes Gerät zu übertragen, füge ihn dort ein und drücke Laden.",
  copy:"Fortschritt kopieren",load:"Eingefügten Fortschritt laden",reset:"Alles zurücksetzen",resetSure:"Nochmal tippen, um alles zu löschen",copied:"Kopiert.",copyFail:"Text markieren und kopieren.",badCode:"Das sieht nicht nach einem Fortschritts-Code aus.",
@@ -219,8 +220,9 @@ de:{sub:"Pokémon Heart & Soul 2.0.6 · alles fangen, aufs nächste Arenalevel b
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-let S={stage:1,johto:REC_JOHTO.slice(),kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},view:"list",show:"open",time:"any",q:"",lang:null};
+let S={stage:1,johto:REC_JOHTO.slice(),kanto:Object.keys(KANTO),meth:{},choice:{},caught:{},skip:{},lv:{},kind:[],view:"list",show:"open",time:"any",q:"",lang:null};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
+if(!Array.isArray(S.kind))S.kind=[];
 if(window.claude?.hot?.data&&window.claude.hot.data.caught)S=Object.assign(S,window.claude.hot.data);
 if(!S.lang)S.lang=(navigator.language||"en").toLowerCase().startsWith("de")?"de":"en";
 const save=()=>{try{const {q,...keep}=S;localStorage.setItem(KEY,JSON.stringify(keep));}catch(e){}};
@@ -256,12 +258,15 @@ function stageForLevel(L){for(const s of STAGES)if(target(s)>=L)return s;return 
 const BY={};for(const src of D.sources)(BY[src.sp]=BY[src.sp]||[]).push(src);
 const FAM={};for(const id in SP)(FAM[SP[id].fam]=FAM[SP[id].fam]||[]).push(id);
 const INF=999;
+/* Odd Egg (#10): all seven count until one hatched; then only that one, the others need another way. */
+const OPEN_CHOICE=new Set(["odd_egg"]);
+const ODD_EGG=["PICHU","CLEFFA","IGGLYBUFF","SMOOCHUM","ELEKID","MAGBY","TYROGUE"];
 /* S.meth[m] = stage at which the method was obtained (set when ticked). */
 /* min = earliest stage the game allows (badge or story gate, #9); a tick before that counts from there. */
 const mMin=m=>(METH[m]&&METH[m].min)||0;
 function methodStage(m,mode){if(m==="grass")return 0;if(mode==="exp")return METH[m].stage;return S.meth[m]?Math.max(S.meth[m],mMin(m)):INF;}
 function srcStage(src,A,mode){
-  if(src.c&&S.choice[src.c]!==src.sp)return INF;
+  if(src.c){const ch=S.choice[src.c];if(OPEN_CHOICE.has(src.c)?(ch&&ch!==src.sp):ch!==src.sp)return INF;}
   let st=src.st;
   if(src.dj)st=Math.max(st,johtoSlot(src.dj.johto)+src.dj.offset);
   if(src.k==="wild")st=Math.max(st,methodStage(src.m,mode));
@@ -306,6 +311,16 @@ function breedStage(id,A){
   let st=Math.max(D.dayCare,best);
   if(D.incense[id])st=Math.max(st,IS[MODE][D.incense[id]]??99);
   return st;
+}
+/* how a species is obtained at its stage (#11): catch, evolve, breed, get */
+const KIND_OF={wild:"catch",static:"catch",roaming:"catch",gift:"get",egg:"get",trade:"get",fossil:"get",game_corner:"get"};
+const KINDS=["catch","evolve","breed","get"];
+function kindsOf(id,A,mode){
+  const st=A[id],out=new Set();if(st>=INF)return out;
+  for(const src of BY[id]||[])if(srcStage(src,A,mode)===st)out.add(KIND_OF[src.k]||"get");
+  for(const p of SP[id].pre)for(const ev of SP[p].ev)if(ev.to===id&&Math.max(A[p],condStage(ev,mode))===st)out.add("evolve");
+  if(breedStage(id,A)===st)out.add("breed");
+  return out;
 }
 let MODE="now";
 function compute(mode){
@@ -355,7 +370,12 @@ function ways(id,A,cur,mode="now"){
 /* ---------- rendering ---------- */
 const $=id=>document.getElementById(id);
 let AN,AE;
-function recalc(){for(const m of ["now","exp"])for(const it in Object.assign({},ITEMS,D.holders))IS[m][it]=itemStage(it,m);AN=compute("now");AE=compute("exp");window.__oak={AN,AE,S};}
+let KN={},KE={};
+function recalc(){for(const src of D.sources)if(src.c&&!S.choice[src.c]&&S.caught[src.sp])S.choice[src.c]=src.sp;
+  for(const m of ["now","exp"])for(const it in Object.assign({},ITEMS,D.holders))IS[m][it]=itemStage(it,m);AN=compute("now");AE=compute("exp");
+  KE={};for(const id in SP)KE[id]=kindsOf(id,AE,"exp");
+  MODE="now";KN={};for(const id in SP)KN[id]=kindsOf(id,AN,"now");
+  window.__oak={AN,AE,S,KN,KE};}
 function required(st){return Object.keys(SP).filter(id=>AN[id]<=st&&AN[id]<99&&!S.skip[id]);}
 /* Highest level at which the level-evolution chain from this species ends.
    Above it, leveling brings no further evolution (fully evolved or parked). */
@@ -425,11 +445,15 @@ function methodChip(k,m,cur){
 function renderList(){
   const L=t(),cur=S.stage;
   $("mchips").innerHTML=Object.entries(METH).map(([k,m])=>methodChip(k,m,cur)).join("");
-  const ids=Object.keys(SP).filter(match).sort((a,b)=>SP[a].o-SP[b].o);
+  const all=Object.keys(SP).filter(match).sort((a,b)=>SP[a].o-SP[b].o);
+  const cnt=k=>all.filter(id=>AN[id]===cur&&!S.caught[id]&&!S.skip[id]&&KN[id].has(k)).length;
+  $("fKind").innerHTML=KINDS.map(k=>`<button data-k="${k}" aria-pressed="${S.kind.includes(k)}">${L.kind[k]} <small>${cnt(k)}</small></button>`).join("");
+  const kOk=(id,K)=>!S.kind.length||S.kind.some(k=>K[id].has(k));
+  const ids=all;
   let h="";
   for(let s=cur;s>=1;s--){
-    const here=ids.filter(id=>AN[id]===s&&!S.skip[id]);
-    const greys=ids.filter(id=>AE[id]===s&&AN[id]>cur&&!S.skip[id]);
+    const here=ids.filter(id=>AN[id]===s&&!S.skip[id]&&kOk(id,KN));
+    const greys=ids.filter(id=>AE[id]===s&&AN[id]>cur&&!S.skip[id]&&kOk(id,KE));
     const vis=here.filter(id=>S.show==="all"||!S.caught[id]);
     const done=here.filter(id=>S.caught[id]).length;
     if(!here.length&&!greys.length)continue;
@@ -439,7 +463,7 @@ function renderList(){
   }
   if(!h)h=`<p class="empty">${esc(L.allDone(stageInfo(cur).label))}</p>`;
   const skipped=ids.filter(id=>S.skip[id]);
-  const later=ids.filter(id=>AE[id]>cur&&AE[id]<99&&AN[id]>cur&&!S.skip[id]);
+  const later=ids.filter(id=>AE[id]>cur&&AE[id]<99&&AN[id]>cur&&!S.skip[id]&&kOk(id,KE));
   const opt=ids.filter(id=>AE[id]>=99&&!S.skip[id]);
   if(later.length)h+=`<details class="sec"><summary>${L.later} (${later.length})</summary><div class="grid">${later.map(id=>card(id,cur,false)).join("")}</div></details>`;
   if(opt.length)h+=`<details class="sec"><summary>${L.optional} (${opt.length})</summary><p class="note">${L.optNote}</p><div class="grid">${opt.map(id=>card(id,99,false)).join("")}</div></details>`;
@@ -486,6 +510,7 @@ function renderSetup(){
    <b>${L.johtoStarter}</b>${pick("johto_starter",["CHIKORITA","CYNDAQUIL","TOTODILE"])}
    <b>${L.hoennStarter}</b>${pick("hoenn_starter",["TREECKO","TORCHIC","MUDKIP"])}
    <b>${L.firstBird}</b>${pick("first_bird",["HO_OH","LUGIA"])}
+   <b>${L.oddEgg}</b>${pick("odd_egg",ODD_EGG)}
    <h3 style="margin-top:14px">${L.fieldMoves}</h3><p class="note">${L.fieldNote}</p>
    <div class="radio">${Object.entries(METH).map(([k,m])=>methodChip(k,m,S.stage)).join("")}</div>
    <table class="tbl">${Object.entries(METH).map(([k,m])=>`<tr><td>${L.m[k]}</td><td>${esc(tx(m.where))}</td><td>${esc(stageInfo(m.stage).label)}</td></tr>`).join("")}</table></div>
@@ -515,6 +540,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.ch){S.choice[b.dataset.ch]=S.choice[b.dataset.ch]===b.dataset.sp?null:b.dataset.sp;render();return;}
   if(b.dataset.rec){S.johto=REC_JOHTO.slice();render();return;}
   if(b.dataset.lv){S.lv[b.dataset.lv]=!S.lv[b.dataset.lv];render();return;}
+  if(b.dataset.k){const k=b.dataset.k;S.kind=S.kind.includes(k)?S.kind.filter(x=>x!==k):[...S.kind,k];render();return;}
   if(b.dataset.x){const seg=b.parentElement.id;if(seg==="fShow")S.show=b.dataset.x;else S.time=b.dataset.x;render();return;}
   const c=b.closest(".card");
   if(c&&b.dataset.a==="c"){const id=c.dataset.id;S.caught[id]=!S.caught[id];

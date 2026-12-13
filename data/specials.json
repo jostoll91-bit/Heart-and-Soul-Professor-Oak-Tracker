@@ -114,43 +114,50 @@
    "species": "CLEFFA",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "ELEKID",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "IGGLYBUFF",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "MAGBY",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "PICHU",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "SMOOCHUM",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "TYROGUE",
    "kind": "egg",
    "location": "Route 34 Day Care (Odd Egg, random)",
-   "stage": 3
+   "stage": 3,
+   "choice": "odd_egg"
   },
   {
    "species": "EEVEE",

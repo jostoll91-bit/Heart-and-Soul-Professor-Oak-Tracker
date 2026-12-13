@@ -2,6 +2,20 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.7.0] – 2026-12-13
+
+### Added
+- Checklist filter by kind (#11): **Catch** (wild, fishing, Headbutt, static, roaming),
+  **Evolve**, **Breed** and **Receive** (gifts, trades, fossils, Game Corner). Multi-select;
+  no selection shows everything. Each button counts the open Pokémon of the current section.
+  The filter uses the way(s) that make a Pokémon available earliest, so a Pokémon can appear
+  under more than one. The choice is saved.
+
+### Fixed
+- Odd Egg (#10): only one baby hatches. All seven count until one is caught; that one becomes
+  the Odd Egg choice (Setup → Your choices), and the others count only through other ways
+  (breeding or wild). An already caught baby sets the choice automatically.
+
 ## [0.6.2] – 2026-12-11
 
 ### Fixed
