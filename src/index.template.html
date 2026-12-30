@@ -269,7 +269,7 @@ function srcStage(src,A,mode){
   if(src.c){const ch=S.choice[src.c];if(OPEN_CHOICE.has(src.c)?(ch&&ch!==src.sp):ch!==src.sp)return INF;}
   let st=src.st;
   if(src.dj)st=Math.max(st,johtoSlot(src.dj.johto)+src.dj.offset);
-  if(src.k==="wild")st=Math.max(st,methodStage(src.m,mode));
+  if(src.k==="wild"){st=Math.max(st,methodStage(src.m,mode));for(const m2 of src.m2||[])st=Math.max(st,methodStage(m2,mode));}
   if(src.k==="trade")st=Math.max(st,A[src.g]??INF);
   return st;
 }
@@ -350,7 +350,7 @@ function ways(id,A,cur,mode="now"){
     if(src.k==="wild"){
       if(S.time!=="any"&&src.t!=="any"&&src.t!==S.time)continue;
       const tm=src.t==="any"?"":`<span class="tag ${src.t}">${src.t==="day"?L.day:L.night}</span>`;
-      out.push({st:exp,on:st<=cur,rate:src.r,h:`<span class="tag">${L.m[src.m]}</span>${tm}<b>${esc(locOf(src))}</b> · Lv ${esc(src.lv)} · ${src.r}%${chk(src)}`});
+      out.push({st:exp,on:st<=cur,rate:src.r,h:`<span class="tag">${L.m[src.m]}</span>${(src.m2||[]).map(m2=>`<span class="tag">+ ${L.m[m2]}</span>`).join("")}${tm}<b>${esc(locOf(src))}</b> · Lv ${esc(src.lv)} · ${src.r}%${chk(src)}`});
     }else{
       const extra=src.g?esc(L.forX(nm(src.g))):"";
       out.push({st:exp,on:st<=cur,rate:200,h:`<span class="tag">${L.k[src.k]||src.k}</span><b>${esc(tx(src.loc))}</b>${extra}${src.lv?` · Lv ${esc(tx(src.lv))}`:""}${src.n?` · ${esc(tx(src.n))}`:""}${chk(src)}`});

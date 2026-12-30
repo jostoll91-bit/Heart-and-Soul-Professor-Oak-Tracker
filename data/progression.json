@@ -397,7 +397,7 @@
  },
  "confirmed": {
   "ROUTE36": "Grass reachable from Violet City; Sudowoodo only blocks the way to Route 37 (playtest + path search).",
-  "RUINS_OF_ALPH_OUTSIDE": "North part with the Kabuto chamber on foot; the south chambers need Surf, or Surf + Strength via Union Cave (path search on the 2.0.6 maps).",
+  "RUINS_OF_ALPH_OUTSIDE": "North part with the Kabuto chamber on foot; the south chambers need Surf, or Surf + Strength via Union Cave (path search on the 2.0.6 maps). The Headbutt trees (Smeargle) stand on the west side and need Surf (path search without the puzzle-chamber back passages, confirmed in game, #12).",
   "RUINS_OF_ALPH_B1F": "Reachable on foot (path search on the 2.0.6 maps).",
   "ROUTE42": "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).",
   "MT_MORTAR_1F_SOUTH": "Reachable on foot from Ecruteak City once Sudowoodo is gone (path search on the 2.0.6 maps).",
@@ -423,5 +423,13 @@
   "SINJOH_RUINS_REGIROCK_ROOM": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
   "SINJOH_RUINS_TEMPLE": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center.",
   "SNOWSWEPT_CAVERN": "Bonus content (Sinjoh), unlocked by Meara in the Mt. Silver Pokémon Center."
+ },
+ "methodNeeds": {
+  "_comment": "map -> method -> extra methods needed to reach those spots",
+  "RUINS_OF_ALPH_OUTSIDE": {
+   "headbutt": [
+    "surf"
+   ]
+  }
  }
 }

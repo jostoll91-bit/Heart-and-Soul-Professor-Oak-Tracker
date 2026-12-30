@@ -140,6 +140,9 @@ for r in enc["encounters"]:
     }
     if r["map"] in prog.get("dynamic", {}):
         src["dj"] = prog["dynamic"][r["map"]]
+    extra = prog.get("methodNeeds", {}).get(r["map"], {}).get(r["method"])
+    if extra:
+        src["m2"] = extra
     sources.append(src)
 for s in special["sources"]:
     src = {"sp": canon(s["species"]), "k": s["kind"], "loc": s["location"], "st": s["stage"]}
@@ -280,7 +283,7 @@ bundle = {
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
     "shop": prog["shop"],
-    "version": "0.7.0",
+    "version": "0.7.1",
 }
 
 # ------------------------------------------------------------ German names

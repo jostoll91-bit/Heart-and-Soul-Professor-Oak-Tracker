@@ -43,6 +43,7 @@
 | D37 | 2026-12-11 | Field moves and rods have a hard earliest stage (`min` in progression.json) from badge and story checks in the scripts; ticks before it are clamped (#9). Path checks before Gym 3 must block Sudowoodo (`--block FLAG_HIDE_SUDOWOODO`): it closes Route 36 west to the National Park/Route 35, not only Route 37. |
 | D38 | 2026-12-13 | Odd Egg is an "open" choice: all seven babies count until one is caught, then only that one comes from the egg (#10). |
 | D39 | 2026-12-13 | Kind filter uses the sources reaching the earliest stage (`kindsOf`), so ties list a Pokémon under each kind (#11). |
+| D40 | 2026-12-30 | Path checks in the Ruins of Alph ignore the puzzle-chamber back passages to B1F (they open only after the puzzles). Extra method needs per map live in `methodNeeds` (#12). |
 
 ## Open questions
 

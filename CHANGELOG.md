@@ -2,6 +2,13 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.7.1] – 2026-12-30
+
+### Fixed
+- Ruins of Alph: the Headbutt trees (Smeargle) need Surf as well (#12, confirmed in game).
+  Encounters can now name extra methods per map (`methodNeeds` in progression.json); the card
+  shows them as "+ Surf". Smeargle moves from Gym 3 to Gym 5.
+
 ## [0.7.0] – 2026-12-13
 
 ### Added
