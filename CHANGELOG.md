@@ -2,6 +2,12 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.8.1] – 2026-12-31
+
+### Fixed
+- Tabs: labels no longer spill out of their tab on phones; tabs keep their width, text is
+  left-aligned, and on very narrow screens the tab bar scrolls sideways.
+
 ## [0.8.0] – 2026-12-31
 
 ### Changed
