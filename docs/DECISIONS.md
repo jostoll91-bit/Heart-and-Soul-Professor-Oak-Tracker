@@ -14,7 +14,7 @@
 | D9 | 2026-12-08 | … **unless its next evolution is blocked** by something not yet available (item, e.g. Leaf Stone or Metal Coat). Such a Pokémon is *parked*: no level requirement until the blocker becomes available, then it is evolved. Examples: Bellsprout (traded early) is levelled to 21 → Weepinbell, then parked until a Leaf Stone is obtainable. Onix (obtainable before Gym 1) is parked until the Metal Coat is obtainable. |
 | D10 | 2026-12-08 | **Every evolution stage is its own checklist entry** (Pidgey, Pidgeotto and Pidgeot each count). |
 | D11 | 2026-12-08 | **Baby Pokémon are required** as soon as breeding them is possible (Day Care + parent available); the Odd Egg is an additional source. |
-| D12 | 2026-12-08 | Design: **dark "Pokégear" style** – calm dark UI, gold/silver accents, mobile first. |
+| D12 | 2026-12-08 | (superseded by D41) Design: **dark "Pokégear" style** – calm dark UI, gold/silver accents, mobile first. |
 
 | D13 | 2026-12-08 | Game version: **Heart & Soul 2.0.6**. |
 | D14 | 2026-12-08 | Checklist entries are species (registered = caught or evolved into). Levelling applies to the Pokémon you own: a caught species needs levelling while one of its level/move evolutions is not registered yet. |
@@ -44,6 +44,7 @@
 | D38 | 2026-12-13 | Odd Egg is an "open" choice: all seven babies count until one is caught, then only that one comes from the egg (#10). |
 | D39 | 2026-12-13 | Kind filter uses the sources reaching the earliest stage (`kindsOf`), so ties list a Pokémon under each kind (#11). |
 | D40 | 2026-12-30 | Path checks in the Ruins of Alph ignore the puzzle-chamber back passages to B1F (they open only after the puzzles). Extra method needs per map live in `methodNeeds` (#12). |
+| D41 | 2026-12-31 | Design changes to the Heart & Soul look (cream menus, Pokédex red, HG gold, SS navy/silver, Poké Ball catch marks); supersedes D12. Numbers use Nunito because the pixel font's 5 reads like an S. |
 
 ## Open questions
 

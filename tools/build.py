@@ -283,7 +283,7 @@ bundle = {
     "dayCare": prog["dayCareStage"],
     "incense": special["breeding"]["incense"],
     "shop": prog["shop"],
-    "version": "0.7.1",
+    "version": "0.8.0",
 }
 
 # ------------------------------------------------------------ German names

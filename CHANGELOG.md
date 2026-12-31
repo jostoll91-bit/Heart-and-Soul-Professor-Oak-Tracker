@@ -2,6 +2,17 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.8.0] – 2026-12-31
+
+### Changed
+- New look in the style of Heart & Soul; content and logic unchanged:
+  - Cream menu background, framed text boxes like the in-game menus.
+  - Pokédex-red header with a badge route (gold badges for beaten stages, hopping cursor).
+  - SoulSilver navy tabs; HeartGold gold for selections.
+  - **Poké Balls instead of check marks** for caught Pokémon, with a short wobble.
+  - Type tags in their game colours; EXP-style progress bar.
+  - Fonts: Pixelify Sans for headings, Nunito for text and numbers.
+
 ## [0.7.1] – 2026-12-30
 
 ### Fixed
