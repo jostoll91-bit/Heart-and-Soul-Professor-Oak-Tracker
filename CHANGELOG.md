@@ -2,6 +2,12 @@
 
 All notable changes to the tracker. Dates are YYYY-MM-DD.
 
+## [0.8.2] – 2026-12-31
+
+### Changed
+- Font: **Jersey 15** replaces Pixelify Sans for headings, tabs, buttons and numbers. It keeps
+  the pixel look but its digits read clearly. Text stays in Nunito.
+
 ## [0.8.1] – 2026-12-31
 
 ### Fixed

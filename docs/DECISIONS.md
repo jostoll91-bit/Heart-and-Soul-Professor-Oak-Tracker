@@ -45,6 +45,7 @@
 | D39 | 2026-12-13 | Kind filter uses the sources reaching the earliest stage (`kindsOf`), so ties list a Pokémon under each kind (#11). |
 | D40 | 2026-12-30 | Path checks in the Ruins of Alph ignore the puzzle-chamber back passages to B1F (they open only after the puzzles). Extra method needs per map live in `methodNeeds` (#12). |
 | D41 | 2026-12-31 | Design changes to the Heart & Soul look (cream menus, Pokédex red, HG gold, SS navy/silver, Poké Ball catch marks); supersedes D12. Numbers use Nunito because the pixel font's 5 reads like an S. |
+| D42 | 2026-12-31 | Pixel font is Jersey 15, chosen by the player from four options (Fredoka, DotGothic16, Jersey 15, Nunito only); Pixelify Sans was hard to read, especially its digits. |
 
 ## Open questions
 

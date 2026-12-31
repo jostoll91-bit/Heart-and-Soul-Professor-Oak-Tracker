@@ -6,28 +6,27 @@
 <title>HnS Oak Tracker</title>
 <meta name="claude:search" content="A checklist for a modified Professor Oak Challenge in the Pokémon Heart &amp; Soul ROM hack. Pick the gym you are heading to, tick off every Pokémon obtainable by then and track which ones still need levelling to the gym leader's level. Cream game-menu look with a red Pokédex-style header, a badge route across the top and Poké Balls as catch marks; switchable between English and German; also called a living dex tracker or encounter checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Nunito:wght@400;600;700;800&display=swap">
 <style>
 /* VOICE everyday hobby tool, friendly and dense
    IDEA the Heart & Soul menus: cream paper, framed text boxes, a red Pokédex header
    PICTURE the badge route across the red header, Poké Balls as the catch marks
    COLOUR HeartGold gold + SoulSilver navy/silver on cream, Pokédex red for the header and caught balls
-   TYPE Pixelify Sans for headings, numbers and buttons + Nunito for text
+   TYPE Jersey 15 (pixel, readable digits) for headings, numbers and buttons + Nunito for text
    LAYOUT title + badge route + summary on top, tabs, one column of cards (two on wide screens) */
 :root{color-scheme:light;
  --bg:#fff7e4;--bg2:#fcedc6;--panel:#fff;--panel2:#eef2f8;--line:#2b3555;--soft:#d6dce8;--ring:#cddcf2;
  --ink:#232b47;--mute:#66708c;
  --red:#d9352b;--red2:#a3231c;--gold:#efb22e;--gold2:#b47a0b;--goldsoft:#fff0bf;
  --silver:#aab6c8;--navy:#2c3e6b;--navy2:#1f2d52;--exp:#3ea6ea;--warn:#c8471f;
- --px:"Pixelify Sans","Nunito",system-ui,sans-serif;--nm:"Nunito",system-ui,sans-serif}
+ --px:"Jersey 15","Nunito",system-ui,sans-serif;--nm:"Nunito",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;color:var(--ink)}
 html{background:var(--bg)}
 body{font:15px/1.5 "Nunito",system-ui,sans-serif;overflow-x:clip;
  background:repeating-linear-gradient(135deg,var(--bg) 0 14px,#fdf2d4 14px 28px)}
-h1,h2,h3{font-family:var(--px);font-weight:600;letter-spacing:.01em}
-/* numbers stay in Nunito: the pixel 5 reads like an S */
-.num{font-family:var(--nm);font-weight:800}
+h1,h2,h3{font-family:var(--px);font-weight:400;letter-spacing:.02em}
+.num{font-family:var(--px);font-weight:400;font-size:1.25em}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--exp);outline-offset:2px}
@@ -42,10 +41,10 @@ button{cursor:pointer}
 .top{background:linear-gradient(180deg,#e2463a,var(--red) 55%,var(--red2));color:#fff;padding:16px 0 14px;
  border-bottom:5px solid var(--gold);box-shadow:inset 0 -3px 0 var(--gold2)}
 .ttl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px}
-.ttl h1{font-size:clamp(26px,5.4vw,38px);margin:0;line-height:1.05;text-shadow:2px 2px 0 var(--red2),3px 3px 0 #0003}
+.ttl h1{font-size:clamp(32px,6.6vw,46px);margin:0;line-height:1.05;text-shadow:2px 2px 0 var(--red2),3px 3px 0 #0003}
 .ttl span{color:#ffe3d6;font-size:14px}
 .lang{display:inline-flex;gap:3px;background:var(--red2);border:2px solid #fff;border-radius:999px;padding:3px}
-.lang button{background:none;border:0;border-radius:999px;padding:5px 12px;min-height:36px;color:#ffd9d2;font:600 14px var(--px)}
+.lang button{background:none;border:0;border-radius:999px;padding:5px 12px;min-height:36px;color:#ffd9d2;font:400 18px var(--px)}
 .lang button[aria-pressed=true]{background:#fff;color:var(--red)}
 
 /* badge route */
@@ -54,18 +53,18 @@ button{cursor:pointer}
 .stop::before{content:"";position:absolute;top:17px;left:0;right:0;height:4px;background:repeating-linear-gradient(90deg,#ffffff88 0 6px,transparent 6px 10px)}
 .stop.done::before{background:var(--gold)}
 .stop:first-child::before{left:50%}.stop:last-child::before{right:50%}
-.dot{position:relative;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--red2);border:3px solid #ffffffaa;font:800 14px var(--nm);color:#fff}
+.dot{position:relative;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--red2);border:3px solid #ffffffaa;font:400 18px var(--px);color:#fff}
 .stop.done .dot{background:radial-gradient(circle at 35% 30%,#fff6c9,var(--gold) 45%,var(--gold2));border-color:#fff;color:var(--navy2)}
 .stop.cur .dot{background:#fff;border-color:var(--navy);color:var(--red);box-shadow:0 0 0 3px var(--gold)}
 .stop.cur::after{content:"";position:absolute;top:-14px;left:50%;margin-left:-6px;border:6px solid transparent;border-top:8px solid #fff;animation:hop 1s steps(2) infinite}
 @keyframes hop{50%{transform:translateY(-3px)}}
-.stop small{font:800 12px var(--nm);color:#ffe3d6;white-space:nowrap}
+.stop small{font:400 15px var(--px);color:#ffe3d6;white-space:nowrap}
 .stop.cur small{color:#fff;font-weight:700}
 
 /* summary */
 .sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
 .kpi{padding:10px 14px;color:var(--ink)}
-.kpi b{display:block;font:900 clamp(22px,4vw,30px)/1.1 var(--nm);color:var(--navy2)}
+.kpi b{display:block;font:400 clamp(28px,5vw,38px)/1 var(--px);color:var(--navy2)}
 .kpi span{color:var(--mute);font-size:13px}
 .bar{position:relative;height:10px;border-radius:5px;background:var(--navy2);border:2px solid var(--navy2);margin-top:8px;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(var(--exp) 50%,#2a87c9 50%);transition:width .4s}
@@ -73,9 +72,9 @@ button{cursor:pointer}
 /* tabs: SoulSilver navy */
 .tabs{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:4px solid var(--silver);box-shadow:0 2px 0 var(--navy2)}
 .tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px}
-.tab{flex:none;text-align:left;background:var(--navy2);border:2px solid #4a5d8f;border-bottom:0;border-radius:10px 10px 0 0;padding:9px 12px;min-height:44px;color:#c9d3e6;font:600 14px var(--px);white-space:nowrap}
+.tab{flex:none;text-align:left;background:var(--navy2);border:2px solid #4a5d8f;border-bottom:0;border-radius:10px 10px 0 0;padding:9px 12px;min-height:44px;color:#c9d3e6;font:400 18px var(--px);white-space:nowrap}
 .tab[aria-selected=true]{background:var(--bg);border-color:var(--silver);color:var(--navy2)}
-@media (max-width:480px){.tabs .wrap{gap:4px}.tab{padding:9px 9px;font-size:13px}}
+@media (max-width:480px){.tabs .wrap{gap:4px}.tab{padding:9px 9px;font-size:16px}}
 
 main{padding:16px 0 60px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
@@ -83,17 +82,17 @@ main{padding:16px 0 60px}
 .seg{display:inline-flex;flex-wrap:wrap;gap:2px;background:#fff;border:3px solid var(--line);border-radius:10px;padding:3px}
 .seg button{background:none;border:0;border-radius:7px;padding:7px 11px;min-height:38px;color:var(--mute);font-weight:700}
 .seg button[aria-pressed=true]{background:var(--gold);color:var(--navy2);box-shadow:inset 0 -3px 0 var(--gold2)}
-.seg button small{font:800 12px var(--nm);opacity:.8}
+.seg button small{font:400 15px var(--px);opacity:.8}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;min-height:38px;font-size:13px;font-weight:700;color:var(--mute)}
 .chip[aria-pressed=true]{background:var(--goldsoft);border-color:var(--gold2);color:var(--navy2)}
 .chip.due{border-color:var(--red);border-style:dashed;color:var(--red)}
 
 /* section banner, like a location sign */
-.sec h2{font-size:19px;margin:24px 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;
+.sec h2{font-size:24px;margin:24px 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;
  background:var(--navy);color:#fff;border:3px solid var(--navy2);border-left:12px solid var(--red);border-radius:8px;padding:6px 12px;box-shadow:0 3px 0 #2b355533}
 .sec h2 small{font:600 13px "Nunito",sans-serif;color:#c9d3e6}
-details.sec>summary{cursor:pointer;font:600 18px var(--px);margin:24px 0 8px;color:var(--navy2)}
+details.sec>summary{cursor:pointer;font:400 22px var(--px);margin:24px 0 8px;color:var(--navy2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
 .card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;padding:10px 12px}
 .card.ok{background:#fffaf0;box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 4px var(--goldsoft),0 3px 0 #2b355533}
@@ -119,7 +118,7 @@ details.sec>summary{cursor:pointer;font:600 18px var(--px);margin:24px 0 8px;col
 .chk.sq[aria-pressed=true] svg{opacity:1;animation:none}
 
 .nm{font-weight:800;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;font-size:16px}
-.ty{font:600 11px var(--px);padding:1px 8px;border-radius:5px;background:#a8a878;color:#fff;text-transform:uppercase;letter-spacing:.04em;text-shadow:1px 1px 0 #0004;border-bottom:2px solid #0002}
+.ty{font:400 14px var(--px);padding:1px 8px;border-radius:5px;background:#a8a878;color:#fff;text-transform:uppercase;letter-spacing:.04em;text-shadow:1px 1px 0 #0004;border-bottom:2px solid #0002}
 .ty[data-ty=normal]{background:#9d9d73}.ty[data-ty=fire]{background:#e8772e}.ty[data-ty=water]{background:#5b86e6}
 .ty[data-ty=grass]{background:#5fae3c}.ty[data-ty=electric]{background:#e3b414}.ty[data-ty=ice]{background:#62bebe}
 .ty[data-ty=fighting]{background:#b8302a}.ty[data-ty=poison]{background:#9a3f9a}.ty[data-ty=ground]{background:#c9a24f}
@@ -145,18 +144,18 @@ h2,h3{color:var(--navy2)}
 
 .tbl{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:3px solid var(--line);border-radius:10px;overflow:hidden}
 .tbl th,.tbl td{text-align:left;padding:9px 10px;border-bottom:2px solid var(--panel2)}
-.tbl th{background:var(--navy);color:#fff;font:600 14px var(--px)}
-.tbl td.n{text-align:right;font:900 18px var(--nm);white-space:nowrap;color:var(--navy2)}
+.tbl th{background:var(--navy);color:#fff;font:400 18px var(--px)}
+.tbl td.n{text-align:right;font:400 23px var(--px);white-space:nowrap;color:var(--navy2)}
 .tbl tr.cur td{background:var(--goldsoft)}
 .scroll{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;align-items:start}
 .pane{padding:14px 16px}
-.pane h3{margin:0 0 8px;font-size:18px}
+.pane h3{margin:0 0 8px;font-size:23px}
 select{background:#fff;border:2px solid var(--line);border-radius:8px;padding:8px;min-height:40px;font-size:16px;width:100%}
 .ord{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;align-items:center;margin-top:8px}
 textarea{width:100%;min-height:120px;background:var(--panel2);border:2px solid var(--line);border-radius:8px;padding:10px;font:13px/1.4 ui-monospace,monospace}
 .rec{background:var(--goldsoft);border:3px solid var(--gold2);border-radius:10px;padding:10px 12px;margin:10px 0}.rec .note{margin:6px 0;color:var(--ink)}.rec .ok{color:var(--gold2);font-weight:800}
-.btn{background:#fff;border:3px solid var(--line);border-radius:10px;padding:8px 14px;min-height:44px;font:600 15px var(--px);box-shadow:0 3px 0 var(--line)}
+.btn{background:#fff;border:3px solid var(--line);border-radius:10px;padding:8px 14px;min-height:44px;font:400 19px var(--px);box-shadow:0 3px 0 var(--line)}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
 .btn.gold{background:var(--gold);color:var(--navy2)}
 .btn.red{background:#fff;border-color:var(--red);color:var(--red);box-shadow:0 3px 0 var(--red2)}
